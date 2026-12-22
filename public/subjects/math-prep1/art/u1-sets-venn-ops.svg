@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="16" fill="#FAF7F5"/>
+  <text x="20" y="27" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#251F3B">Operations on Sets (Venn Diagrams)</text>
+  <!-- Panel 1: Intersection -->
+  <rect x="16" y="42" width="124" height="162" rx="12" fill="#FFFFFF" stroke="#E5E0F0" stroke-width="1.5"/>
+  <text x="78" y="61" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#D95B72">A ∩ B</text>
+  <circle cx="62" cy="112" r="32" fill="#EDEAFE" fill-opacity="0.45" stroke="#6C5CE7" stroke-width="2"/>
+  <circle cx="94" cy="112" r="32" fill="#FCE8EC" fill-opacity="0.45" stroke="#D95B72" stroke-width="2"/>
+  <ellipse cx="78" cy="112" rx="14" ry="25" fill="#D95B72" fill-opacity="0.55"/>
+  <text x="46" y="116" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#251F3B">4</text>
+  <text x="78" y="116" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">1, 2</text>
+  <text x="108" y="116" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#251F3B">3</text>
+  <text x="78" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#251F3B">Common only</text>
+  <text x="78" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#D95B72">{1, 2}</text>
+  <!-- Panel 2: Union -->
+  <rect x="148" y="42" width="124" height="162" rx="12" fill="#FFFFFF" stroke="#E5E0F0" stroke-width="1.5"/>
+  <text x="210" y="61" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#6C5CE7">A ∪ B</text>
+  <circle cx="194" cy="112" r="32" fill="#6C5CE7" fill-opacity="0.28" stroke="#6C5CE7" stroke-width="2"/>
+  <circle cx="226" cy="112" r="32" fill="#6C5CE7" fill-opacity="0.28" stroke="#6C5CE7" stroke-width="2"/>
+  <text x="178" y="116" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#251F3B">4</text>
+  <text x="210" y="116" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#251F3B">1, 2</text>
+  <text x="240" y="116" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#251F3B">3</text>
+  <text x="210" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#251F3B">All (no repeat)</text>
+  <text x="210" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#6C5CE7">{1, 2, 3, 4}</text>
+  <!-- Panel 3: Disjoint -->
+  <rect x="280" y="42" width="124" height="162" rx="12" fill="#FFFFFF" stroke="#E5E0F0" stroke-width="1.5"/>
+  <text x="342" y="61" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#248F68">Disjoint Sets</text>
+  <circle cx="315" cy="112" r="24" fill="#DCF4EA" stroke="#248F68" stroke-width="2"/>
+  <circle cx="369" cy="112" r="24" fill="#FFF3E0" stroke="#D9822B" stroke-width="2"/>
+  <text x="315" y="116" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#251F3B">1, 4</text>
+  <text x="369" y="116" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#251F3B">5, 7</text>
+  <text x="342" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#251F3B">No common</text>
+  <text x="342" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#248F68">A ∩ B = ∅</text>
+</svg>

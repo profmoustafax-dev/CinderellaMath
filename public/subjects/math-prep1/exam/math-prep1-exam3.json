@@ -1,0 +1,1092 @@
+{
+  "examId": "math-prep1-exam3",
+  "titleAr": "امتحان الوحدة الثالثة الرسمي — الإحصاء",
+  "titleEn": "Unit 3 Official Assessment — Statistics",
+  "totalMarks": 20,
+  "suggestedMinutes": 40,
+  "source": "MOE 2026–2027 Performances & Assessments (Unit 3 Statistics & Student Book p. 47–68)",
+  "sections": [
+    {
+      "sectionId": "u3-sec1",
+      "titleEn": "First: Choose the correct answer (8 Marks)",
+      "titleAr": "أولاً: اختر الإجابة الصحيحة",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "ex3-q1",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 47,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Which of the following is a statistical question?"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "How many hours do Prep 1 students study daily?"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "How many days are in a week?"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "How many siblings does Salma have?"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "What is the capital of Egypt?"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l1-c1",
+            "u3-l1-c1-alt1"
+          ],
+          "spotlightHintAr": "السؤال الإحصائي بيطلع إجابات مختلفة من مجموعة أشخاص مش إجابة واحدة ثابتة.",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "How many hours do Prep 1 students study daily?"
+            }
+          ],
+          "explanationAr": "لأن عدد ساعات المذاكرة يختلف من طالب لآخر فده سؤال إحصائي."
+        },
+        {
+          "itemId": "ex3-q2",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 48,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Which graphical representation does NOT show the actual individual data values?"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Histogram"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Dot plot"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Stem-and-leaf plot"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Frequency table of single values"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l1-c2",
+            "u3-l1-c2-alt1"
+          ],
+          "spotlightHintAr": "المدرج التكراري Histogram ومخطط الصندوق Box Plot بيجمعوا البيانات في فترات مش قيم فردية.",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "Histogram"
+            }
+          ],
+          "explanationAr": "المدرج التكراري يعرض البيانات في فترات (Intervals) فلا يظهر القيم الفعلية المفردة."
+        },
+        {
+          "itemId": "ex3-q3",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 50,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "From the opposite box plot (min = 12, Q1 = 14, median = 16, Q3 = 22, max = 24), the median equals ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "16"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "14"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "22"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "12"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l1-c3",
+            "u3-l1-c3-alt2"
+          ],
+          "spotlightHintAr": "الخط اللي جوه الصندوق في النص هو الوسيط Median.",
+          "workedSolutionAr": [
+            {
+              "t": "num",
+              "v": "16"
+            }
+          ],
+          "explanationAr": "الخط الداخلي في مخطط الصندوق يمثل الوسيط = 16.",
+          "figureAsset": "art/quiz-boxplot-stem.svg",
+          "figureAlt": "Box plot with five-number summary 12, 14, 16, 22, 24"
+        },
+        {
+          "itemId": "ex3-q4",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 52,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Look at the opposite misleading bar graph. Why is it misleading?"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "The vertical axis does not start at zero"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "The bars have different colors"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "There are too many categories"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "The title is written in English"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l1-c4",
+            "u3-l1-c4-alt1"
+          ],
+          "spotlightHintAr": "أشهر خدعة في الرسوم المضللة هي إن المحور الرأسي يبدأ من رقم غير الصفر.",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "Vertical axis does not start at 0"
+            }
+          ],
+          "explanationAr": "عدم بدء المحور الرأسي من الصفر يضخم الفرق الظاهري بين الأعمدة.",
+          "figureAsset": "art/u3-misleading-graph.svg",
+          "figureAlt": "Comparison of misleading graph starting above zero versus accurate graph starting at zero"
+        },
+        {
+          "itemId": "ex3-q5",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.arithmetic_mean_raw",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 55,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The arithmetic mean of the values "
+            },
+            {
+              "t": "math",
+              "latex": "8, 12, 10, 14, 6",
+              "spokenAr": "8, 12, 10, 14, 6"
+            },
+            {
+              "t": "en_text",
+              "v": " is ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "10"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "12"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "50"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "INCOMPLETE"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "8"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l2-c1",
+            "u3-l2-c1-alt1"
+          ],
+          "spotlightHintAr": "اجمعي القيم (50) واقسمي على عددهم (5).",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\frac{8+12+10+14+6}{5} = \\frac{50}{5} = 10",
+              "spokenAr": "10"
+            }
+          ],
+          "explanationAr": "الوسط الحسابي = مجموع القيم ÷ عددها = 50 ÷ 5 = 10."
+        },
+        {
+          "itemId": "ex3-q6",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 58,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If a dataset has an extreme low outlier (such as 20 LE among 150–180 LE), which measure is MORE accurate to represent the data?"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Median"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Arithmetic Mean"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Range"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Maximum value"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l2-c3",
+            "u3-l2-c3-alt1"
+          ],
+          "spotlightHintAr": "القيمة المتطرفة بتسحب الوسط الحسابي ناحيتها، فالأدق وقتها هو الوسيط Median.",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "Median"
+            }
+          ],
+          "explanationAr": "الوسيط لا يتأثر بالقيم المتطرفة الشاذة لذلك هو الأدق."
+        },
+        {
+          "itemId": "ex3-q7",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 61,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In a pie chart, a circular sector representing "
+            },
+            {
+              "t": "math",
+              "latex": "25\\%",
+              "spokenAr": "25 percent"
+            },
+            {
+              "t": "en_text",
+              "v": " has a central angle of ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "90^{\\circ}",
+                  "spokenAr": "90 degrees"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "25^{\\circ}",
+                  "spokenAr": "25 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "180^{\\circ}",
+                  "spokenAr": "180 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "45^{\\circ}",
+                  "spokenAr": "45 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l3-c1",
+            "u3-l3-c1-alt1"
+          ],
+          "spotlightHintAr": "الـ 25% يعني ربع الدايرة، وربع 360° هو 90°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "0.25 \\times 360^{\\circ} = 90^{\\circ}",
+              "spokenAr": "90 درجة"
+            }
+          ],
+          "explanationAr": "25% × 360° = 90°."
+        },
+        {
+          "itemId": "ex3-q8",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 63,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The sum of measures of the central angles of all sectors in a pie chart equals ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "360^{\\circ}",
+                  "spokenAr": "360 degrees"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "180^{\\circ}",
+                  "spokenAr": "180 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "100^{\\circ}",
+                  "spokenAr": "100 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "90^{\\circ}",
+                  "spokenAr": "90 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l3-c1",
+            "u3-l3-c1-alt2"
+          ],
+          "spotlightHintAr": "كل القطاعات بتلف حوالين مركز الدايرة فتعمل دورة كاملة 360°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "360^{\\circ}",
+              "spokenAr": "360 درجة"
+            }
+          ],
+          "explanationAr": "مجموع قياسات الزوايا المركزية المتجمعة حول مركز الدائرة = 360°."
+        }
+      ]
+    },
+    {
+      "sectionId": "u3-sec2",
+      "titleEn": "Second: Complete each of the following (6 Marks)",
+      "titleAr": "ثانياً: أكمل ما يلي",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "ex3-q9",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 50,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "From the opposite box plot (min = 12, max = 24), the range of the data equals ..."
+            }
+          ],
+          "acceptedAnswers": [
+            "12"
+          ],
+          "supportBank": [
+            "12",
+            "8",
+            "16",
+            "24"
+          ],
+          "interventionCardIds": [
+            "u3-l1-c3",
+            "u3-l1-c3-alt2"
+          ],
+          "spotlightHintAr": "المدى Range = أكبر قيمة − أصغر قيمة (24 − 12).",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "24 - 12 = 12",
+              "spokenAr": "12"
+            }
+          ],
+          "explanationAr": "المدى = 24 − 12 = 12.",
+          "figureAsset": "art/quiz-boxplot-stem.svg",
+          "figureAlt": "Box plot showing min 12 and max 24"
+        },
+        {
+          "itemId": "ex3-q10",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 49,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In a stem-and-leaf plot with key "
+            },
+            {
+              "t": "math",
+              "latex": "12 \\mid 7 = 12.7",
+              "spokenAr": "12 bar 7 equals 12.7"
+            },
+            {
+              "t": "en_text",
+              "v": ", the stem 14 with leaf 5 represents the number ..."
+            }
+          ],
+          "acceptedAnswers": [
+            "14.5"
+          ],
+          "supportBank": [
+            "14.5",
+            "145",
+            "1.45",
+            "19"
+          ],
+          "interventionCardIds": [
+            "u3-l1-c3",
+            "u3-l1-c3-alt1"
+          ],
+          "spotlightHintAr": "اتبعي نفس المفتاح: الساق 14 قبل العلامة العشرية والورقة 5 بعدها.",
+          "workedSolutionAr": [
+            {
+              "t": "num",
+              "v": "14.5"
+            }
+          ],
+          "explanationAr": "حسب المفتاح 14 | 5 تمثل العدد العشري 14.5."
+        },
+        {
+          "itemId": "ex3-q11",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.arithmetic_mean_raw",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 56,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If the arithmetic mean of "
+            },
+            {
+              "t": "math",
+              "latex": "3, 5, 9, 7, x",
+              "spokenAr": "3, 5, 9, 7, x"
+            },
+            {
+              "t": "en_text",
+              "v": " is 6, then "
+            },
+            {
+              "t": "math",
+              "latex": "x = \\dots",
+              "spokenAr": "x equals"
+            }
+          ],
+          "acceptedAnswers": [
+            "6"
+          ],
+          "supportBank": [
+            "6",
+            "4",
+            "8",
+            "5"
+          ],
+          "interventionCardIds": [
+            "u3-l2-c1",
+            "u3-l2-c1-alt2"
+          ],
+          "spotlightHintAr": "المجموع الكلي = 6 × 5 = 30؛ اطرحي منه (3 + 5 + 9 + 7 = 24).",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "x = (6 \\times 5) - (3+5+9+7) = 30 - 24 = 6",
+              "spokenAr": "6"
+            }
+          ],
+          "explanationAr": "المجموع = 30، إذن x = 30 − 24 = 6."
+        },
+        {
+          "itemId": "ex3-q12",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 57,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In a frequency table, if "
+            },
+            {
+              "t": "math",
+              "latex": "\\sum(f \\cdot x) = 48",
+              "spokenAr": "sum of f x equals 48"
+            },
+            {
+              "t": "en_text",
+              "v": " and the arithmetic mean "
+            },
+            {
+              "t": "math",
+              "latex": "\\bar{x} = 6",
+              "spokenAr": "mean equals 6"
+            },
+            {
+              "t": "en_text",
+              "v": ", then "
+            },
+            {
+              "t": "math",
+              "latex": "\\sum f = \\dots",
+              "spokenAr": "sum of f"
+            }
+          ],
+          "acceptedAnswers": [
+            "8"
+          ],
+          "supportBank": [
+            "8",
+            "6",
+            "12",
+            "42"
+          ],
+          "interventionCardIds": [
+            "u3-l2-c2",
+            "u3-l2-c2-alt1"
+          ],
+          "spotlightHintAr": "مجموع التكرارات = المجموع ÷ الوسط (48 ÷ 6).",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\sum f = \\frac{48}{6} = 8",
+              "spokenAr": "8"
+            }
+          ],
+          "explanationAr": "مجموع التكرارات = 48 ÷ 6 = 8."
+        },
+        {
+          "itemId": "ex3-q13",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.arithmetic_mean_raw",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 56,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If the mode of the values "
+            },
+            {
+              "t": "math",
+              "latex": "5, 7, x + 2, 5, 8, 7, 7",
+              "spokenAr": "5, 7, x+2, 5, 8, 7, 7"
+            },
+            {
+              "t": "en_text",
+              "v": " is 7, and we want "
+            },
+            {
+              "t": "math",
+              "latex": "x + 2 = 7",
+              "spokenAr": "x+2 equals 7"
+            },
+            {
+              "t": "en_text",
+              "v": ", then "
+            },
+            {
+              "t": "math",
+              "latex": "x = \\dots",
+              "spokenAr": "x equals"
+            }
+          ],
+          "acceptedAnswers": [
+            "5"
+          ],
+          "supportBank": [
+            "5",
+            "7",
+            "9",
+            "3"
+          ],
+          "interventionCardIds": [
+            "u3-l2-c1",
+            "u3-l2-c3-alt2"
+          ],
+          "spotlightHintAr": "ساوي x + 2 = 7 تطلع x = 5.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "x + 2 = 7 \\Rightarrow x = 5",
+              "spokenAr": "5"
+            }
+          ],
+          "explanationAr": "لأن x + 2 = 7 إذن x = 5."
+        },
+        {
+          "itemId": "ex3-q14",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 63,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In a school survey of 600 students, 250 students prefer Mathematics. The central angle of the Mathematics sector is ...°"
+            }
+          ],
+          "acceptedAnswers": [
+            "150",
+            "150°"
+          ],
+          "supportBank": [
+            "150",
+            "120",
+            "180",
+            "90"
+          ],
+          "interventionCardIds": [
+            "u3-l3-c2",
+            "u3-l3-c2-alt1"
+          ],
+          "spotlightHintAr": "الزاوية المركزية = (250 ÷ 600) × 360°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\frac{250}{600} \\times 360^{\\circ} = 150^{\\circ}",
+              "spokenAr": "150 درجة"
+            }
+          ],
+          "explanationAr": "(250 ÷ 600) × 360° = 150°."
+        }
+      ]
+    },
+    {
+      "sectionId": "u3-sec3",
+      "titleEn": "Third: Answer the following problems (6 Marks)",
+      "titleAr": "ثالثاً: أجب عن المسائل التالية",
+      "marksPerItem": 2,
+      "items": [
+        {
+          "itemId": "ex3-q15",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 57,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "From a frequency table of 7 students, the sum of products "
+            },
+            {
+              "t": "math",
+              "latex": "\\sum(f \\cdot x) = 147",
+              "spokenAr": "sum f x equals 147"
+            },
+            {
+              "t": "en_text",
+              "v": ". Find the total frequency and the arithmetic mean."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: مجموع التكرارات (∑f)",
+              "labelEn": "Step 1: Total frequency (∑f)",
+              "expectedExpr": "7",
+              "numericAnswer": 7,
+              "tolerance": 0.01,
+              "hintAr": "عدد الطلاب الكلي = 7."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 2: الوسط الحسابي (147 ÷ 7)",
+              "labelEn": "Step 2: Arithmetic mean (147 ÷ 7)",
+              "expectedExpr": "21",
+              "numericAnswer": 21,
+              "tolerance": 0.01,
+              "hintAr": "اقسمي 147 على 7."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l2-c2",
+            "u3-l2-c2-alt2"
+          ],
+          "spotlightHintAr": "الوسط الحسابي من الجدول التكراري = ∑(f·x) ÷ ∑f.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\bar{x} = \\frac{147}{7} = 21",
+              "spokenAr": "21"
+            }
+          ],
+          "explanationAr": "الوسط الحسابي = 147 ÷ 7 = 21."
+        },
+        {
+          "itemId": "ex3-q16",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 64,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The opposite pie chart shows favorite sports of 200 students: Football 35%, Handball 30%, Basketball 25%, and the rest Volleyball. Find Volleyball’s central angle and the number of Football students."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: نسبة الكرة الطائرة (%)",
+              "labelEn": "Step 1: Volleyball percentage (%)",
+              "expectedExpr": "10",
+              "numericAnswer": 10,
+              "tolerance": 0.01,
+              "unit": "%",
+              "hintAr": "100% − (35% + 30% + 25%) = 10%."
+            },
+            {
+              "stepId": "step2",
+              "labelAr": "الخطوة 2: الزاوية المركزية للكرة الطائرة (°)",
+              "labelEn": "Step 2: Volleyball central angle (°)",
+              "expectedExpr": "36",
+              "numericAnswer": 36,
+              "tolerance": 0.01,
+              "unit": "°",
+              "hintAr": "10% × 360° = 36°."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 3: عدد طلاب كرة القدم (35% من 200)",
+              "labelEn": "Step 3: Number of Football students (35% of 200)",
+              "expectedExpr": "70",
+              "numericAnswer": 70,
+              "tolerance": 0.01,
+              "hintAr": "(35/100) × 200 = 70."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l3-c2",
+            "u3-l3-c3"
+          ],
+          "spotlightHintAr": "مجموع نسب الدايرة 100%، والزاوية = النسبة × 360°، والعدد = النسبة × الإجمالي.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "10\\% \\to 36^{\\circ},\\quad 35\\% \\times 200 = 70",
+              "spokenAr": "36 درجة و 70 طالب"
+            }
+          ],
+          "explanationAr": "الكرة الطائرة 10% زاويتها 36°، وعدد طلاب كرة القدم = 70 طالباً.",
+          "figureAsset": "art/u3-pie-central-angles.svg",
+          "figureAlt": "Pie chart of favorite sports showing Football 35%, Handball 30%, Basketball 25%, Volleyball 10%"
+        },
+        {
+          "itemId": "ex3-q17",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "format": "tf_correct",
+          "difficulty": 0.45,
+          "sourcePage": 58,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "State True or False. If False, tap the wrong word and correct it:"
+            }
+          ],
+          "tfStatementTokens": [
+            "Removing",
+            "a",
+            "very",
+            "low",
+            "outlier",
+            "decreases",
+            "the",
+            "arithmetic",
+            "mean"
+          ],
+          "tfIsTrue": false,
+          "tfWrongTokenIndex": 5,
+          "tfAcceptedCorrections": [
+            "increases",
+            "raises"
+          ],
+          "tfSupportCorrections": [
+            "increases",
+            "halves",
+            "keeps"
+          ],
+          "interventionCardIds": [
+            "u3-l2-c3",
+            "u3-l2-c3-alt1"
+          ],
+          "spotlightHintAr": "لما نشيل رقم صغير أوي كان شادد المتوسط لتحت، المتوسط بيعلى (increases)!",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "increases"
+            }
+          ],
+          "explanationAr": "حذف قيمة متطرفة منخفضة جداً يرفع (يزيد) الوسط الحسابي."
+        }
+      ]
+    }
+  ]
+}

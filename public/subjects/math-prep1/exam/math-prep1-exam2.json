@@ -1,0 +1,407 @@
+{
+  "examId": "math-prep1-exam2",
+  "titleAr": "امتحان الوحدة الثانية الرسمي — الجبر",
+  "titleEn": "Unit 2 Official Assessment — Algebra",
+  "totalMarks": 20,
+  "suggestedMinutes": 40,
+  "source": "MOE 2026–2027 Performances & Assessments (Unit 2 Weekly Assessments & Student Book p. 32–44)",
+  "sections": [
+    {
+      "sectionId": "u2-sec1",
+      "titleEn": "First: Choose the correct answer (8 Marks)",
+      "titleAr": "أولاً: اختر الإجابة الصحيحة",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "ex2-q1",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.like_terms_simplify",
+          "format": "mcq",
+          "difficulty": 0.0,
+          "sourcePage": 21,
+          "prompt": [
+            { "t": "en_text", "v": "Which of the following pairs are like algebraic terms?" }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "math", "latex": "7x \\text{ and } x", "spokenAr": "7x and x" }], "isCorrect": true },
+            { "id": "b", "label": [{ "t": "math", "latex": "6a \\text{ and } 7a^2", "spokenAr": "6a and 7a squared" }], "isCorrect": false, "errorCode": "CONCEPT" },
+            { "id": "c", "label": [{ "t": "math", "latex": "8x \\text{ and } 3xy", "spokenAr": "8x and 3xy" }], "isCorrect": false, "errorCode": "CONCEPT" },
+            { "id": "d", "label": [{ "t": "math", "latex": "5a \\text{ and } 5b", "spokenAr": "5a and 5b" }], "isCorrect": false, "errorCode": "CONCEPT" }
+          ],
+          "interventionCardIds": ["u2-l1-c3", "u2-l1-c3-alt1"],
+          "spotlightHintAr": "الحدود المتشابهة ليها نفس الرمز ونفس الأس بالظبط.",
+          "workedSolutionAr": [{ "t": "math", "latex": "7x \\text{ and } x", "spokenAr": "7x and x" }],
+          "explanationAr": "7x و x لهما نفس المتغير x ونفس الأس 1."
+        },
+        {
+          "itemId": "ex2-q2",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.expressions_terms",
+          "format": "mcq",
+          "difficulty": 0.1,
+          "sourcePage": 21,
+          "prompt": [
+            { "t": "en_text", "v": "The mathematical expression for 'subtract x from 1' is ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "math", "latex": "x - 1", "spokenAr": "x minus 1" }], "isCorrect": false, "errorCode": "LANG_READ" },
+            { "id": "b", "label": [{ "t": "math", "latex": "1 - x", "spokenAr": "1 minus x" }], "isCorrect": true },
+            { "id": "c", "label": [{ "t": "math", "latex": "1 + x", "spokenAr": "1 plus x" }], "isCorrect": false, "errorCode": "TERM" },
+            { "id": "d", "label": [{ "t": "math", "latex": "-1 - x", "spokenAr": "negative 1 minus x" }], "isCorrect": false, "errorCode": "CALC" }
+          ],
+          "interventionCardIds": ["u2-l1-c1", "u2-l1-c1-alt2"],
+          "spotlightHintAr": "اللي بعد كلمة from هو اللي بنكتبُه الأول.",
+          "workedSolutionAr": [{ "t": "math", "latex": "1 - x", "spokenAr": "1 minus x" }],
+          "explanationAr": "اطرح x من 1 تُكتب 1 - x."
+        },
+        {
+          "itemId": "ex2-q3",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.expressions_terms",
+          "format": "mcq",
+          "difficulty": 0.0,
+          "sourcePage": 20,
+          "prompt": [
+            { "t": "en_text", "v": "In the algebraic expression " },
+            { "t": "math", "latex": "3xy + 6y - 8x + ab + 9", "spokenAr": "3xy + 6y - 8x + ab + 9" },
+            { "t": "en_text", "v": ", the constant term is ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "num", "v": "3" }], "isCorrect": false, "errorCode": "TERM" },
+            { "id": "b", "label": [{ "t": "num", "v": "6" }], "isCorrect": false, "errorCode": "TERM" },
+            { "id": "c", "label": [{ "t": "math", "latex": "-8", "spokenAr": "negative 8" }], "isCorrect": false, "errorCode": "TERM" },
+            { "id": "d", "label": [{ "t": "num", "v": "9" }], "isCorrect": true }
+          ],
+          "interventionCardIds": ["u2-l1-c2", "u2-l1-c2-alt1"],
+          "spotlightHintAr": "الحد الثابت هو الرقم الواقف لوحده بدون رموز.",
+          "workedSolutionAr": [{ "t": "num", "v": "9" }],
+          "explanationAr": "9 هو الحد الثابت لأنه لا يحتوي على متغيرات."
+        },
+        {
+          "itemId": "ex2-q4",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.expressions_terms",
+          "format": "mcq",
+          "difficulty": 0.2,
+          "sourcePage": 19,
+          "prompt": [
+            { "t": "en_text", "v": "A sign saying 'speed x does not exceed 100 km/h' is expressed as ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "math", "latex": "x \\le 100", "spokenAr": "x less than or equal 100" }], "isCorrect": true },
+            { "id": "b", "label": [{ "t": "math", "latex": "x \\ge 100", "spokenAr": "x greater than or equal 100" }], "isCorrect": false, "errorCode": "LANG_READ" },
+            { "id": "c", "label": [{ "t": "math", "latex": "x = 100", "spokenAr": "x equals 100" }], "isCorrect": false, "errorCode": "CONCEPT" },
+            { "id": "d", "label": [{ "t": "math", "latex": "x > 100", "spokenAr": "x greater than 100" }], "isCorrect": false, "errorCode": "LANG_READ" }
+          ],
+          "interventionCardIds": ["u2-l1-c1", "u2-l1-c1-alt1"],
+          "spotlightHintAr": "لا تزيد عن تعني أصغر من أو تساوي ≤.",
+          "workedSolutionAr": [{ "t": "math", "latex": "x \\le 100", "spokenAr": "x less than or equal 100" }],
+          "explanationAr": "عبارة does not exceed تترجم إلى ≤."
+        },
+        {
+          "itemId": "ex2-q5",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.solve_linear_eq",
+          "format": "mcq",
+          "difficulty": 0.2,
+          "sourcePage": 27,
+          "prompt": [
+            { "t": "en_text", "v": "The solution set of the equation " },
+            { "t": "math", "latex": "3(x - 2) = 0", "spokenAr": "3 times (x - 2) equals 0" },
+            { "t": "en_text", "v": " in " },
+            { "t": "math", "latex": "\\mathbb{Q}", "spokenAr": "Q" },
+            { "t": "en_text", "v": " is ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "math", "latex": "\\{2\\}", "spokenAr": "set 2" }], "isCorrect": true },
+            { "id": "b", "label": [{ "t": "math", "latex": "\\{-2\\}", "spokenAr": "set negative 2" }], "isCorrect": false, "errorCode": "CALC" },
+            { "id": "c", "label": [{ "t": "math", "latex": "\\{0\\}", "spokenAr": "set 0" }], "isCorrect": false, "errorCode": "CONCEPT" },
+            { "id": "d", "label": [{ "t": "math", "latex": "\\varnothing", "spokenAr": "phi" }], "isCorrect": false, "errorCode": "CONCEPT" }
+          ],
+          "interventionCardIds": ["u2-l2-c3-alt2", "u2-l2-c3"],
+          "spotlightHintAr": "اقسمي على 3 فتبقى x - 2 = 0 ومنها x = 2.",
+          "workedSolutionAr": [{ "t": "math", "latex": "x - 2 = 0 \\Rightarrow x = 2 \\Rightarrow \\{2\\}", "spokenAr": "set 2" }],
+          "explanationAr": "بقسمة الطرفين على 3 نجد x - 2 = 0 أي x = 2."
+        },
+        {
+          "itemId": "ex2-q6",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.equation_substitution",
+          "format": "mcq",
+          "difficulty": 0.3,
+          "sourcePage": 26,
+          "prompt": [
+            { "t": "en_text", "v": "The solution set of " },
+            { "t": "math", "latex": "2x + 7 = 3", "spokenAr": "2x + 7 = 3" },
+            { "t": "en_text", "v": " in " },
+            { "t": "math", "latex": "\\mathbb{N}", "spokenAr": "N" },
+            { "t": "en_text", "v": " is ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "math", "latex": "\\{-2\\}", "spokenAr": "set negative 2" }], "isCorrect": false, "errorCode": "CONCEPT" },
+            { "id": "b", "label": [{ "t": "math", "latex": "\\{2\\}", "spokenAr": "set 2" }], "isCorrect": false, "errorCode": "CALC" },
+            { "id": "c", "label": [{ "t": "math", "latex": "\\varnothing", "spokenAr": "phi" }], "isCorrect": true },
+            { "id": "d", "label": [{ "t": "math", "latex": "\\{5\\}", "spokenAr": "set 5" }], "isCorrect": false, "errorCode": "PROC" }
+          ],
+          "interventionCardIds": ["u2-l2-c2", "u2-l2-c2-alt2"],
+          "spotlightHintAr": "x = -2 مش موجود في الأعداد الطبيعية N!",
+          "workedSolutionAr": [{ "t": "math", "latex": "x = -2 \\notin \\mathbb{N} \\Rightarrow \\varnothing", "spokenAr": "phi" }],
+          "explanationAr": "لأن -2 لا ينتمي إلى N، فمجموعة الحل هي ∅."
+        },
+        {
+          "itemId": "ex2-q7",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.solve_linear_eq",
+          "format": "mcq",
+          "difficulty": 0.3,
+          "sourcePage": 27,
+          "prompt": [
+            { "t": "en_text", "v": "If " },
+            { "t": "math", "latex": "3k = 21", "spokenAr": "3k equals 21" },
+            { "t": "en_text", "v": ", then the value of " },
+            { "t": "math", "latex": "2k + 1", "spokenAr": "2k plus 1" },
+            { "t": "en_text", "v": " equals ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "num", "v": "7" }], "isCorrect": false, "errorCode": "INCOMPLETE" },
+            { "id": "b", "label": [{ "t": "num", "v": "14" }], "isCorrect": false, "errorCode": "INCOMPLETE" },
+            { "id": "c", "label": [{ "t": "num", "v": "15" }], "isCorrect": true },
+            { "id": "d", "label": [{ "t": "num", "v": "22" }], "isCorrect": false, "errorCode": "PROC" }
+          ],
+          "interventionCardIds": ["u2-l2-c4-alt2", "u2-l2-c3"],
+          "spotlightHintAr": "جيبي k = 7 الأول وبعدين عوضي في 2k + 1.",
+          "workedSolutionAr": [{ "t": "math", "latex": "k = 7 \\Rightarrow 2(7) + 1 = 15", "spokenAr": "15" }],
+          "explanationAr": "k = 21 ÷ 3 = 7، ثم 2 × 7 + 1 = 15."
+        },
+        {
+          "itemId": "ex2-q8",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.like_terms_simplify",
+          "format": "mcq",
+          "difficulty": 0.3,
+          "sourcePage": 36,
+          "figureAsset": "art/quiz-triangle-perimeter.svg",
+          "figureAlt": "Triangle with side lengths 3x, 4x, and 5x",
+          "prompt": [
+            { "t": "en_text", "v": "From the opposite figure, the perimeter of the triangle in simplest form is ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "math", "latex": "12x", "spokenAr": "12x" }], "isCorrect": true },
+            { "id": "b", "label": [{ "t": "math", "latex": "12x^3", "spokenAr": "12x cubed" }], "isCorrect": false, "errorCode": "CONCEPT" },
+            { "id": "c", "label": [{ "t": "math", "latex": "60x", "spokenAr": "60x" }], "isCorrect": false, "errorCode": "PROC" },
+            { "id": "d", "label": [{ "t": "math", "latex": "9x", "spokenAr": "9x" }], "isCorrect": false, "errorCode": "CALC" }
+          ],
+          "interventionCardIds": ["u2-l1-c3-alt2", "u2-l1-c3"],
+          "spotlightHintAr": "المحيط = 3x + 4x + 5x مع بقاء الأس 1.",
+          "workedSolutionAr": [{ "t": "math", "latex": "3x + 4x + 5x = 12x", "spokenAr": "12x" }],
+          "explanationAr": "محيط المثلث = مجموع أطوال أضلاعه = 12x."
+        }
+      ]
+    },
+    {
+      "sectionId": "u2-sec2",
+      "titleEn": "Second: Complete & Simplify (6 Marks)",
+      "titleAr": "ثانياً: أكمل وبسّط",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "ex2-q9",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.expressions_terms",
+          "format": "complete",
+          "difficulty": 0.1,
+          "sourcePage": 20,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "The number of terms in " },
+            { "t": "math", "latex": "3xy + 6y - 8x + ab + 9", "spokenAr": "3xy + 6y - 8x + ab + 9" },
+            { "t": "en_text", "v": " is ..." }
+          ],
+          "acceptedAnswers": ["5"],
+          "supportBank": ["5", "4", "3", "6"],
+          "interventionCardIds": ["u2-l1-c2", "u2-l1-c2-alt1"],
+          "spotlightHintAr": "عدّي الحدود المفصولة بـ + أو - بما فيها الحد الثابت 9.",
+          "workedSolutionAr": [{ "t": "num", "v": "5" }],
+          "explanationAr": "يحتوي التعبير الجبري على 5 حدود."
+        },
+        {
+          "itemId": "ex2-q10",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.like_terms_simplify",
+          "format": "complete",
+          "difficulty": 0.2,
+          "sourcePage": 20,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "Simplify: " },
+            { "t": "math", "latex": "6a + 2a - 4a + 3b = \\dots", "spokenAr": "6a + 2a - 4a + 3b" }
+          ],
+          "acceptedAnswers": ["4a+3b", "4a + 3b", "3b+4a", "3b + 4a"],
+          "supportBank": ["4a+3b", "7ab", "8a+3b", "4a-3b"],
+          "interventionCardIds": ["u2-l1-c3", "u2-l1-c3-alt1"],
+          "spotlightHintAr": "جمّعي حدود a (6+2-4 = 4a) وسيبي +3b.",
+          "workedSolutionAr": [{ "t": "math", "latex": "4a + 3b", "spokenAr": "4a + 3b" }],
+          "explanationAr": "6a + 2a - 4a = 4a، فيكون الناتج 4a + 3b."
+        },
+        {
+          "itemId": "ex2-q11",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.like_terms_simplify",
+          "format": "complete",
+          "difficulty": 0.5,
+          "sourcePage": 23,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "Simplify in simplest form: " },
+            { "t": "math", "latex": "5(a - 2b) + 3(4a + b) = \\dots", "spokenAr": "5(a-2b)+3(4a+b)" }
+          ],
+          "acceptedAnswers": ["17a-7b", "17a - 7b", "-7b+17a"],
+          "supportBank": ["17a-7b", "17a+7b", "9a-7b", "17a-13b"],
+          "interventionCardIds": ["u2-l1-c4", "u2-l1-c4-alt1"],
+          "spotlightHintAr": "5a - 10b + 12a + 3b ثم جمعي المتشابه.",
+          "workedSolutionAr": [{ "t": "math", "latex": "17a - 7b", "spokenAr": "17a minus 7b" }],
+          "explanationAr": "بعد التوزيع: 5a + 12a = 17a و -10b + 3b = -7b."
+        },
+        {
+          "itemId": "ex2-q12",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.like_terms_simplify",
+          "format": "complete",
+          "difficulty": 0.2,
+          "sourcePage": 25,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "The numerical value of " },
+            { "t": "math", "latex": "4x + 3x - 5x", "spokenAr": "4x + 3x - 5x" },
+            { "t": "en_text", "v": " when " },
+            { "t": "math", "latex": "x = 2", "spokenAr": "x = 2" },
+            { "t": "en_text", "v": " is ..." }
+          ],
+          "acceptedAnswers": ["4"],
+          "supportBank": ["4", "2", "8", "12"],
+          "interventionCardIds": ["u2-l1-c4-alt2", "u2-l1-c3"],
+          "spotlightHintAr": "بسّطي المقدار لـ 2x الأول ثم عوّضي بـ 2.",
+          "workedSolutionAr": [{ "t": "math", "latex": "2x = 2(2) = 4", "spokenAr": "4" }],
+          "explanationAr": "المقدار يساوي 2x، وعند x = 2 تكون القيمة 4."
+        },
+        {
+          "itemId": "ex2-q13",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.solve_linear_eq",
+          "format": "complete",
+          "difficulty": 0.4,
+          "sourcePage": 27,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "If " },
+            { "t": "math", "latex": "\\frac{m}{2} = 7", "spokenAr": "m over 2 equals 7" },
+            { "t": "en_text", "v": ", then " },
+            { "t": "math", "latex": "m - 15 = \\dots", "spokenAr": "m minus 15" }
+          ],
+          "acceptedAnswers": ["-1"],
+          "supportBank": ["-1", "1", "14", "-8"],
+          "interventionCardIds": ["u2-l2-c4-alt2", "u2-l2-c3"],
+          "spotlightHintAr": "m = 7 × 2 = 14، ثم احسبي 14 - 15.",
+          "workedSolutionAr": [{ "t": "math", "latex": "m = 14 \\Rightarrow 14 - 15 = -1", "spokenAr": "negative 1" }],
+          "explanationAr": "قيمة m = 14، ومنها 14 - 15 = -1."
+        },
+        {
+          "itemId": "ex2-q14",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.solve_linear_eq",
+          "format": "complete",
+          "difficulty": 0.4,
+          "sourcePage": 27,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "In " },
+            { "t": "math", "latex": "\\mathbb{Z}", "spokenAr": "Z" },
+            { "t": "en_text", "v": ", the solution of " },
+            { "t": "math", "latex": "2x - 5 = -17", "spokenAr": "2x - 5 = -17" },
+            { "t": "en_text", "v": " is " },
+            { "t": "math", "latex": "x = \\dots", "spokenAr": "x equals" }
+          ],
+          "acceptedAnswers": ["-6"],
+          "supportBank": ["-6", "6", "-11", "11"],
+          "interventionCardIds": ["u2-l2-c3", "u2-l2-c3-alt1"],
+          "spotlightHintAr": "2x = -17 + 5 = -12 ثم اقسمي على 2.",
+          "workedSolutionAr": [{ "t": "math", "latex": "2x = -12 \\Rightarrow x = -6", "spokenAr": "negative 6" }],
+          "explanationAr": "ننقل -5 لتصبح +5، إذن 2x = -12 ومنها x = -6."
+        }
+      ]
+    },
+    {
+      "sectionId": "u2-sec3",
+      "titleEn": "Third: True/False & Solve Equations (6 Marks)",
+      "titleAr": "ثالثاً: صح وخطأ مع التصويب وحل المعادلات",
+      "marksPerItem": 2,
+      "items": [
+        {
+          "itemId": "ex2-q15",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.equation_substitution",
+          "format": "tf_correct",
+          "difficulty": 0.4,
+          "sourcePage": 27,
+          "prompt": [
+            { "t": "en_text", "v": "State True or False. If False, tap the wrong word and correct it:" }
+          ],
+          "tfStatementTokens": ["The", "equation", "n+1=6", "is", "equivalent", "to", "2n+1=3"],
+          "tfIsTrue": false,
+          "tfWrongTokenIndex": 4,
+          "tfAcceptedCorrections": ["not equivalent", "nonequivalent"],
+          "tfSupportCorrections": ["not equivalent", "equal", "identical"],
+          "interventionCardIds": ["u2-l2-c2-alt1", "u2-l2-c2"],
+          "spotlightHintAr": "الأولى حلها 5 والتانية حلها 1، إذن مش متكافئتين.",
+          "workedSolutionAr": [{ "t": "math", "latex": "n = 5 \\neq n = 1", "spokenAr": "not equivalent" }],
+          "explanationAr": "المعادلتان ليستا متكافئتين لاختلاف مجموعة الحل."
+        },
+        {
+          "itemId": "ex2-q16",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.solve_linear_eq",
+          "format": "problem",
+          "difficulty": 0.6,
+          "sourcePage": 26,
+          "prompt": [
+            { "t": "en_text", "v": "Find in " },
+            { "t": "math", "latex": "\\mathbb{Q}", "spokenAr": "Q" },
+            { "t": "en_text", "v": " the solution of the equation: " },
+            { "t": "math", "latex": "\\frac{1}{2}x + 6 = 8", "spokenAr": "half x plus 6 equals 8" }
+          ],
+          "problemSteps": [
+            { "stepId": "step1", "labelAr": "الخطوة 1: قيمة 1/2 x بعد طرح 6", "labelEn": "Step 1: Value of (1/2)x after subtracting 6", "expectedExpr": "2", "numericAnswer": 2, "tolerance": 0.01, "hintAr": "8 - 6 = 2." },
+            { "stepId": "answer", "labelAr": "الخطوة 2: قيمة x النهائية", "labelEn": "Step 2: Final value of x", "expectedExpr": "4", "numericAnswer": 4, "tolerance": 0.01, "hintAr": "اضربي 2 × 2." }
+          ],
+          "interventionCardIds": ["u2-l2-c3", "u2-l2-c3-alt1"],
+          "spotlightHintAr": "اطرحي 6 أولاً ثم اضربي في 2.",
+          "workedSolutionAr": [{ "t": "math", "latex": "\\frac{1}{2}x = 2 \\Rightarrow x = 4", "spokenAr": "x = 4" }],
+          "explanationAr": "بطرح 6 ثم الضرب في 2 نجد x = 4."
+        },
+        {
+          "itemId": "ex2-q17",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.solve_linear_eq",
+          "format": "problem",
+          "difficulty": 0.6,
+          "sourcePage": 43,
+          "figureAsset": "art/u2-equation-bar-model.svg",
+          "figureAlt": "Bar model showing 4 equal x parts plus 500 equals 620",
+          "prompt": [
+            { "t": "en_text", "v": "From the opposite bar model (" },
+            { "t": "math", "latex": "4x + 500 = 620", "spokenAr": "4x plus 500 equals 620" },
+            { "t": "en_text", "v": "), find the value of x (in LE)." }
+          ],
+          "problemSteps": [
+            { "stepId": "step1", "labelAr": "الخطوة 1: قيمة 4x بعد طرح 500", "labelEn": "Step 1: Value of 4x (620 - 500)", "expectedExpr": "120", "numericAnswer": 120, "tolerance": 0.01, "unit": "LE", "hintAr": "620 - 500 = 120." },
+            { "stepId": "answer", "labelAr": "الخطوة 2: قيمة x (في جنيه)", "labelEn": "Step 2: Value of x (120 ÷ 4) in LE", "expectedExpr": "30", "numericAnswer": 30, "tolerance": 0.01, "unit": "LE", "hintAr": "120 ÷ 4 = 30." }
+          ],
+          "interventionCardIds": ["u2-l2-c4", "u2-l2-c3"],
+          "spotlightHintAr": "اطرحي 500 من 620 ثم اقسمي على 4.",
+          "workedSolutionAr": [{ "t": "math", "latex": "4x = 120 \\Rightarrow x = 30\\text{ LE}", "spokenAr": "30 pounds" }],
+          "explanationAr": "بطرح 500 نجد 4x = 120، وبقسمة الطرفين على 4 نجد x = 30 جنيهاً."
+        }
+      ]
+    }
+  ]
+}

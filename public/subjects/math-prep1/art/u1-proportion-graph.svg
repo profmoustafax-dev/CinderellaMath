@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="16" fill="#FAF7F5"/>
+  <text x="20" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#251F3B">Graphing a Proportion</text>
+  <!-- Left Graph: Proportional -->
+  <rect x="18" y="42" width="184" height="164" rx="12" fill="#FFFFFF" stroke="#248F68" stroke-width="1.8"/>
+  <text x="110" y="60" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#248F68">✓ Proportional</text>
+  <!-- Grid left -->
+  <g stroke="#EAE6F4" stroke-width="1">
+    <line x1="48" y1="74" x2="48" y2="174"/><line x1="78" y1="74" x2="78" y2="174"/><line x1="108" y1="74" x2="108" y2="174"/><line x1="138" y1="74" x2="138" y2="174"/><line x1="168" y1="74" x2="168" y2="174"/>
+    <line x1="48" y1="74" x2="176" y2="74"/><line x1="48" y1="99" x2="176" y2="99"/><line x1="48" y1="124" x2="176" y2="124"/><line x1="48" y1="149" x2="176" y2="149"/><line x1="48" y1="174" x2="176" y2="174"/>
+  </g>
+  <line x1="48" y1="70" x2="48" y2="176" stroke="#251F3B" stroke-width="2"/>
+  <line x1="46" y1="174" x2="180" y2="174" stroke="#251F3B" stroke-width="2"/>
+  <!-- Straight line through (0,0) -->
+  <line x1="48" y1="174" x2="168" y2="74" stroke="#248F68" stroke-width="3"/>
+  <circle cx="48" cy="174" r="4.5" fill="#D95B72"/>
+  <circle cx="78" cy="149" r="3.5" fill="#248F68"/>
+  <circle cx="108" cy="124" r="3.5" fill="#248F68"/>
+  <circle cx="138" cy="99" r="3.5" fill="#248F68"/>
+  <circle cx="168" cy="74" r="3.5" fill="#248F68"/>
+  <text x="58" y="194" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#248F68">Straight line + Origin (0,0)</text>
+  <!-- Right Graph: Not Proportional -->
+  <rect x="216" y="42" width="186" height="164" rx="12" fill="#FFFFFF" stroke="#D9822B" stroke-width="1.8"/>
+  <text x="309" y="60" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#D9822B">✗ Not Proportional</text>
+  <g stroke="#EAE6F4" stroke-width="1">
+    <line x1="246" y1="74" x2="246" y2="174"/><line x1="276" y1="74" x2="276" y2="174"/><line x1="306" y1="74" x2="306" y2="174"/><line x1="336" y1="74" x2="336" y2="174"/><line x1="366" y1="74" x2="366" y2="174"/>
+    <line x1="246" y1="74" x2="374" y2="74"/><line x1="246" y1="99" x2="374" y2="99"/><line x1="246" y1="124" x2="374" y2="124"/><line x1="246" y1="149" x2="374" y2="149"/><line x1="246" y1="174" x2="374" y2="174"/>
+  </g>
+  <line x1="246" y1="70" x2="246" y2="176" stroke="#251F3B" stroke-width="2"/>
+  <line x1="244" y1="174" x2="378" y2="174" stroke="#251F3B" stroke-width="2"/>
+  <!-- Misses origin -->
+  <line x1="246" y1="140" x2="366" y2="82" stroke="#D9822B" stroke-width="3"/>
+  <circle cx="246" cy="174" r="4" fill="none" stroke="#D95B72" stroke-width="2"/>
+  <text x="252" y="194" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#D9822B">Does NOT pass through (0,0)</text>
+</svg>

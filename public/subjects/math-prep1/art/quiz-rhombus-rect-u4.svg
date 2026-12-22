@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-label="Exam Figure: Rhombus ABCD & Parallelogram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8FF"/>
+      <stop offset="100%" stop-color="#F2EFFC"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4B3F99"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D95B72"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#248F68"/>
+    </marker>
+  </defs>
+  <rect width="440" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="438.5" height="238.5" rx="15.5" fill="none" stroke="#DDD6F3" stroke-width="1.5"/>
+  <text x="16" y="24" font-family="system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="800" fill="#2D235C">Exam Figure: Rhombus ABCD & Parallelogram</text>
+  
+    <!-- Left: Rhombus ABCD with m(∠BDC)=31° -->
+    <rect x="14" y="38" width="204" height="186" rx="12" fill="#FFFFFF" stroke="#E2DCF5"/>
+    <text x="116" y="56" text-anchor="middle" font-size="10.5" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">ABCD is a Rhombus</text>
+    <polygon points="44,92 152,92 192,174 84,174" fill="#D95B72" fill-opacity="0.1" stroke="#4B3F99" stroke-width="2.5"/>
+    <line x1="44" y1="92" x2="192" y2="174" stroke="#D95B72" stroke-width="2.2"/>
+    <text x="34" y="88" font-size="11.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">D</text>
+    <text x="158" y="88" font-size="11.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">C</text>
+    <text x="196" y="186" font-size="11.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">B</text>
+    <text x="72" y="190" font-size="11.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">A</text>
+    <text x="98" y="110" font-size="11" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">31°</text>
+    <text x="116" y="212" text-anchor="middle" font-size="10" font-weight="700" fill="#4B3F99" font-family="system-ui,sans-serif">Find m(∠C)</text>
+
+    <!-- Right: Rectangle ABCD with m(∠ADB)=60° -->
+    <rect x="228" y="38" width="198" height="186" rx="12" fill="#FFFFFF" stroke="#E2DCF5"/>
+    <text x="327" y="56" text-anchor="middle" font-size="10.5" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">ABCD is a Rectangle</text>
+    <rect x="256" y="82" width="142" height="92" fill="#248F68" fill-opacity="0.1" stroke="#4B3F99" stroke-width="2.5"/>
+    <line x1="256" y1="82" x2="398" y2="174" stroke="#248F68" stroke-width="2.2"/>
+    <rect x="256" y="160" width="14" height="14" fill="none" stroke="#D95B72" stroke-width="1.8"/>
+    <text x="246" y="80" font-size="11.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">D</text>
+    <text x="404" y="80" font-size="11.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">C</text>
+    <text x="246" y="188" font-size="11.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">A</text>
+    <text x="404" y="188" font-size="11.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">B</text>
+    <text x="274" y="114" font-size="11" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">60°</text>
+    <text x="327" y="212" text-anchor="middle" font-size="10" font-weight="700" fill="#4B3F99" font-family="system-ui,sans-serif">Find m(∠ABD)</text>
+    
+</svg>

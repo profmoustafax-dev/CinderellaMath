@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-label="Triangle Inequality: Diff < 3rd Side < Sum">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8FF"/>
+      <stop offset="100%" stop-color="#F2EFFC"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4B3F99"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D95B72"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#248F68"/>
+    </marker>
+  </defs>
+  <rect width="440" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="438.5" height="238.5" rx="15.5" fill="none" stroke="#DDD6F3" stroke-width="1.5"/>
+  <text x="16" y="24" font-family="system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="800" fill="#2D235C">Triangle Inequality: Diff < 3rd Side < Sum</text>
+  
+    <!-- Valid Triangle -->
+    <rect x="14" y="38" width="198" height="122" rx="12" fill="#F4FBF8" stroke="#BCE5D5"/>
+    <text x="113" y="56" text-anchor="middle" font-size="11" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">Valid: 3, 5, 6 cm ✓</text>
+    <polygon points="44,136 178,136 96,78" fill="#248F68" fill-opacity="0.14" stroke="#248F68" stroke-width="2.5"/>
+    <text x="60" y="102" font-size="10.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">3 cm</text>
+    <text x="146" y="102" font-size="10.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">5 cm</text>
+    <text x="111" y="150" text-anchor="middle" font-size="10.5" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">6 cm (3 + 5 &gt; 6)</text>
+
+    <!-- Invalid Collapsed -->
+    <rect x="226" y="38" width="200" height="122" rx="12" fill="#FFF8F9" stroke="#F0CCD5"/>
+    <text x="326" y="56" text-anchor="middle" font-size="11" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">Impossible: 3, 4, 7 cm ✕</text>
+    <line x1="252" y1="126" x2="400" y2="126" stroke="#2D235C" stroke-width="3"/>
+    <line x1="252" y1="112" x2="315" y2="112" stroke="#D95B72" stroke-width="3"/>
+    <line x1="317" y1="112" x2="400" y2="112" stroke="#D9822B" stroke-width="3"/>
+    <text x="284" y="104" text-anchor="middle" font-size="10" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">3 cm</text>
+    <text x="358" y="104" text-anchor="middle" font-size="10" font-weight="800" fill="#D9822B" font-family="system-ui,sans-serif">4 cm</text>
+    <text x="326" y="148" text-anchor="middle" font-size="10" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">3 + 4 = 7 (Collapses flat!)</text>
+
+    <!-- Bottom Interval Bar -->
+    <rect x="14" y="168" width="412" height="56" rx="12" fill="#FFFFFF" stroke="#E2DCF5"/>
+    <text x="220" y="190" text-anchor="middle" font-size="11.5" font-weight="800" fill="#6C5CE7" font-family="system-ui,sans-serif">For sides 3 cm &amp; 5 cm:  (5 − 3) &lt; c &lt; (5 + 3)  ⇒  2 &lt; c &lt; 8</text>
+    <text x="220" y="210" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2D235C" font-family="system-ui,sans-serif">Smallest integer = 3 cm   ·   Largest integer = 7 cm</text>
+    
+</svg>

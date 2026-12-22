@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="16" fill="#FAF7F5"/>
+  <text x="20" y="27" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#251F3B">Official Venn Diagram Figure (Sets A &amp; B)</text>
+  <!-- Set B left circle -->
+  <circle cx="156" cy="122" r="70" fill="#EDEAFE" fill-opacity="0.65" stroke="#6C5CE7" stroke-width="2.8"/>
+  <text x="92" y="64" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#6C5CE7">B</text>
+  <!-- Set A right circle -->
+  <circle cx="264" cy="122" r="70" fill="#FCE8EC" fill-opacity="0.6" stroke="#D95B72" stroke-width="2.8"/>
+  <text x="320" y="64" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#D95B72">A</text>
+  <!-- Elements in B only: 9, 7, 5 -->
+  <circle cx="132" cy="88" r="3" fill="#251F3B"/>
+  <text x="142" y="93" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#251F3B">9</text>
+  <circle cx="114" cy="124" r="3" fill="#251F3B"/>
+  <text x="124" y="129" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#251F3B">7</text>
+  <circle cx="134" cy="158" r="3" fill="#251F3B"/>
+  <text x="144" y="163" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#251F3B">5</text>
+  <!-- Common element A ∩ B: 1 -->
+  <circle cx="204" cy="122" r="3.5" fill="#248F68"/>
+  <text x="214" y="128" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="#248F68">1</text>
+  <!-- Elements in A only: 2, 4 -->
+  <circle cx="282" cy="102" r="3" fill="#251F3B"/>
+  <text x="292" y="107" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#251F3B">2</text>
+  <circle cx="274" cy="150" r="3" fill="#251F3B"/>
+  <text x="284" y="155" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#251F3B">4</text>
+</svg>

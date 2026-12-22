@@ -1,0 +1,391 @@
+{
+  "examId": "math-prep1-exam1",
+  "titleAr": "امتحان الوحدة الأولى الرسمي — الأعداد والعمليات عليها",
+  "titleEn": "Unit 1 Official Assessment — Numbers and Their Operations",
+  "totalMarks": 20,
+  "suggestedMinutes": 45,
+  "source": "MOE 2026–2027 Performances & Assessments (Unit 1 Weekly Assessments & End of 1st Month Exercises)",
+  "sections": [
+    {
+      "sectionId": "u1-sec1",
+      "titleEn": "First: Choose the correct answer (8 Marks)",
+      "titleAr": "أولاً: اختر الإجابة الصحيحة",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "ex1-q1",
+          "lessonId": "u1-l1",
+          "kcId": "u1.l1.solve_proportion",
+          "format": "mcq",
+          "difficulty": 0.1,
+          "sourcePage": 7,
+          "prompt": [
+            { "t": "en_text", "v": "If " },
+            { "t": "math", "latex": "\\frac{10}{60} = \\frac{15}{b}", "spokenAr": "10 over 60 equals 15 over b" },
+            { "t": "en_text", "v": ", what is the value of b?" }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "num", "v": "90" }], "isCorrect": true },
+            { "id": "b", "label": [{ "t": "num", "v": "30" }], "isCorrect": false, "errorCode": "CALC" },
+            { "id": "c", "label": [{ "t": "num", "v": "60" }], "isCorrect": false, "errorCode": "PROC" },
+            { "id": "d", "label": [{ "t": "num", "v": "120" }], "isCorrect": false, "errorCode": "CALC" }
+          ],
+          "interventionCardIds": ["u1-l1-c3", "u1-l1-c3-alt1"],
+          "spotlightHintAr": "اعملي الضرب التبادلي: b = (60 × 15) ÷ 10.",
+          "workedSolutionAr": [{ "t": "math", "latex": "b = \\frac{60 \\times 15}{10} = 90", "spokenAr": "90" }],
+          "explanationAr": "بالمقص: b = (60 × 15) ÷ 10 = 90."
+        },
+        {
+          "itemId": "ex1-q2",
+          "lessonId": "u1-l1",
+          "kcId": "u1.l1.proportion_graph",
+          "format": "mcq",
+          "difficulty": 0.2,
+          "sourcePage": 5,
+          "figureAsset": "art/quiz-proportion-graph.svg",
+          "figureAlt": "Four coordinate graphs labeled (a), (b), (c), and (d)",
+          "prompt": [
+            { "t": "en_text", "v": "Which of the following graphs represents a proportion?" }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "en_text", "v": "(a)" }], "isCorrect": false, "errorCode": "CONCEPT" },
+            { "id": "b", "label": [{ "t": "en_text", "v": "(b)" }], "isCorrect": false, "errorCode": "CONCEPT" },
+            { "id": "c", "label": [{ "t": "en_text", "v": "(c)" }], "isCorrect": true },
+            { "id": "d", "label": [{ "t": "en_text", "v": "(d)" }], "isCorrect": false, "errorCode": "CONCEPT" }
+          ],
+          "interventionCardIds": ["u1-l1-c4", "u1-l1-c4-alt2"],
+          "spotlightHintAr": "التناسب لازم يكون خط مستقيم ويمر بنقطة الأصل (0, 0).",
+          "workedSolutionAr": [{ "t": "en_text", "v": "(c) is a straight line passing through the origin (0, 0)." }],
+          "explanationAr": "الشكل (c) فقط هو خط مستقيم يمر بنقطة الأصل (0, 0)."
+        },
+        {
+          "itemId": "ex1-q3",
+          "lessonId": "u1-l2",
+          "kcId": "u1.l2.scale_drawing",
+          "format": "mcq",
+          "difficulty": 0.3,
+          "sourcePage": 20,
+          "prompt": [
+            { "t": "en_text", "v": "If the length in the drawing is 8 cm and the real length is 32 m, then the drawing scale = ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "math", "latex": "1 : 40", "spokenAr": "1 to 40" }], "isCorrect": false, "errorCode": "CALC" },
+            { "id": "b", "label": [{ "t": "math", "latex": "1 : 400", "spokenAr": "1 to 400" }], "isCorrect": true },
+            { "id": "c", "label": [{ "t": "math", "latex": "1 : 4", "spokenAr": "1 to 4" }], "isCorrect": false, "errorCode": "PROC" },
+            { "id": "d", "label": [{ "t": "math", "latex": "1 : 4{,}000", "spokenAr": "1 to 4000" }], "isCorrect": false, "errorCode": "CALC" }
+          ],
+          "interventionCardIds": ["u1-l2-c1", "u1-l2-c1-alt2"],
+          "spotlightHintAr": "حوّلي 32 متر لـ 3200 سم الأول ثم اقسمي على 8.",
+          "workedSolutionAr": [{ "t": "math", "latex": "8 : 3200 = 1 : 400", "spokenAr": "1 to 400" }],
+          "explanationAr": "32 متر = 3200 سم، وبقسمة 8 : 3200 على 8 يطلع 1 : 400."
+        },
+        {
+          "itemId": "ex1-q4",
+          "lessonId": "u1-l2",
+          "kcId": "u1.l2.proportional_division",
+          "format": "mcq",
+          "difficulty": 0.2,
+          "sourcePage": 20,
+          "prompt": [
+            { "t": "en_text", "v": "If the amount of 180 pounds is divided in a ratio of 2 : 1, the smaller share is ... pounds." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "num", "v": "60" }], "isCorrect": true },
+            { "id": "b", "label": [{ "t": "num", "v": "90" }], "isCorrect": false, "errorCode": "PROC" },
+            { "id": "c", "label": [{ "t": "num", "v": "120" }], "isCorrect": false, "errorCode": "LANG_READ" },
+            { "id": "d", "label": [{ "t": "num", "v": "30" }], "isCorrect": false, "errorCode": "CALC" }
+          ],
+          "interventionCardIds": ["u1-l2-c3", "u1-l2-c3-alt1"],
+          "spotlightHintAr": "مجموع الأجزاء 3، فقيمة الجزء الأصغر = 180 ÷ 3 = 60.",
+          "workedSolutionAr": [{ "t": "math", "latex": "180 \\div (2+1) = 60", "spokenAr": "60" }],
+          "explanationAr": "مجموع الأجزاء = 3، والنصيب الأصغر = 1 × (180 ÷ 3) = 60 جنيهاً."
+        },
+        {
+          "itemId": "ex1-q5",
+          "lessonId": "u1-l2",
+          "kcId": "u1.l2.percentage_apps",
+          "format": "mcq",
+          "difficulty": 0.1,
+          "sourcePage": 20,
+          "prompt": [
+            { "t": "en_text", "v": "The percentage of 30 out of 150 equals ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "num", "v": "10%" }], "isCorrect": false, "errorCode": "CALC" },
+            { "id": "b", "label": [{ "t": "num", "v": "15%" }], "isCorrect": false, "errorCode": "CALC" },
+            { "id": "c", "label": [{ "t": "num", "v": "20%" }], "isCorrect": true },
+            { "id": "d", "label": [{ "t": "num", "v": "25%" }], "isCorrect": false, "errorCode": "CALC" }
+          ],
+          "interventionCardIds": ["u1-l2-c4-alt1", "u1-l2-c4"],
+          "spotlightHintAr": "اقسمي 30 ÷ 150 واضربي الناتج في 100%.",
+          "workedSolutionAr": [{ "t": "math", "latex": "\\frac{30}{150} \\times 100\\% = 20\\%", "spokenAr": "20 percent" }],
+          "explanationAr": "30 ÷ 150 = 1/5 = 20%."
+        },
+        {
+          "itemId": "ex1-q6",
+          "lessonId": "u1-l3",
+          "kcId": "u1.l3.sets_notation",
+          "format": "mcq",
+          "difficulty": 0.0,
+          "sourcePage": 10,
+          "prompt": [
+            { "t": "en_text", "v": "If " },
+            { "t": "math", "latex": "x \\in \\{8, 2, 5\\}", "spokenAr": "x belongs to 8, 2, 5" },
+            { "t": "en_text", "v": ", then the value of x cannot be equal to:" }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "num", "v": "3" }], "isCorrect": true },
+            { "id": "b", "label": [{ "t": "num", "v": "5" }], "isCorrect": false, "errorCode": "LANG_READ" },
+            { "id": "c", "label": [{ "t": "num", "v": "8" }], "isCorrect": false, "errorCode": "LANG_READ" },
+            { "id": "d", "label": [{ "t": "num", "v": "2" }], "isCorrect": false, "errorCode": "LANG_READ" }
+          ],
+          "interventionCardIds": ["u1-l3-c1", "u1-l3-c1-alt1"],
+          "spotlightHintAr": "كلمة cannot تعني القيمة التي لا تنتمي للمجموعة.",
+          "workedSolutionAr": [{ "t": "math", "latex": "3 \\notin \\{8, 2, 5\\}", "spokenAr": "3" }],
+          "explanationAr": "3 لا ينتمي إلى المجموعة {8, 2, 5}."
+        },
+        {
+          "itemId": "ex1-q7",
+          "lessonId": "u1-l4",
+          "kcId": "u1.l4.integer_add_sub",
+          "format": "mcq",
+          "difficulty": 0.1,
+          "sourcePage": 13,
+          "prompt": [
+            { "t": "math", "latex": "-5 - (-3) = \\dots", "spokenAr": "negative 5 minus negative 3" }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "num", "v": "2" }], "isCorrect": false, "errorCode": "CALC" },
+            { "id": "b", "label": [{ "t": "math", "latex": "-8", "spokenAr": "negative 8" }], "isCorrect": false, "errorCode": "CONCEPT" },
+            { "id": "c", "label": [{ "t": "num", "v": "8" }], "isCorrect": false, "errorCode": "CALC" },
+            { "id": "d", "label": [{ "t": "math", "latex": "-2", "spokenAr": "negative 2" }], "isCorrect": true }
+          ],
+          "interventionCardIds": ["u1-l4-c2", "u1-l4-c2-alt2"],
+          "spotlightHintAr": "حوّلي -(-3) إلى +3، فتبقى -5 + 3 = -2.",
+          "workedSolutionAr": [{ "t": "math", "latex": "-5 + 3 = -2", "spokenAr": "negative 2" }],
+          "explanationAr": "طرح -3 يتحول إلى +3، و -5 + 3 = -2."
+        },
+        {
+          "itemId": "ex1-q8",
+          "lessonId": "u1-l5",
+          "kcId": "u1.l5.rational_add_sub",
+          "format": "mcq",
+          "difficulty": 0.3,
+          "sourcePage": 17,
+          "prompt": [
+            { "t": "en_text", "v": "The result of subtracting " },
+            { "t": "math", "latex": "\\frac{3}{5}", "spokenAr": "3/5" },
+            { "t": "en_text", "v": " from " },
+            { "t": "math", "latex": "\\frac{7}{10}", "spokenAr": "7/10" },
+            { "t": "en_text", "v": " equals ..." }
+          ],
+          "choices": [
+            { "id": "a", "label": [{ "t": "math", "latex": "\\frac{4}{5}", "spokenAr": "4/5" }], "isCorrect": false, "errorCode": "PREREQ" },
+            { "id": "b", "label": [{ "t": "math", "latex": "\\frac{1}{5}", "spokenAr": "1/5" }], "isCorrect": false, "errorCode": "CALC" },
+            { "id": "c", "label": [{ "t": "math", "latex": "\\frac{1}{10}", "spokenAr": "1/10" }], "isCorrect": true },
+            { "id": "d", "label": [{ "t": "math", "latex": "\\frac{-4}{5}", "spokenAr": "-4/5" }], "isCorrect": false, "errorCode": "LANG_READ" }
+          ],
+          "interventionCardIds": ["u1-l5-c2", "u1-l5-c2-alt2"],
+          "spotlightHintAr": "ابدأي بـ 7/10 ووحدي المقام على 10.",
+          "workedSolutionAr": [{ "t": "math", "latex": "\\frac{7}{10} - \\frac{6}{10} = \\frac{1}{10}", "spokenAr": "1/10" }],
+          "explanationAr": "7/10 - 3/5 = 7/10 - 6/10 = 1/10."
+        }
+      ]
+    },
+    {
+      "sectionId": "u1-sec2",
+      "titleEn": "Second: Complete each of the following (6 Marks)",
+      "titleAr": "ثانياً: أكمل ما يلي",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "ex1-q9",
+          "lessonId": "u1-l1",
+          "kcId": "u1.l1.proportion_concept",
+          "format": "complete",
+          "difficulty": 0.2,
+          "sourcePage": 21,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "If the quantities " },
+            { "t": "math", "latex": "a, 3, 4, b", "spokenAr": "a, 3, 4, b" },
+            { "t": "en_text", "v": " are proportional, then " },
+            { "t": "math", "latex": "a \\times b = \\dots", "spokenAr": "a times b equals" }
+          ],
+          "acceptedAnswers": ["12"],
+          "supportBank": ["12", "7", "1", "3/4"],
+          "interventionCardIds": ["u1-l1-c2", "u1-l1-c2-alt2"],
+          "spotlightHintAr": "ضرب الطرفين (a × b) = ضرب الوسطين (3 × 4).",
+          "workedSolutionAr": [{ "t": "math", "latex": "a \\times b = 3 \\times 4 = 12", "spokenAr": "12" }],
+          "explanationAr": "بقاعدة المقص: a × b = 3 × 4 = 12."
+        },
+        {
+          "itemId": "ex1-q10",
+          "lessonId": "u1-l3",
+          "kcId": "u1.l3.union_intersection",
+          "format": "complete",
+          "difficulty": 0.2,
+          "sourcePage": 10,
+          "keypadMode": "math",
+          "figureAsset": "art/quiz-venn-exam1.svg",
+          "figureAlt": "Venn diagram showing sets A and B intersecting at element 1",
+          "prompt": [
+            { "t": "en_text", "v": "From the opposite Venn diagram, " },
+            { "t": "math", "latex": "A \\cap B = \\dots", "spokenAr": "A intersection B" }
+          ],
+          "acceptedAnswers": ["{1}", "1"],
+          "supportBank": ["{1}", "{2,4}", "{5,7,9}", "∅"],
+          "interventionCardIds": ["u1-l3-c4", "u1-l3-c3"],
+          "spotlightHintAr": "العنصر الموجود في المنطقة المشتركة بين الدايرتين هو 1.",
+          "workedSolutionAr": [{ "t": "math", "latex": "A \\cap B = \\{1\\}", "spokenAr": "set 1" }],
+          "explanationAr": "المنطقة المشتركة بين A و B تحتوي على العنصر 1 فقط."
+        },
+        {
+          "itemId": "ex1-q11",
+          "lessonId": "u1-l3",
+          "kcId": "u1.l3.subsets_equal",
+          "format": "complete",
+          "difficulty": 0.2,
+          "sourcePage": 21,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "The number of all subsets of the set " },
+            { "t": "math", "latex": "A = \\{2, 3, 4\\}", "spokenAr": "A equals 2, 3, 4" },
+            { "t": "en_text", "v": " is ..." }
+          ],
+          "acceptedAnswers": ["8"],
+          "supportBank": ["8", "6", "4", "3"],
+          "interventionCardIds": ["u1-l3-c2", "u1-l3-c2-alt1"],
+          "spotlightHintAr": "2 أس عدد العناصر = 2³ = 8.",
+          "workedSolutionAr": [{ "t": "math", "latex": "2^3 = 8", "spokenAr": "8" }],
+          "explanationAr": "لأن المجموعة تحتوي 3 عناصر، فعدد المجموعات الجزئية 2³ = 8."
+        },
+        {
+          "itemId": "ex1-q12",
+          "lessonId": "u1-l4",
+          "kcId": "u1.l4.integer_mul_div",
+          "format": "complete",
+          "difficulty": 0.3,
+          "sourcePage": 21,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "math", "latex": "(-5) \\times (-3) + (-4) = \\dots", "spokenAr": "negative 5 times negative 3 plus negative 4" }
+          ],
+          "acceptedAnswers": ["11"],
+          "supportBank": ["11", "-11", "19", "-19"],
+          "interventionCardIds": ["u1-l4-c3", "u1-l4-c3-alt1"],
+          "spotlightHintAr": "(-5) × (-3) = +15، وبعدين 15 + (-4) = 11.",
+          "workedSolutionAr": [{ "t": "math", "latex": "15 + (-4) = 11", "spokenAr": "11" }],
+          "explanationAr": "الضرب أولاً يساوي +15، ثم نضيف -4 فيكون الناتج 11."
+        },
+        {
+          "itemId": "ex1-q13",
+          "lessonId": "u1-l5",
+          "kcId": "u1.l5.rational_mul_div",
+          "format": "complete",
+          "difficulty": 0.3,
+          "sourcePage": 17,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "The multiplicative inverse of " },
+            { "t": "math", "latex": "3\\frac{1}{2}", "spokenAr": "3 and a half" },
+            { "t": "en_text", "v": " is ..." }
+          ],
+          "acceptedAnswers": ["2/7"],
+          "supportBank": ["2/7", "7/2", "-2/7", "1/3"],
+          "interventionCardIds": ["u1-l5-c3", "u1-l5-c3-alt2"],
+          "spotlightHintAr": "ارفعي الكسر الأول لـ 7/2 وبعدين شقلبيه.",
+          "workedSolutionAr": [{ "t": "math", "latex": "3\\frac{1}{2} = \\frac{7}{2} \\Rightarrow \\frac{2}{7}", "spokenAr": "2/7" }],
+          "explanationAr": "3½ = 7/2 ومعكوسه الضربي 2/7."
+        },
+        {
+          "itemId": "ex1-q14",
+          "lessonId": "u1-l2",
+          "kcId": "u1.l2.percentage_apps",
+          "format": "complete",
+          "difficulty": 0.4,
+          "sourcePage": 7,
+          "keypadMode": "math",
+          "prompt": [
+            { "t": "en_text", "v": "A meal costs 180 LE and a 15% profit is added. The selling price is ... LE." }
+          ],
+          "acceptedAnswers": ["207", "207 LE"],
+          "supportBank": ["207", "27", "153", "195"],
+          "interventionCardIds": ["u1-l2-c4-alt2", "u1-l2-c4"],
+          "spotlightHintAr": "الربح = 180 × 15% = 27 جنيه، وزوديه على 180.",
+          "workedSolutionAr": [{ "t": "math", "latex": "180 + 27 = 207\\text{ LE}", "spokenAr": "207" }],
+          "explanationAr": "قيمة الربح = 27 جنيهاً، إذن سعر البيع = 180 + 27 = 207 جنيهاً."
+        }
+      ]
+    },
+    {
+      "sectionId": "u1-sec3",
+      "titleEn": "Third: Answer the following problems (6 Marks)",
+      "titleAr": "ثالثاً: أجب عن المسائل التالية",
+      "marksPerItem": 2,
+      "items": [
+        {
+          "itemId": "ex1-q15",
+          "lessonId": "u1-l2",
+          "kcId": "u1.l2.scale_drawing",
+          "format": "problem",
+          "difficulty": 0.6,
+          "sourcePage": 8,
+          "figureAsset": "art/quiz-room-scale.svg",
+          "figureAlt": "Room scale model 3 cm by 2.5 cm where 1 cm represents 1.2 m",
+          "prompt": [
+            { "t": "en_text", "v": "The opposite figure represents a room model (3 cm × 2.5 cm) where every 1 cm represents 1.2 m in reality. Find the room's real area." }
+          ],
+          "problemSteps": [
+            { "stepId": "step1", "labelAr": "الطول الحقيقي (بالمتر)", "labelEn": "Real length = 3 × 1.2 (in m)", "expectedExpr": "3.6", "numericAnswer": 3.6, "tolerance": 0.02, "unit": "m", "hintAr": "اضربي 3 × 1.2." },
+            { "stepId": "step2", "labelAr": "العرض الحقيقي (بالمتر)", "labelEn": "Real width = 2.5 × 1.2 (in m)", "expectedExpr": "3", "numericAnswer": 3, "tolerance": 0.02, "unit": "m", "hintAr": "اضربي 2.5 × 1.2." },
+            { "stepId": "answer", "labelAr": "المساحة الحقيقية (متر مربع)", "labelEn": "Real area = length × width (in m²)", "expectedExpr": "10.8", "numericAnswer": 10.8, "tolerance": 0.05, "unit": "m²", "hintAr": "اضربي 3.6 × 3." }
+          ],
+          "interventionCardIds": ["u1-l2-c2", "u1-l2-c2-alt2"],
+          "spotlightHintAr": "حوّلي الطول والعرض للحقيقي أولاً ثم اضربيهم.",
+          "workedSolutionAr": [{ "t": "math", "latex": "L = 3.6\\text{ m},\\; W = 3\\text{ m},\\; A = 10.8\\text{ m}^2", "spokenAr": "10.8 square meters" }],
+          "explanationAr": "الطول الحقيقي 3.6 م والعرض 3 م، إذن المساحة = 10.8 م²."
+        },
+        {
+          "itemId": "ex1-q16",
+          "lessonId": "u1-l2",
+          "kcId": "u1.l2.percentage_apps",
+          "format": "problem",
+          "difficulty": 0.6,
+          "sourcePage": 22,
+          "prompt": [
+            { "t": "en_text", "v": "The price of a dress is 810 LE after a 10% discount. Calculate the price of the dress before the discount." }
+          ],
+          "problemSteps": [
+            { "stepId": "step1", "labelAr": "نسبة السعر بعد الخصم (%)", "labelEn": "Percentage paid after 10% discount (%)", "expectedExpr": "90", "numericAnswer": 90, "tolerance": 0.01, "unit": "%", "hintAr": "100% - 10% = 90%." },
+            { "stepId": "answer", "labelAr": "السعر الأصلي قبل الخصم (جنيه)", "labelEn": "Original price before discount (in LE)", "expectedExpr": "900", "numericAnswer": 900, "tolerance": 0.05, "unit": "LE", "hintAr": "(810 × 100) ÷ 90." }
+          ],
+          "interventionCardIds": ["u1-l2-c4", "u1-l2-c4-alt1"],
+          "spotlightHintAr": "810 تقابل 90%، إذن الأصل = 810 × 100 ÷ 90.",
+          "workedSolutionAr": [{ "t": "math", "latex": "\\frac{810 \\times 100}{90} = 900\\text{ LE}", "spokenAr": "900 pounds" }],
+          "explanationAr": "السعر قبل الخصم = 810 × 100 ÷ 90 = 900 جنيه."
+        },
+        {
+          "itemId": "ex1-q17",
+          "lessonId": "u1-l5",
+          "kcId": "u1.l5.rational_mul_div",
+          "format": "problem",
+          "difficulty": 0.6,
+          "sourcePage": 17,
+          "prompt": [
+            { "t": "en_text", "v": "Find in its simplest form: " },
+            { "t": "math", "latex": "\\left(\\frac{3}{5} + \\frac{-1}{5}\\right) \\div \\frac{4}{10}", "spokenAr": "(3/5 + -1/5) divided by 4/10" }
+          ],
+          "problemSteps": [
+            { "stepId": "step1", "labelAr": "قيمة القوس", "labelEn": "Result inside bracket (3/5 + -1/5)", "expectedExpr": "2/5", "numericAnswer": 0.4, "tolerance": 0.01, "hintAr": "(3 - 1)/5 = 2/5." },
+            { "stepId": "answer", "labelAr": "الناتج النهائي في أبسط صورة", "labelEn": "Final value after dividing by 4/10", "expectedExpr": "1", "numericAnswer": 1, "tolerance": 0.01, "hintAr": "2/5 × 10/4 = 1." }
+          ],
+          "interventionCardIds": ["u1-l5-c4", "u1-l5-c4-alt2"],
+          "spotlightHintAr": "احسبي القوس (2/5) ثم اضربي في مقلوب 4/10.",
+          "workedSolutionAr": [{ "t": "math", "latex": "\\frac{2}{5} \\times \\frac{10}{4} = 1", "spokenAr": "1" }],
+          "explanationAr": "ناتج القوس 2/5، ثم 2/5 × 10/4 = 20/20 = 1."
+        }
+      ]
+    }
+  ]
+}

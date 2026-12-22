@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "1.0.0",
+  "engineRange": ">=1.0.0",
+  "packId": "math-prep1-term1-2026-complete",
+  "packVersion": 2,
+  "sha256": "cinderella-math-prep1-term1-2026-complete-verified",
+  "subjectId": "math-prep1",
+  "subjectNameAr": "الرياضيات — الصف الأول الإعدادي",
+  "subjectNameEn": "Math — First Preparatory",
+  "grade": "prep1",
+  "schoolTrack": "official-language",
+  "term": 1,
+  "needsMath": true,
+  "instructionLanguage": "ar-EG",
+  "examLanguage": "en",
+  "numerals": "latn",
+  "textbookAuthority": {
+    "officialTitleVerbatim": "MATHEMATICS — First Preparatory - First Term",
+    "editionYear": "2026-2027",
+    "sourceFiles": [
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__00_TOC_Intro_p1-6_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__01_UnitChunk_p7-28_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__02_UnitChunk_p29-50_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__03_UnitChunk_p51-72_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__04_UnitChunk_p73-94_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__05_UnitChunk_p95-116_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__06_UnitChunk_p117-122_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_Assessments__00_TOC_Intro_p1-6_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_Assessments__01_Part_p7-28_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_Assessments__02_Part_p29-50_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_Assessments__03_Part_p51-72_150dpi.pdf",
+      "Math_EN_Prep1_Term1_2026_2027_Assessments__04_Part_p73-74_150dpi.pdf"
+    ],
+    "tocHash": "moe-2026-math-prep1-t1-toc-v2-complete",
+    "verificationStatus": "verified"
+  },
+  "units": [
+    {
+      "unitId": "u1",
+      "officialOrder": 1,
+      "officialTitleVerbatim": "Numbers and Their Operations",
+      "dataFile": "unit-01.json",
+      "status": "ready",
+      "lessons": [
+        {
+          "lessonId": "u1-l1",
+          "officialOrder": 1,
+          "officialTitleVerbatim": "Proportion",
+          "textbookPages": [2, 6],
+          "kcIds": ["found.fractions_equiv", "u1.l1.proportion_concept", "u1.l1.solve_proportion", "u1.l1.proportion_graph", "term.proportion", "term.cross_multiplication"],
+          "audioFiles": ["audio/u1-l1-c1.m4a", "audio/u1-l1-c2.m4a", "audio/u1-l1-c3.m4a", "audio/u1-l1-c4.m4a"]
+        },
+        {
+          "lessonId": "u1-l2",
+          "officialOrder": 2,
+          "officialTitleVerbatim": "Applications of Ratio and Proportion",
+          "textbookPages": [7, 13],
+          "kcIds": ["u1.l2.scale_drawing", "u1.l2.proportional_division", "u1.l2.percentage_apps", "term.scale_drawing", "term.proportional_division", "term.discount", "term.tax"],
+          "audioFiles": ["audio/u1-l2-c1.m4a", "audio/u1-l2-c2.m4a", "audio/u1-l2-c3.m4a", "audio/u1-l2-c4.m4a"]
+        },
+        {
+          "lessonId": "u1-l3",
+          "officialOrder": 3,
+          "officialTitleVerbatim": "Sets and Their Operations",
+          "textbookPages": [14, 18],
+          "kcIds": ["u1.l3.sets_notation", "u1.l3.subsets_equal", "u1.l3.union_intersection", "term.set", "term.venn_diagram"],
+          "audioFiles": ["audio/u1-l3-c1.m4a", "audio/u1-l3-c2.m4a", "audio/u1-l3-c3.m4a", "audio/u1-l3-c4.m4a"]
+        },
+        {
+          "lessonId": "u1-l4",
+          "officialOrder": 4,
+          "officialTitleVerbatim": "Operations on Integers",
+          "textbookPages": [19, 23],
+          "kcIds": ["found.signed_integers", "u1.l4.integer_add_sub", "u1.l4.integer_mul_div", "term.integers"],
+          "audioFiles": ["audio/u1-l4-c1.m4a", "audio/u1-l4-c2.m4a", "audio/u1-l4-c3.m4a", "audio/u1-l4-c4.m4a"]
+        },
+        {
+          "lessonId": "u1-l5",
+          "officialOrder": 5,
+          "officialTitleVerbatim": "Operations on Rational Numbers",
+          "textbookPages": [24, 30],
+          "kcIds": ["found.lcm_gcf", "u1.l5.rational_forms", "u1.l5.rational_add_sub", "u1.l5.rational_mul_div", "term.rational_numbers", "term.multiplicative_inverse"],
+          "audioFiles": ["audio/u1-l5-c1.m4a", "audio/u1-l5-c2.m4a", "audio/u1-l5-c3.m4a", "audio/u1-l5-c4.m4a"]
+        }
+      ]
+    },
+    {
+      "unitId": "u2",
+      "officialOrder": 2,
+      "officialTitleVerbatim": "Algebra",
+      "dataFile": "unit-02.json",
+      "status": "ready",
+      "lessons": [
+        {
+          "lessonId": "u2-l1",
+          "officialOrder": 1,
+          "officialTitleVerbatim": "Mathematical Expressions and Formulas",
+          "textbookPages": [32, 38],
+          "kcIds": ["found.order_of_operations", "u2.l1.expressions_terms", "u2.l1.like_terms_simplify", "term.algebraic_expression", "term.like_terms"],
+          "audioFiles": ["audio/u2-l1-c1.m4a", "audio/u2-l1-c2.m4a", "audio/u2-l1-c3.m4a", "audio/u2-l1-c4.m4a"]
+        },
+        {
+          "lessonId": "u2-l2",
+          "officialOrder": 2,
+          "officialTitleVerbatim": "Linear Equations",
+          "textbookPages": [39, 44],
+          "kcIds": ["u2.l2.equation_substitution", "u2.l2.solve_linear_eq", "term.linear_equation"],
+          "audioFiles": ["audio/u2-l2-c1.m4a", "audio/u2-l2-c2.m4a", "audio/u2-l2-c3.m4a", "audio/u2-l2-c4.m4a"]
+        }
+      ]
+    },
+    {
+      "unitId": "u3",
+      "officialOrder": 3,
+      "officialTitleVerbatim": "Statistics",
+      "dataFile": "unit-03.json",
+      "status": "ready",
+      "lessons": [
+        {
+          "lessonId": "u3-l1",
+          "officialOrder": 1,
+          "officialTitleVerbatim": "Organizing Data",
+          "textbookPages": [47, 54],
+          "kcIds": ["u3.l1.stat_questions_charts", "u3.l1.stem_box_misleading", "term.statistical_question", "term.stem_and_leaf", "term.box_plot", "term.histogram"],
+          "audioFiles": ["audio/u3-l1-c1.m4a", "audio/u3-l1-c2.m4a", "audio/u3-l1-c3.m4a", "audio/u3-l1-c4.m4a"]
+        },
+        {
+          "lessonId": "u3-l2",
+          "officialOrder": 2,
+          "officialTitleVerbatim": "Arithmetic Mean",
+          "textbookPages": [55, 59],
+          "kcIds": ["u3.l2.arithmetic_mean_raw", "u3.l2.freq_mean_outliers", "term.arithmetic_mean", "term.median_mode", "term.outlier"],
+          "audioFiles": ["audio/u3-l2-c1.m4a", "audio/u3-l2-c2.m4a", "audio/u3-l2-c3.m4a"]
+        },
+        {
+          "lessonId": "u3-l3",
+          "officialOrder": 3,
+          "officialTitleVerbatim": "Pie Charts",
+          "textbookPages": [60, 68],
+          "kcIds": ["u3.l3.pie_central_angle", "term.pie_chart"],
+          "audioFiles": ["audio/u3-l3-c1.m4a", "audio/u3-l3-c2.m4a", "audio/u3-l3-c3.m4a"]
+        }
+      ]
+    },
+    {
+      "unitId": "u4",
+      "officialOrder": 4,
+      "officialTitleVerbatim": "Geometry & Measurement",
+      "dataFile": "unit-04.json",
+      "status": "ready",
+      "lessons": [
+        {
+          "lessonId": "u4-l1",
+          "officialOrder": 1,
+          "officialTitleVerbatim": "Types of Angles and Relations between Angles",
+          "textbookPages": [69, 76],
+          "kcIds": ["u4.l1.angle_types", "u4.l1.angle_relations", "term.reflex_angle", "term.complementary_supplementary", "term.vertically_opposite"],
+          "audioFiles": ["audio/u4-l1-c1.m4a", "audio/u4-l1-c2.m4a", "audio/u4-l1-c3.m4a", "audio/u4-l1-c4.m4a"]
+        },
+        {
+          "lessonId": "u4-l2",
+          "officialOrder": 2,
+          "officialTitleVerbatim": "Parallelism",
+          "textbookPages": [77, 83],
+          "kcIds": ["u4.l2.parallel_fzu", "u4.l2.parallel_proof_beak", "term.transversal", "term.corresponding_alternating"],
+          "audioFiles": ["audio/u4-l2-c1.m4a", "audio/u4-l2-c2.m4a", "audio/u4-l2-c3.m4a"]
+        },
+        {
+          "lessonId": "u4-l3",
+          "officialOrder": 3,
+          "officialTitleVerbatim": "Triangle",
+          "textbookPages": [84, 89],
+          "kcIds": ["u4.l3.triangle_angles", "u4.l3.triangle_inequality", "term.exterior_angle", "term.triangle_inequality"],
+          "audioFiles": ["audio/u4-l3-c1.m4a", "audio/u4-l3-c2.m4a", "audio/u4-l3-c3.m4a"]
+        },
+        {
+          "lessonId": "u4-l4",
+          "officialOrder": 4,
+          "officialTitleVerbatim": "Quadrilaterals",
+          "textbookPages": [90, 97],
+          "kcIds": ["u4.l4.quad_parallelogram", "u4.l4.special_parallelograms", "term.parallelogram", "term.trapezium", "term.rhombus_rectangle_square"],
+          "audioFiles": ["audio/u4-l4-c1.m4a", "audio/u4-l4-c2.m4a", "audio/u4-l4-c3.m4a", "audio/u4-l4-c4.m4a"]
+        },
+        {
+          "lessonId": "u4-l5",
+          "officialOrder": 5,
+          "officialTitleVerbatim": "Polygons",
+          "textbookPages": [98, 103],
+          "kcIds": ["u4.l5.polygon_angles", "u4.l5.symmetry_axes", "term.convex_concave", "term.regular_polygon", "term.axis_of_symmetry"],
+          "audioFiles": ["audio/u4-l5-c1.m4a", "audio/u4-l5-c2.m4a", "audio/u4-l5-c3.m4a"]
+        },
+        {
+          "lessonId": "u4-l6",
+          "officialOrder": 6,
+          "officialTitleVerbatim": "Coordinates",
+          "textbookPages": [104, 112],
+          "kcIds": ["u4.l6.coord_quadrants_proj", "u4.l6.midpoint_fourth_vertex", "term.projection", "term.midpoint"],
+          "audioFiles": ["audio/u4-l6-c1.m4a", "audio/u4-l6-c2.m4a", "audio/u4-l6-c3.m4a"]
+        }
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "examId": "math-prep1-exam1",
+      "titleAr": "امتحان الوحدة الأولى الرسمي — الأعداد والعمليات عليها",
+      "titleEn": "Unit 1 Official Assessment — Numbers and Their Operations",
+      "unitScope": ["u1"],
+      "dataFile": "exam/math-prep1-exam1.json"
+    },
+    {
+      "examId": "math-prep1-exam2",
+      "titleAr": "امتحان الوحدة الثانية الرسمي — الجبر",
+      "titleEn": "Unit 2 Official Assessment — Algebra",
+      "unitScope": ["u2"],
+      "dataFile": "exam/math-prep1-exam2.json"
+    },
+    {
+      "examId": "math-prep1-exam3",
+      "titleAr": "امتحان الوحدة الثالثة الرسمي — الإحصاء",
+      "titleEn": "Unit 3 Official Assessment — Statistics",
+      "unitScope": ["u3"],
+      "dataFile": "exam/math-prep1-exam3.json"
+    },
+    {
+      "examId": "math-prep1-exam4",
+      "titleAr": "امتحان الوحدة الرابعة الرسمي — الهندسة والقياس",
+      "titleEn": "Unit 4 Official Assessment — Geometry & Measurement",
+      "unitScope": ["u4"],
+      "dataFile": "exam/math-prep1-exam4.json"
+    },
+    {
+      "examId": "math-prep1-final-a",
+      "titleAr": "الامتحان الشامل النهائي للترم الأول — نموذج الوزارة (A)",
+      "titleEn": "Term 1 Comprehensive Final Exam — Official Model A",
+      "unitScope": ["u1", "u2", "u3", "u4"],
+      "dataFile": "exam/math-prep1-final-a.json"
+    },
+    {
+      "examId": "math-prep1-final-b",
+      "titleAr": "الامتحان الشامل النهائي للترم الأول — نموذج الوزارة (B)",
+      "titleEn": "Term 1 Comprehensive Final Exam — Official Model B",
+      "unitScope": ["u1", "u2", "u3", "u4"],
+      "dataFile": "exam/math-prep1-final-b.json"
+    },
+    {
+      "examId": "math-prep1-final-c",
+      "titleAr": "الامتحان الشامل النهائي للترم الأول — نموذج الوزارة (C)",
+      "titleEn": "Term 1 Comprehensive Final Exam — Official Model C",
+      "unitScope": ["u1", "u2", "u3", "u4"],
+      "dataFile": "exam/math-prep1-final-c.json"
+    }
+  ]
+}

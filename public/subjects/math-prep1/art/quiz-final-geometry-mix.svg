@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-label="Final Exam Figure: Parallel Lines & Angles at a Point">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8FF"/>
+      <stop offset="100%" stop-color="#F2EFFC"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4B3F99"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D95B72"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#248F68"/>
+    </marker>
+  </defs>
+  <rect width="440" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="438.5" height="238.5" rx="15.5" fill="none" stroke="#DDD6F3" stroke-width="1.5"/>
+  <text x="16" y="24" font-family="system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="800" fill="#2D235C">Final Exam Figure: Parallel Lines & Angles at a Point</text>
+  
+    <!-- Left: M1 || M2 with (x+10)° and 70° -->
+    <rect x="14" y="38" width="198" height="186" rx="12" fill="#FFFFFF" stroke="#E2DCF5"/>
+    <text x="113" y="56" text-anchor="middle" font-size="10.5" font-weight="800" fill="#6C5CE7" font-family="system-ui,sans-serif">Fig (1): M₁ ∥ M₂</text>
+    <line x1="34" y1="104" x2="196" y2="104" stroke="#6C5CE7" stroke-width="2.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="34" y1="166" x2="196" y2="166" stroke="#6C5CE7" stroke-width="2.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="128" y1="68" x2="80" y2="204" stroke="#D95B72" stroke-width="2.5"/>
+    <text x="130" y="96" font-size="10.5" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">(x+10)°</text>
+    <text x="108" y="158" font-size="11" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">70°</text>
+    <text x="113" y="216" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4B3F99" font-family="system-ui,sans-serif">Find x</text>
+
+    <!-- Right: Accumulative angles around M: 90°, 140°, 100°, x° -->
+    <rect x="226" y="38" width="200" height="186" rx="12" fill="#FFFFFF" stroke="#E2DCF5"/>
+    <text x="326" y="56" text-anchor="middle" font-size="10.5" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">Fig (2): MA ⊥ ME</text>
+    <circle cx="326" cy="134" r="3.5" fill="#D95B72"/>
+    <line x1="326" y1="134" x2="326" y2="74" stroke="#4B3F99" stroke-width="2.5" marker-end="url(#arr)"/>
+    <line x1="326" y1="134" x2="254" y2="134" stroke="#4B3F99" stroke-width="2.5" marker-end="url(#arr)"/>
+    <line x1="326" y1="134" x2="386" y2="166" stroke="#4B3F99" stroke-width="2.5" marker-end="url(#arr)"/>
+    <line x1="326" y1="134" x2="286" y2="188" stroke="#4B3F99" stroke-width="2.5" marker-end="url(#arr)"/>
+    <rect x="312" y="120" width="14" height="14" fill="none" stroke="#D95B72" stroke-width="2"/>
+    <text x="334" y="76" font-size="10" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">A</text>
+    <text x="246" y="138" font-size="10" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">E</text>
+    <text x="392" y="172" font-size="10" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">B</text>
+    <text x="276" y="198" font-size="10" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">D</text>
+    <text x="366" y="116" font-size="11" font-weight="800" fill="#6C5CE7" font-family="system-ui,sans-serif">140°</text>
+    <text x="342" y="178" font-size="11" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">100°</text>
+    <text x="282" y="160" font-size="11" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">? °</text>
+    <text x="326" y="216" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4B3F99" font-family="system-ui,sans-serif">Find m(∠EMD)</text>
+    
+</svg>

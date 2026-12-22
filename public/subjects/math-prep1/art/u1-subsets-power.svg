@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="16" fill="#FAF7F5"/>
+  <text x="20" y="27" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#251F3B">Subsets (⊂) &amp; Number of Subsets = 2ⁿ</text>
+  <!-- Left: Nested Venn B ⊂ A -->
+  <rect x="20" y="42" width="175" height="162" rx="12" fill="#FFFFFF" stroke="#E5E0F0" stroke-width="1.5"/>
+  <circle cx="107" cy="116" r="56" fill="#EDEAFE" stroke="#6C5CE7" stroke-width="2.2"/>
+  <text x="64" y="80" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#6C5CE7">A</text>
+  <text x="72" y="114" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#251F3B">2, 3, 5</text>
+  <circle cx="132" cy="126" r="26" fill="#FCE8EC" stroke="#D95B72" stroke-width="2"/>
+  <text x="132" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#D95B72">B</text>
+  <text x="132" y="135" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#251F3B">4, 7</text>
+  <text x="107" y="191" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#D95B72">B ⊂ A  (B inside A)</text>
+  <!-- Right: 2^n Formula -->
+  <rect x="210" y="42" width="190" height="162" rx="12" fill="#FFFFFF" stroke="#248F68" stroke-width="1.5"/>
+  <text x="305" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#248F68">Subsets of {4, 6, 8}</text>
+  <text x="305" y="82" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#251F3B">n = 3 elements → 2³ = 8 subsets</text>
+  <rect x="224" y="92" width="162" height="24" rx="6" fill="#FAF7F5"/>
+  <text x="305" y="108" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#251F3B">1 elem: {4}, {6}, {8}</text>
+  <rect x="224" y="120" width="162" height="24" rx="6" fill="#FAF7F5"/>
+  <text x="305" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#251F3B">2 elems: {4,6}, {4,8}, {6,8}</text>
+  <rect x="224" y="148" width="162" height="42" rx="8" fill="#DCF4EA"/>
+  <text x="305" y="165" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="800" fill="#248F68">Improper Subsets (Always!):</text>
+  <text x="305" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#251F3B">∅  and  {4, 6, 8}</text>
+</svg>

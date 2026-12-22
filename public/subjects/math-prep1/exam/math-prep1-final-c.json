@@ -1,0 +1,1622 @@
+{
+  "examId": "math-prep1-final-c",
+  "titleAr": "الامتحان الشامل النهائي للترم الأول — نموذج الوزارة (C)",
+  "titleEn": "Term 1 Comprehensive Final Exam — Official Model C",
+  "totalMarks": 30,
+  "suggestedMinutes": 60,
+  "source": "MOE 2026–2027 Comprehensive Term 1 Final Assessment — Official Model C (Units 1–4)",
+  "sections": [
+    {
+      "sectionId": "fc-sec1",
+      "titleEn": "First: Choose the correct answer (10 Marks)",
+      "titleAr": "أولاً: اختر الإجابة الصحيحة",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "fc-q1",
+          "lessonId": "u1-l1",
+          "kcId": "u1.l1.proportion_concept",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 6,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If 15% of x equals 20% of y, then "
+            },
+            {
+              "t": "math",
+              "latex": "x : y = \\dots",
+              "spokenAr": "x to y"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "4 : 3",
+                  "spokenAr": "4 to 3"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "3 : 4",
+                  "spokenAr": "3 to 4"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "PROC"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "5 : 4",
+                  "spokenAr": "5 to 4"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "3 : 2",
+                  "spokenAr": "3 to 2"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            }
+          ],
+          "interventionCardIds": [
+            "u1-l1-c2",
+            "u1-l1-c3"
+          ],
+          "spotlightHintAr": "15x = 20y ⇒ x/y = 20/15 = 4/3.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "x : y = 20 : 15 = 4 : 3",
+              "spokenAr": "4 إلى 3"
+            }
+          ],
+          "explanationAr": "بقسمة الطرفين نجد x : y = 4 : 3."
+        },
+        {
+          "itemId": "fc-q2",
+          "lessonId": "u1-l3",
+          "kcId": "u1.l3.sets_notation",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 17,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Which number CANNOT be the number of all subsets of any finite set?"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "36"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "16"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "64"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "128"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u1-l3-c2",
+            "u1-l3-c2-alt1"
+          ],
+          "spotlightHintAr": "عدد المجموعات الجزئية لازم يكون من قوى العدد 2 (1, 2, 4, 8, 16, 32, 64, 128)، و 36 مش منهم!",
+          "workedSolutionAr": [
+            {
+              "t": "num",
+              "v": "36"
+            }
+          ],
+          "explanationAr": "36 ليس من قوى العدد 2."
+        },
+        {
+          "itemId": "fc-q3",
+          "lessonId": "u1-l5",
+          "kcId": "u1.l5.rational_forms",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 24,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The rational number "
+            },
+            {
+              "t": "math",
+              "latex": "\\frac{3}{8}",
+              "spokenAr": "3 over 8"
+            },
+            {
+              "t": "en_text",
+              "v": " written as a decimal is ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "0.375"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "0.38"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "0.625"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "0.25"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            }
+          ],
+          "interventionCardIds": [
+            "u1-l5-c1",
+            "u1-l5-c2"
+          ],
+          "spotlightHintAr": "اضربي البسط والمقام في 125 تطلع 375/1000 = 0.375.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\frac{3 \\times 125}{8 \\times 125} = 0.375",
+              "spokenAr": "0.375"
+            }
+          ],
+          "explanationAr": "3/8 = 0.375."
+        },
+        {
+          "itemId": "fc-q4",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.like_terms_simplify",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 36,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Simplifying "
+            },
+            {
+              "t": "math",
+              "latex": "-(4x - 2y)",
+              "spokenAr": "minus (4x - 2y)"
+            },
+            {
+              "t": "en_text",
+              "v": " gives ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "-4x + 2y",
+                  "spokenAr": "negative 4x plus 2y"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "-4x - 2y",
+                  "spokenAr": "negative 4x minus 2y"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "4x - 2y",
+                  "spokenAr": "4x minus 2y"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "4x + 2y",
+                  "spokenAr": "4x plus 2y"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            }
+          ],
+          "interventionCardIds": [
+            "u2-l1-c4-alt1",
+            "u2-l1-c4"
+          ],
+          "spotlightHintAr": "السالب قبل القوس بيقلب كل إشارة جوه القوس!",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "-4x + 2y",
+              "spokenAr": "-4x + 2y"
+            }
+          ],
+          "explanationAr": "−(4x − 2y) = −4x + 2y."
+        },
+        {
+          "itemId": "fc-q5",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.solve_linear_eq",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 42,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Karma’s age now is x years. Six years ago her age was 15. Which equation represents this?"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "x - 6 = 15",
+                  "spokenAr": "x minus 6 equals 15"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "x + 6 = 15",
+                  "spokenAr": "x plus 6 equals 15"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "LANG_READ"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "6x = 15",
+                  "spokenAr": "6x equals 15"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "6 - x = 15",
+                  "spokenAr": "6 minus x equals 15"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "LANG_READ"
+            }
+          ],
+          "interventionCardIds": [
+            "u2-l2-c1",
+            "u2-l2-c4"
+          ],
+          "spotlightHintAr": "منذ 6 سنوات (6 years ago) معناها نطرح 6 من عمرها دلوقتي: x − 6 = 15.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "x - 6 = 15",
+              "spokenAr": "x - 6 = 15"
+            }
+          ],
+          "explanationAr": "المعادلة هي x − 6 = 15."
+        },
+        {
+          "itemId": "fc-q6",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 48,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Which chart is BEST for showing parts of a whole as percentages?"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Pie chart"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Stem-and-leaf plot"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Box plot"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Dot plot"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l3-c1",
+            "u3-l1-c2"
+          ],
+          "spotlightHintAr": "القطاعات الدائرية Pie Chart هي الأفضل لعرض نسب الأجزاء من الكل.",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "Pie chart"
+            }
+          ],
+          "explanationAr": "القطاعات الدائرية تُظهر نسبة كل جزء من الكل."
+        },
+        {
+          "itemId": "fc-q7",
+          "lessonId": "u4-l2",
+          "kcId": "u4.l2.parallel_fzu",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 34,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Two parallel lines are cut by a transversal. Each pair of alternating interior angles (Z-shape) are ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Equal in measure"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Supplementary"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Complementary"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Reflex"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l2-c1",
+            "u4-l2-c1-alt1"
+          ],
+          "spotlightHintAr": "الزاويتان المتبادلتان (حرف Z) متساويتان في القياس.",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "Equal in measure"
+            }
+          ],
+          "explanationAr": "الزاويتان المتبادلتان في التوازي متساويتان."
+        },
+        {
+          "itemId": "fc-q8",
+          "lessonId": "u4-l3",
+          "kcId": "u4.l3.triangle_angles",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 86,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The measure of each exterior angle of an equilateral triangle equals ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "120^{\\circ}",
+                  "spokenAr": "120 degrees"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "60^{\\circ}",
+                  "spokenAr": "60 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "180^{\\circ}",
+                  "spokenAr": "180 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "90^{\\circ}",
+                  "spokenAr": "90 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l3-c2-alt2",
+            "u4-l3-c2"
+          ],
+          "spotlightHintAr": "كل زاوية داخلة 60°، فالخارجة = 60° + 60° = 120°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "60^{\\circ} + 60^{\\circ} = 120^{\\circ}",
+              "spokenAr": "120 درجة"
+            }
+          ],
+          "explanationAr": "الزاوية الخارجة للمثلث المتساوي الأضلاع = 120°."
+        },
+        {
+          "itemId": "fc-q9",
+          "lessonId": "u4-l4",
+          "kcId": "u4.l4.special_parallelograms",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 94,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "A parallelogram with one right angle is called a ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Rectangle"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Rhombus"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Trapezium"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Pentagon"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l4-c3",
+            "u4-l4-c3-alt2"
+          ],
+          "spotlightHintAr": "متوازي أضلاع إحدى زواياه قائمة يتحول فوراً إلى مستطيل Rectangle.",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "Rectangle"
+            }
+          ],
+          "explanationAr": "متوازي الأضلاع ذو الزاوية القائمة هو المستطيل."
+        },
+        {
+          "itemId": "fc-q10",
+          "lessonId": "u4-l6",
+          "kcId": "u4.l6.coord_quadrants_proj",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 105,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The point "
+            },
+            {
+              "t": "math",
+              "latex": "(0, -5)",
+              "spokenAr": "0, negative 5"
+            },
+            {
+              "t": "en_text",
+              "v": " lies on the ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Y-axis"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "X-axis"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Third quadrant"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Fourth quadrant"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l6-c1",
+            "u4-l6-c1-alt2"
+          ],
+          "spotlightHintAr": "طالما الإحداثي الأول x = 0 تبقى النقطة على محور Y!",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "Y-axis"
+            }
+          ],
+          "explanationAr": "بما أن x = 0 فإن النقطة تقع على محور Y."
+        }
+      ]
+    },
+    {
+      "sectionId": "fc-sec2",
+      "titleEn": "Second: Complete each of the following (10 Marks)",
+      "titleAr": "ثانياً: أكمل ما يلي",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "fc-q11",
+          "lessonId": "u1-l2",
+          "kcId": "u1.l2.scale_drawing",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 9,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "A room model has scale 1 cm : 1.2 m. If the drawing length is 3 cm, the real length is ... m."
+            }
+          ],
+          "acceptedAnswers": [
+            "3.6",
+            "3.6m"
+          ],
+          "supportBank": [
+            "3.6",
+            "4.2",
+            "2.5",
+            "36"
+          ],
+          "interventionCardIds": [
+            "u1-l2-c1",
+            "u1-l2-c1-alt2"
+          ],
+          "spotlightHintAr": "اضربي 3 × 1.2 = 3.6 متر.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "3 \\times 1.2 = 3.6\\text{ m}",
+              "spokenAr": "3.6 متر"
+            }
+          ],
+          "explanationAr": "الطول الحقيقي = 3.6 م.",
+          "figureAsset": "art/quiz-room-scale.svg",
+          "figureAlt": "Room scale drawing showing 3 cm length at 1 cm : 1.2 m scale"
+        },
+        {
+          "itemId": "fc-q12",
+          "lessonId": "u1-l4",
+          "kcId": "u1.l4.integer_add_sub",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 20,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The additive inverse of "
+            },
+            {
+              "t": "math",
+              "latex": "|-9|",
+              "spokenAr": "absolute value of negative 9"
+            },
+            {
+              "t": "en_text",
+              "v": " is ..."
+            }
+          ],
+          "acceptedAnswers": [
+            "-9"
+          ],
+          "supportBank": [
+            "-9",
+            "9",
+            "0",
+            "1/9"
+          ],
+          "interventionCardIds": [
+            "u1-l4-c1",
+            "u1-l4-c2"
+          ],
+          "spotlightHintAr": "القيمة المطلقة |-9| = 9، ومعكوسها الجمعي هو -9!",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "|-9| = 9 \\to -9",
+              "spokenAr": "سالب 9"
+            }
+          ],
+          "explanationAr": "المعكوس الجمعي للعدد 9 هو −9."
+        },
+        {
+          "itemId": "fc-q13",
+          "lessonId": "u2-l1",
+          "kcId": "u2.l1.like_terms_simplify",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 37,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The numerical value of "
+            },
+            {
+              "t": "math",
+              "latex": "5a + 3b",
+              "spokenAr": "5a + 3b"
+            },
+            {
+              "t": "en_text",
+              "v": " when "
+            },
+            {
+              "t": "math",
+              "latex": "a = 2, b = 1",
+              "spokenAr": "a=2, b=1"
+            },
+            {
+              "t": "en_text",
+              "v": " is ..."
+            }
+          ],
+          "acceptedAnswers": [
+            "13"
+          ],
+          "supportBank": [
+            "13",
+            "11",
+            "8",
+            "16"
+          ],
+          "interventionCardIds": [
+            "u2-l1-c4-alt2",
+            "u2-l1-c2"
+          ],
+          "spotlightHintAr": "5(2) + 3(1) = 10 + 3 = 13.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "10 + 3 = 13",
+              "spokenAr": "13"
+            }
+          ],
+          "explanationAr": "القيمة العددية = 13."
+        },
+        {
+          "itemId": "fc-q14",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.solve_linear_eq",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 43,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In "
+            },
+            {
+              "t": "math",
+              "latex": "\\mathbb{Q}",
+              "spokenAr": "Q"
+            },
+            {
+              "t": "en_text",
+              "v": ", the solution of "
+            },
+            {
+              "t": "math",
+              "latex": "2x + 5 = 12 + 3x",
+              "spokenAr": "2x+5 = 12+3x"
+            },
+            {
+              "t": "en_text",
+              "v": " is "
+            },
+            {
+              "t": "math",
+              "latex": "x = \\dots",
+              "spokenAr": "x equals"
+            }
+          ],
+          "acceptedAnswers": [
+            "-7"
+          ],
+          "supportBank": [
+            "-7",
+            "7",
+            "17",
+            "-17"
+          ],
+          "interventionCardIds": [
+            "u2-l2-c3",
+            "u2-l2-c3-alt1"
+          ],
+          "spotlightHintAr": "5 − 12 = 3x − 2x ⇒ −7 = x.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "x = -7",
+              "spokenAr": "سالب 7"
+            }
+          ],
+          "explanationAr": "x = −7."
+        },
+        {
+          "itemId": "fc-q15",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 57,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If "
+            },
+            {
+              "t": "math",
+              "latex": "\\sum(f \\cdot x) = 120",
+              "spokenAr": "sum f x = 120"
+            },
+            {
+              "t": "en_text",
+              "v": " and "
+            },
+            {
+              "t": "math",
+              "latex": "\\sum f = 15",
+              "spokenAr": "sum f = 15"
+            },
+            {
+              "t": "en_text",
+              "v": ", then the arithmetic mean is ..."
+            }
+          ],
+          "acceptedAnswers": [
+            "8"
+          ],
+          "supportBank": [
+            "8",
+            "6",
+            "10",
+            "12"
+          ],
+          "interventionCardIds": [
+            "u3-l2-c2",
+            "u3-l2-c2-alt1"
+          ],
+          "spotlightHintAr": "120 ÷ 15 = 8.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "120 \\div 15 = 8",
+              "spokenAr": "8"
+            }
+          ],
+          "explanationAr": "الوسط الحسابي = 8."
+        },
+        {
+          "itemId": "fc-q16",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 63,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In a pie chart of 400 students, a sector with central angle "
+            },
+            {
+              "t": "math",
+              "latex": "90^{\\circ}",
+              "spokenAr": "90 degrees"
+            },
+            {
+              "t": "en_text",
+              "v": " represents ... students."
+            }
+          ],
+          "acceptedAnswers": [
+            "100"
+          ],
+          "supportBank": [
+            "100",
+            "90",
+            "200",
+            "50"
+          ],
+          "interventionCardIds": [
+            "u3-l3-c3",
+            "u3-l3-c1"
+          ],
+          "spotlightHintAr": "90° يعني ربع الدايرة، وربع الـ 400 هو 100 طالب.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\frac{90}{360} \\times 400 = 100",
+              "spokenAr": "100 طالب"
+            }
+          ],
+          "explanationAr": "عدد الطلاب = 100."
+        },
+        {
+          "itemId": "fc-q17",
+          "lessonId": "u4-l1",
+          "kcId": "u4.l1.angle_relations",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 45,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Angles around a point measure "
+            },
+            {
+              "t": "math",
+              "latex": "140^{\\circ}, 90^{\\circ}, x^{\\circ}, x^{\\circ}",
+              "spokenAr": "140, 90, x, x"
+            },
+            {
+              "t": "en_text",
+              "v": ". Find the value of x."
+            }
+          ],
+          "acceptedAnswers": [
+            "65",
+            "65°"
+          ],
+          "supportBank": [
+            "65",
+            "130",
+            "55",
+            "70"
+          ],
+          "interventionCardIds": [
+            "u4-l1-c4",
+            "u4-l1-c4-alt1"
+          ],
+          "spotlightHintAr": "2x = 360 − (140 + 90) = 130 ⇒ x = 65.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "2x = 130 \\Rightarrow x = 65",
+              "spokenAr": "65"
+            }
+          ],
+          "explanationAr": "x = 65."
+        },
+        {
+          "itemId": "fc-q18",
+          "lessonId": "u4-l3",
+          "kcId": "u4.l3.triangle_angles",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 46,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If the sum of two angles in a triangle is "
+            },
+            {
+              "t": "math",
+              "latex": "145^{\\circ}",
+              "spokenAr": "145 degrees"
+            },
+            {
+              "t": "en_text",
+              "v": ", the third angle measures ...°"
+            }
+          ],
+          "acceptedAnswers": [
+            "35",
+            "35°"
+          ],
+          "supportBank": [
+            "35",
+            "45",
+            "25",
+            "55"
+          ],
+          "interventionCardIds": [
+            "u4-l3-c1",
+            "u4-l3-c1-alt1"
+          ],
+          "spotlightHintAr": "180° − 145° = 35°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "180^{\\circ} - 145^{\\circ} = 35^{\\circ}",
+              "spokenAr": "35 درجة"
+            }
+          ],
+          "explanationAr": "الزاوية الثالثة = 35°."
+        },
+        {
+          "itemId": "fc-q19",
+          "lessonId": "u4-l5",
+          "kcId": "u4.l5.symmetry_axes",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 48,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The number of axes of symmetry of an isosceles triangle is ..."
+            }
+          ],
+          "acceptedAnswers": [
+            "1"
+          ],
+          "supportBank": [
+            "1",
+            "3",
+            "2",
+            "0"
+          ],
+          "interventionCardIds": [
+            "u4-l5-c3",
+            "u4-l5-c3-alt1"
+          ],
+          "spotlightHintAr": "المثلث المتساوي الساقين له محور تماثل واحد فقط.",
+          "workedSolutionAr": [
+            {
+              "t": "num",
+              "v": "1"
+            }
+          ],
+          "explanationAr": "له محور تماثل واحد (1)."
+        },
+        {
+          "itemId": "fc-q20",
+          "lessonId": "u4-l6",
+          "kcId": "u4.l6.coord_quadrants_proj",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 106,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The projection of the point "
+            },
+            {
+              "t": "math",
+              "latex": "(-5, 8)",
+              "spokenAr": "-5, 8"
+            },
+            {
+              "t": "en_text",
+              "v": " on the X-axis is ..."
+            }
+          ],
+          "acceptedAnswers": [
+            "(-5,0)",
+            "(-5, 0)",
+            "-5,0",
+            "-5, 0"
+          ],
+          "supportBank": [
+            "(-5,0)",
+            "(0,8)",
+            "(5,0)",
+            "(0,-5)"
+          ],
+          "interventionCardIds": [
+            "u4-l6-c2",
+            "u4-l6-c2-alt2"
+          ],
+          "spotlightHintAr": "على محور X بنسيب -5 ونصفّر الـ y فتبقى (-5, 0).",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "(-5, 0)",
+              "spokenAr": "(-5, 0)"
+            }
+          ],
+          "explanationAr": "المسقط هو (−5, 0)."
+        }
+      ]
+    },
+    {
+      "sectionId": "fc-sec3",
+      "titleEn": "Third: Multi-Step Problems & Geometry Proofs (10 Marks)",
+      "titleAr": "ثالثاً: المسائل المقالية والبرهان",
+      "marksPerItem": 2,
+      "items": [
+        {
+          "itemId": "fc-q21",
+          "lessonId": "u1-l2",
+          "kcId": "u1.l2.proportional_division",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 12,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Three partners shared a profit of 7,200 LE in the ratio "
+            },
+            {
+              "t": "math",
+              "latex": "3 : 4 : 5",
+              "spokenAr": "3 to 4 to 5"
+            },
+            {
+              "t": "en_text",
+              "v": ". Find the value of one part and the third partner’s share."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: قيمة الجزء الواحد (7200 ÷ 12)",
+              "labelEn": "Step 1: Value of one part (7,200 ÷ (3+4+5)) in LE",
+              "expectedExpr": "600",
+              "numericAnswer": 600,
+              "tolerance": 0.01,
+              "unit": "LE",
+              "hintAr": "مجموع الأجزاء 12، و 7200 ÷ 12 = 600 جنيه."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 2: نصيب الشريك الثالث (5 × 600)",
+              "labelEn": "Step 2: Third partner’s share (5 × 600) in LE",
+              "expectedExpr": "3000",
+              "numericAnswer": 3000,
+              "tolerance": 0.01,
+              "unit": "LE",
+              "hintAr": "5 × 600 = 3,000 جنيه."
+            }
+          ],
+          "interventionCardIds": [
+            "u1-l2-c2",
+            "u1-l2-c2-alt1"
+          ],
+          "spotlightHintAr": "مجموع الأجزاء = 12، قيمة الجزء = 600، ونصيب الثالث = 5 × 600.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "600 \\times 5 = 3,000\\text{ LE}",
+              "spokenAr": "3000 جنيه"
+            }
+          ],
+          "explanationAr": "قيمة الجزء 600 جنيه ونصيب الثالث 3,000 جنيه."
+        },
+        {
+          "itemId": "fc-q22",
+          "lessonId": "u2-l2",
+          "kcId": "u2.l2.solve_linear_eq",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 45,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Solve in "
+            },
+            {
+              "t": "math",
+              "latex": "\\mathbb{Q}",
+              "spokenAr": "Q"
+            },
+            {
+              "t": "en_text",
+              "v": ": "
+            },
+            {
+              "t": "math",
+              "latex": "2(x + 3) = 3(1 - x)",
+              "spokenAr": "2(x+3) = 3(1-x)"
+            },
+            {
+              "t": "en_text",
+              "v": ". Enter the simplified coefficient of x on the left and the final value of x."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: معامل x بعد التجميع (2x + 3x)",
+              "labelEn": "Step 1: Combined coefficient of x (2x + 3x)",
+              "expectedExpr": "5",
+              "numericAnswer": 5,
+              "tolerance": 0.01,
+              "hintAr": "2x + 6 = 3 − 3x ⇒ 5x = −3."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 2: قيمة x النهائية (بالعشري −0.6)",
+              "labelEn": "Step 2: Final value of x (−3 ÷ 5 as decimal)",
+              "expectedExpr": "-0.6",
+              "numericAnswer": -0.6,
+              "tolerance": 0.01,
+              "hintAr": "−3 ÷ 5 = −0.6."
+            }
+          ],
+          "interventionCardIds": [
+            "u2-l2-c3",
+            "u2-l1-c4"
+          ],
+          "spotlightHintAr": "فكّي الأقواس: 2x + 6 = 3 − 3x ⇒ 5x = −3 ⇒ x = −3/5 = −0.6.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "5x = -3 \\Rightarrow x = -\\frac{3}{5} = -0.6",
+              "spokenAr": "-0.6"
+            }
+          ],
+          "explanationAr": "حل المعادلة هو x = −3/5 = −0.6."
+        },
+        {
+          "itemId": "fc-q23",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 50,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "From the opposite box plot (min = 12, Q1 = 14, median = 16, Q3 = 22, max = 24), find the Interquartile Range (IQR = Q3 − Q1) and the full Range."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: المدى الربيعي IQR (22 − 14)",
+              "labelEn": "Step 1: Interquartile Range IQR (Q3 − Q1)",
+              "expectedExpr": "8",
+              "numericAnswer": 8,
+              "tolerance": 0.01,
+              "hintAr": "22 − 14 = 8."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 2: المدى الكلي Range (24 − 12)",
+              "labelEn": "Step 2: Full Range (Max − Min)",
+              "expectedExpr": "12",
+              "numericAnswer": 12,
+              "tolerance": 0.01,
+              "hintAr": "24 − 12 = 12."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l1-c3",
+            "u3-l1-c3-alt2"
+          ],
+          "spotlightHintAr": "IQR = Q3 − Q1 = 8، و Range = Max − Min = 12.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\text{IQR} = 8,\\quad \\text{Range} = 12",
+              "spokenAr": "8 و 12"
+            }
+          ],
+          "explanationAr": "المدى الربيعي 8 والمدى الكلي 12.",
+          "figureAsset": "art/quiz-boxplot-stem.svg",
+          "figureAlt": "Box plot showing 12, 14, 16, 22, 24"
+        },
+        {
+          "itemId": "fc-q24",
+          "lessonId": "u4-l2",
+          "kcId": "u4.l2.parallel_proof_beak",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 45,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In a parallel-rays beak figure "
+            },
+            {
+              "t": "math",
+              "latex": "\\vec{AB} \\parallel \\vec{CD} \\parallel \\vec{EF}",
+              "spokenAr": "AB parallel CD parallel EF"
+            },
+            {
+              "t": "en_text",
+              "v": ", upper alternating angle is "
+            },
+            {
+              "t": "math",
+              "latex": "70^{\\circ}",
+              "spokenAr": "70"
+            },
+            {
+              "t": "en_text",
+              "v": " and lower alternating angle is "
+            },
+            {
+              "t": "math",
+              "latex": "60^{\\circ}",
+              "spokenAr": "60"
+            },
+            {
+              "t": "en_text",
+              "v": ". Find the total angle "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle ACE)",
+              "spokenAr": "angle ACE"
+            },
+            {
+              "t": "en_text",
+              "v": "."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: قياس الجزء العلوي ∠ACD بالتبادل",
+              "labelEn": "Step 1: Upper part m(∠ACD) by alternating angles",
+              "expectedExpr": "70",
+              "numericAnswer": 70,
+              "tolerance": 0.01,
+              "unit": "°",
+              "hintAr": "بالتبادل = 70°."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 2: قياس ∠ACE الكلي (70 + 60)",
+              "labelEn": "Step 2: Total m(∠ACE) = 70° + 60°",
+              "expectedExpr": "130",
+              "numericAnswer": 130,
+              "tolerance": 0.01,
+              "unit": "°",
+              "hintAr": "70 + 60 = 130°."
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l2-c3-alt1",
+            "u4-l2-c3"
+          ],
+          "spotlightHintAr": "حرف Z فوق (70°) + حرف Z تحت (60°) = 130°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "70^{\\circ} + 60^{\\circ} = 130^{\\circ}",
+              "spokenAr": "130 درجة"
+            }
+          ],
+          "explanationAr": "m(∠ACE) = 70° + 60° = 130°.",
+          "figureAsset": "art/quiz-final-geometry-mix.svg",
+          "figureAlt": "Geometry diagram showing parallel lines and angle relations"
+        },
+        {
+          "itemId": "fc-q25",
+          "lessonId": "u4-l4",
+          "kcId": "u4.l4.quad_parallelogram",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 44,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In a parallelogram, the diagonals intersect at M where "
+            },
+            {
+              "t": "math",
+              "latex": "MD = 3y",
+              "spokenAr": "3y"
+            },
+            {
+              "t": "en_text",
+              "v": ", "
+            },
+            {
+              "t": "math",
+              "latex": "MB = 12\\text{ m}",
+              "spokenAr": "12 m"
+            },
+            {
+              "t": "en_text",
+              "v": ", "
+            },
+            {
+              "t": "math",
+              "latex": "MA = x + 7",
+              "spokenAr": "x+7"
+            },
+            {
+              "t": "en_text",
+              "v": ", and "
+            },
+            {
+              "t": "math",
+              "latex": "MC = 9\\text{ m}",
+              "spokenAr": "9 m"
+            },
+            {
+              "t": "en_text",
+              "v": ". Find x and y."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: قيمة x (من x + 7 = 9)",
+              "labelEn": "Step 1: Value of x (from MA = MC → x + 7 = 9)",
+              "expectedExpr": "2",
+              "numericAnswer": 2,
+              "tolerance": 0.01,
+              "hintAr": "9 − 7 = 2."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 2: قيمة y (من 3y = 12)",
+              "labelEn": "Step 2: Value of y (from MD = MB → 3y = 12)",
+              "expectedExpr": "4",
+              "numericAnswer": 4,
+              "tolerance": 0.01,
+              "hintAr": "12 ÷ 3 = 4."
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l4-c2-alt2",
+            "u4-l4-c2"
+          ],
+          "spotlightHintAr": "القطران ينصّف كل منهما الآخر: MA = MC و MD = MB.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "x = 2,\\quad y = 4",
+              "spokenAr": "x=2, y=4"
+            }
+          ],
+          "explanationAr": "قيمة x = 2 وقيمة y = 4.",
+          "figureAsset": "art/u4-parallelogram-diagonals.svg",
+          "figureAlt": "Parallelogram with intersecting diagonals bisecting each other at M"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4532 @@
+{
+  "unitId": "u3",
+  "officialOrder": 3,
+  "officialTitleVerbatim": "Statistics",
+  "lessons": [
+    {
+      "lessonId": "u3-l1",
+      "officialOrder": 1,
+      "officialTitleVerbatim": "Organizing Data",
+      "textbookPages": [
+        47,
+        54
+      ],
+      "summaryAr": "الفرق بين السؤال الإحصائي وغير الإحصائي، ومخططات التمثيل (النقاط والأعمدة والمدرج والساق والأوراق والصندوق)، وكشف الرسوم البيانية المضللة.",
+      "cards": [
+        {
+          "cardId": "u3-l1-c1",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "newAtoms": 1,
+          "kind": "concept",
+          "sourcePage": 47,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "إمتى السؤال يبقى "
+            },
+            {
+              "t": "en",
+              "v": "Statistical Question",
+              "arGloss": "سؤال إحصائي",
+              "termKcId": "term.statistical_question"
+            },
+            {
+              "t": "ar",
+              "v": "؟"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "السؤال الإحصائي بيطلع إجابات مختلفة من مجموعة أشخاص. لو الإجابة واحدة ثابتة بس، يبقى غير إحصائي زي عدد شهور السنة."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-charts-compare.svg",
+            "zoomable": true,
+            "altAr": "مقارنة مخطط النقاط والأعمدة والمدرج التكراري"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "أي سؤال في دول يعتبر "
+              },
+              {
+                "t": "en",
+                "v": "Statistical Question",
+                "arGloss": "سؤال إحصائي",
+                "termKcId": "term.statistical_question"
+              },
+              {
+                "t": "ar",
+                "v": "؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "How many hours do Prep 1 students study math daily?"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "برافو يا سندريلا! كل طالب هيقول عدد ساعات مختلف، يعني فيها جمع بيانات وتنوّع."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "How many months are in a year?"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "قربتي! عدد شهور السنة 12 شهر ثابتة عند كل الناس، فده سؤال غير إحصائي."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "How many children are in your family?"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "خلي بالك! ده بيسأل عن عيلتك إنتي بس، يعني إجابة واحدة بس مش مجموعة بيانات."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c1.m4a",
+            "durationSec": 32,
+            "speechAr": "بصي يا سندريلا، الإحصاء ده ممتع أوي عشان بيحكي قصص بالأرقام. أول حاجة نعرفها هي الفرق بين السؤال الإحصائي Statistical Question والسؤال غير الإحصائي. لو سألتك: كم شهر في السنة؟ الإجابة 12 عند أي حد في الدنيا، يبقى ده غير إحصائي. نفس الكلام لو سألتك عن عدد إخواتك إنتي بس! لكن لو سألت طلاب أولى إعدادي كلهم: بتذاكروا رياضة كام ساعة في اليوم؟ هنا كل بنت هتقول رقم مختلف، وهنجمع بيانات كتير — ده بالظبط السؤال الإحصائي!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "السؤال الإحصائي بيجمع إجابات متنوعة من مجموعة، أما السؤال بإجابة واحدة ثابتة فغير إحصائي."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c1-alt1",
+            "u3-l1-c1-alt2"
+          ]
+        },
+        {
+          "cardId": "u3-l1-c2",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "newAtoms": 1,
+          "kind": "concept",
+          "sourcePage": 48,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "مين بيعرض البيانات الحقيقية ومين بيستخدم فترات زي "
+            },
+            {
+              "t": "en",
+              "v": "Histogram",
+              "arGloss": "المدرج التكراري",
+              "termKcId": "term.histogram"
+            },
+            {
+              "t": "ar",
+              "v": "؟"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "مخطط النقاط والأعمدة و"
+            },
+            {
+              "t": "en",
+              "v": "Stem-and-Leaf Plot",
+              "arGloss": "الساق والأوراق",
+              "termKcId": "term.stem_and_leaf"
+            },
+            {
+              "t": "ar",
+              "v": " بيظهروا القيم الحقيقية. أما الـ "
+            },
+            {
+              "t": "en",
+              "v": "Histogram",
+              "arGloss": "المدرج التكراري",
+              "termKcId": "term.histogram"
+            },
+            {
+              "t": "ar",
+              "v": " والـ "
+            },
+            {
+              "t": "en",
+              "v": "Box Plot",
+              "arGloss": "الصندوق",
+              "termKcId": "term.box_plot"
+            },
+            {
+              "t": "ar",
+              "v": " فلا يظهران القيم الفردية."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-charts-compare.svg",
+            "zoomable": true,
+            "altAr": "الفرق بين التمثيلات اللي بتعرض قيم حقيقية والمدرج التكراري"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "أي تمثيل بياني في دول مش بيعرض القيم الفردية الحقيقية للبيانات؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Histogram & Box Plot"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "ممتازة يا سندريلا! المدرج بيجمع الأرقام في فترات، والصندوق بيعرض 5 ملخصات بس."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Dot Plot & Stem-and-Leaf Plot"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "دول بيعرضوا كل رقم فردي حقيقي بوضوح! افتكري مين اللي بيخبي الأرقام الفردية."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Bar Graph"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "الأعمدة البيانية بتوضح قيمة كل فئة بالظبط وبينها مسافات."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c2.m4a",
+            "durationSec": 34,
+            "speechAr": "سؤال امتحان الوزارة المضمون في الدرس ده يا سندريلا: مين من الرسوم البيانية بيعرض البيانات الحقيقية الفردية؟ احفظيهم كفريقين! الفريق الأول بيعرض الأرقام الحقيقية زي ما هي: Dot Plot ومخطط الأعمدة Bar Graph ومخطط الساق والأوراق Stem-and-Leaf Plot. الفريق التاني مش بيعرض الأرقام الفردية: Histogram المدرج التكراري عشان أعمدته متلاصقة بتمثل فترات زي من 10 لـ 20، و Box Plot الصندوق عشان بيدّينا 5 أرقام ملخصة بس!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "مخطط النقاط والأعمدة والساق والأوراق يعرضون القيم الحقيقية، أما المدرج التكراري والصندوق فلا."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c2-alt1",
+            "u3-l1-c2-alt2"
+          ]
+        },
+        {
+          "cardId": "u3-l1-c3",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "newAtoms": 1,
+          "kind": "worked_step",
+          "sourcePage": 50,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "قراءة "
+            },
+            {
+              "t": "en",
+              "v": "Stem-and-Leaf Plot",
+              "arGloss": "الساق والأوراق",
+              "termKcId": "term.stem_and_leaf"
+            },
+            {
+              "t": "ar",
+              "v": " و "
+            },
+            {
+              "t": "en",
+              "v": "Box Plot",
+              "arGloss": "مخطط الصندوق",
+              "termKcId": "term.box_plot"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "في الساق والأوراق: الساق هي العشرات والأوراق هي الآحاد مترتبة تصاعدياً مع المفتاح "
+            },
+            {
+              "t": "math",
+              "latex": "2|8 = 28",
+              "spokenAr": "2 خط 8 يعني 28"
+            },
+            {
+              "t": "ar",
+              "v": ". والـ "
+            },
+            {
+              "t": "en",
+              "v": "Box Plot",
+              "arGloss": "مخطط الصندوق",
+              "termKcId": "term.box_plot"
+            },
+            {
+              "t": "ar",
+              "v": " أسهل رسم لقراءة "
+            },
+            {
+              "t": "math",
+              "latex": "Q_1, \\text{Median}, Q_3",
+              "spokenAr": "الربع الأول والوسيط والربع الثالث"
+            },
+            {
+              "t": "ar",
+              "v": "."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-stem-box-plot.svg",
+            "zoomable": true,
+            "altAr": "مخطط الساق والأوراق ومخطط الصندوق بالخمس قيم والمدى"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "من مخطط الصندوق في الرسم ("
+              },
+              {
+                "t": "math",
+                "latex": "12, 14, 16, 22, 24",
+                "spokenAr": "12 و 14 و 16 و 22 و 24"
+              },
+              {
+                "t": "ar",
+                "v": ")، قيمة الـ "
+              },
+              {
+                "t": "en_text",
+                "v": "Range"
+              },
+              {
+                "t": "ar",
+                "v": " كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "24 - 12 = 12",
+                    "spokenAr": "24 ناقص 12 يساوي 12"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "عاش يا سندريلا! المدى Range = أكبر قيمة ناقص أصغر قيمة = 24 − 12 = 12."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "16",
+                    "spokenAr": "16"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "TERM",
+                "feedbackAr": "الـ 16 دي هي الـ Median (الخط اللي جوه الصندوق)، إنما الـ Range = Max − Min."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "22 - 14 = 8",
+                    "spokenAr": "22 ناقص 14 يساوي 8"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "قربتي! ده الفرق بين Q3 و Q1، لكن الـ Range بياخد الطرفين الكبار: Max − Min."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c3.m4a",
+            "durationSec": 36,
+            "speechAr": "تعالي نشوف أحلى مخططين في الإحصاء يا سندريلا! الأول Stem-and-Leaf Plot يعني الساق والأوراق. الرقم 28 نقسمه: العشرات 2 تروح عند الـ Stem، والآحاد 8 تروح عند الـ Leaf، ولازم نرتب الأوراق من الصغير للكبير ونكتب المفتاح Key: 2 bar 8 means 28. التاني هو Box Plot مخطط الصندوق، وده أسهل رسم تجيبي منه الـ 5 أرقام بسرعة: أصغر قيمة Min، الربع الأول Q1، الخط اللي في النص Median، الربع التالت Q3، وأكبر قيمة Max. ومتنسِيش: المدى Range يساوي Max minus Min!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "في الساق والأوراق نرتب الآحاد تصاعدياً مع المفتاح، وفي مخطط الصندوق نرى القيم الخمس والمدى Max − Min."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c3-alt1",
+            "u3-l1-c3-alt2"
+          ]
+        },
+        {
+          "cardId": "u3-l1-c4",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "newAtoms": 1,
+          "kind": "concept",
+          "sourcePage": 52,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "إزاي نكشف الرسم البياني المضلل؟"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "الرسم البياني بيكون مضلل ("
+            },
+            {
+              "t": "en_text",
+              "v": "Misleading"
+            },
+            {
+              "t": "ar",
+              "v": ") لسببين: إما المحور الرأسي مش بيبدأ من "
+            },
+            {
+              "t": "math",
+              "latex": "0",
+              "spokenAr": "صفر"
+            },
+            {
+              "t": "ar",
+              "v": "، أو التدريج بتاعه غير متساوي المسافات!"
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-misleading-graph.svg",
+            "zoomable": true,
+            "altAr": "مقارنة بين رسم مضلل لا يبدأ بالصفر ورسم عادل يبدأ بالصفر"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو لقيتي محور رأسي تدريجه "
+              },
+              {
+                "t": "math",
+                "latex": "0, 50, 100, 110, 120",
+                "spokenAr": "0 و 50 و 100 و 110 و 120"
+              },
+              {
+                "t": "ar",
+                "v": "، ليه الرسم ده مضلل؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "ar",
+                    "v": "لأن التدريج غير متساوي (Unequal scale)"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "شاطرة أوي يا سندريلا! قفز 50 وبعدين قفز 10 بس، فده تدريج غير متساوي."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "ar",
+                    "v": "لأنه لا يبدأ من الصفر"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "بصي على أول رقم: هو فعلاً بدأ بـ 0، لكن المسافات بين الأرقام مش قد بعض!"
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "ar",
+                    "v": "مش مضلل، ده رسم عادل 100%"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "لازم القفزات على المحور تكون متساوية، مرة 50 ومرة 10 ده بيخدع العين."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c4.m4a",
+            "durationSec": 30,
+            "speechAr": "إوعي الإعلانات تخدعك يا سندريلا! ساعات شركة ترسم عمود مبيعاتها أطول خمس مرات من المنافس مع إن الفرق بينهم بسيط أوي. إزاي بيعملوا الخدعة دي؟ بحاجتين اتنين بس في منهجك: أولاً إن المحور الرأسي ميبدأش من الصفر، مثلاً يبدأ من 100، فيقص الجزء اللي تحت ويكبّر الفرق! تانياً إن التدريج يبقى غير متساوي، يعني مرة يزود 50 ومرة يزود 10. أول ما تشوفي حاجة من الاتنين دول في الامتحان، تكتبي فوراً إن الرسم مضلل!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "الرسم المضلل إما لا يبدأ محوره الرأسي من الصفر أو يستخدم تدريجاً غير متساوي."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c4-alt1",
+            "u3-l1-c4-alt2"
+          ]
+        }
+      ],
+      "altCards": {
+        "u3-l1-c1-alt1": {
+          "cardId": "u3-l1-c1-alt1",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 47,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "طريقة تانية: اختبار الإجابة الواحدة"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "اسألي نفسك: هل كل الفصل هيجاوب نفس الرقم بالظبط؟ لو آه يبقى غير إحصائي، لو لأ يبقى إحصائي."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-charts-compare.svg",
+            "zoomable": true,
+            "altAr": "مقارنة مخطط النقاط والأعمدة والمدرج التكراري"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "أي سؤال في دول يعتبر "
+              },
+              {
+                "t": "en",
+                "v": "Statistical Question",
+                "arGloss": "سؤال إحصائي",
+                "termKcId": "term.statistical_question"
+              },
+              {
+                "t": "ar",
+                "v": "؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "How many hours do Prep 1 students study math daily?"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "برافو يا سندريلا! كل طالب هيقول عدد ساعات مختلف، يعني فيها جمع بيانات وتنوّع."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "How many months are in a year?"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "قربتي! عدد شهور السنة 12 شهر ثابتة عند كل الناس، فده سؤال غير إحصائي."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "How many children are in your family?"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "خلي بالك! ده بيسأل عن عيلتك إنتي بس، يعني إجابة واحدة بس مش مجموعة بيانات."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c1.m4a",
+            "durationSec": 22,
+            "speechAr": "اختبار سريع أوي يا سندريلا: لو سألتِ 10 بنات نفس السؤال، هل كلهم هيقولوا نفس الإجابة؟ لو الإجابة واحدة ثابتة زي عدد أيام الأسبوع يبقى غير إحصائي، ولو كل بنت ليها إجابة مختلفة يبقى سؤال إحصائي.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "اسألي نفسك: هل كل الفصل هيجاوب نفس الرقم بالظبط؟ لو آه يبقى غير إحصائي، لو لأ يبقى إحصائي."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c1",
+            "u3-l1-c1-alt2"
+          ]
+        },
+        "u3-l1-c1-alt2": {
+          "cardId": "u3-l1-c1-alt2",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 47,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "قصة من المدرسة"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "كم طول سندريلا؟ إجابة واحدة (غير إحصائي). ما أطوال طالبات الصف الأول الإعدادي؟ بيانات كتير (إحصائي)!"
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-charts-compare.svg",
+            "zoomable": true,
+            "altAr": "مقارنة مخطط النقاط والأعمدة والمدرج التكراري"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "أي سؤال في دول يعتبر "
+              },
+              {
+                "t": "en",
+                "v": "Statistical Question",
+                "arGloss": "سؤال إحصائي",
+                "termKcId": "term.statistical_question"
+              },
+              {
+                "t": "ar",
+                "v": "؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "How many hours do Prep 1 students study math daily?"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "برافو يا سندريلا! كل طالب هيقول عدد ساعات مختلف، يعني فيها جمع بيانات وتنوّع."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "How many months are in a year?"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "قربتي! عدد شهور السنة 12 شهر ثابتة عند كل الناس، فده سؤال غير إحصائي."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "How many children are in your family?"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "خلي بالك! ده بيسأل عن عيلتك إنتي بس، يعني إجابة واحدة بس مش مجموعة بيانات."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c1.m4a",
+            "durationSec": 22,
+            "speechAr": "بصي الفرق ده: لو سألت كم طول سندريلا؟ دي إجابة واحدة لشخص واحد فده مش إحصائي. لكن لو سألت ما أطوال طالبات أولى إعدادي؟ هنا في تنوع وبيانات كتير فده سؤال إحصائي.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "كم طول سندريلا؟ إجابة واحدة (غير إحصائي). ما أطوال طالبات الصف الأول الإعدادي؟ بيانات كتير (إحصائي)!"
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c1",
+            "u3-l1-c1-alt1"
+          ]
+        },
+        "u3-l1-c2-alt1": {
+          "cardId": "u3-l1-c2-alt1",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 48,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "فرق سهل: الأعمدة المتباعدة vs المتلاصقة"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "الـ Bar Graph أعمدته متباعدة لقيم محددة. أما الـ Histogram فأعمدته لازقة في بعض لفترات مثل "
+            },
+            {
+              "t": "math",
+              "latex": "10-, 20-, 30-",
+              "spokenAr": "عشرة وعشرين وتلاتين"
+            },
+            {
+              "t": "ar",
+              "v": "."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-charts-compare.svg",
+            "zoomable": true,
+            "altAr": "الفرق بين التمثيلات اللي بتعرض قيم حقيقية والمدرج التكراري"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "أي تمثيل بياني في دول مش بيعرض القيم الفردية الحقيقية للبيانات؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Histogram & Box Plot"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "ممتازة يا سندريلا! المدرج بيجمع الأرقام في فترات، والصندوق بيعرض 5 ملخصات بس."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Dot Plot & Stem-and-Leaf Plot"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "دول بيعرضوا كل رقم فردي حقيقي بوضوح! افتكري مين اللي بيخبي الأرقام الفردية."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Bar Graph"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "الأعمدة البيانية بتوضح قيمة كل فئة بالظبط وبينها مسافات."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c2.m4a",
+            "durationSec": 22,
+            "speechAr": "عشان متتلخبطيش أبداً يا سندريلا: الأعمدة البيانية Bar Graph بينها فراغات عشان كل عمود فئة لوحدها، أما المدرج التكراري Histogram فأعمدته لازقة في بعض عشان بتمثل فترات متصلة.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "الـ Bar Graph أعمدته متباعدة لقيم محددة. أما الـ Histogram فأعمدته لازقة في بعض لفترات مثل "
+              },
+              {
+                "t": "math",
+                "latex": "10-, 20-, 30-",
+                "spokenAr": "عشرة وعشرين وتلاتين"
+              },
+              {
+                "t": "ar",
+                "v": "."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c2",
+            "u3-l1-c2-alt2"
+          ]
+        },
+        "u3-l1-c2-alt2": {
+          "cardId": "u3-l1-c2-alt2",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 49,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "قاعدة الحفظ السريعة"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "احفظي الاتنين اللي مبيظهروش القيم الفردية بس: Histogram و Box Plot، وأي رسم غيرهم بيظهر القيم الحقيقية."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-charts-compare.svg",
+            "zoomable": true,
+            "altAr": "الفرق بين التمثيلات اللي بتعرض قيم حقيقية والمدرج التكراري"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "أي تمثيل بياني في دول مش بيعرض القيم الفردية الحقيقية للبيانات؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Histogram & Box Plot"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "ممتازة يا سندريلا! المدرج بيجمع الأرقام في فترات، والصندوق بيعرض 5 ملخصات بس."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Dot Plot & Stem-and-Leaf Plot"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "دول بيعرضوا كل رقم فردي حقيقي بوضوح! افتكري مين اللي بيخبي الأرقام الفردية."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Bar Graph"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "الأعمدة البيانية بتوضح قيمة كل فئة بالظبط وبينها مسافات."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c2.m4a",
+            "durationSec": 22,
+            "speechAr": "قاعدة سريعة جداً يا سندريلا للامتحان: احفظي الاتنين بس اللي مش بيظهروا الأرقام الفردية وهما Histogram و Box Plot، وأي مخطط تاني زي Dot Plot أو Stem-and-Leaf بيظهر البيانات الحقيقية.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "احفظي الاتنين اللي مبيظهروش القيم الفردية بس: Histogram و Box Plot، وأي رسم غيرهم بيظهر القيم الحقيقية."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c2",
+            "u3-l1-c2-alt1"
+          ]
+        },
+        "u3-l1-c3-alt1": {
+          "cardId": "u3-l1-c3-alt1",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 50,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "فكرة الشجرة للساق والأوراق"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "الساق (Stem) هي جذع الشجرة (العشرات)، والأوراق (Leaves) هي الأرقام اللي طالعة منها (الآحاد) بالترتيب."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-stem-box-plot.svg",
+            "zoomable": true,
+            "altAr": "مخطط الساق والأوراق ومخطط الصندوق بالخمس قيم والمدى"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "من مخطط الصندوق في الرسم ("
+              },
+              {
+                "t": "math",
+                "latex": "12, 14, 16, 22, 24",
+                "spokenAr": "12 و 14 و 16 و 22 و 24"
+              },
+              {
+                "t": "ar",
+                "v": ")، قيمة الـ "
+              },
+              {
+                "t": "en_text",
+                "v": "Range"
+              },
+              {
+                "t": "ar",
+                "v": " كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "24 - 12 = 12",
+                    "spokenAr": "24 ناقص 12 يساوي 12"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "عاش يا سندريلا! المدى Range = أكبر قيمة ناقص أصغر قيمة = 24 − 12 = 12."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "16",
+                    "spokenAr": "16"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "TERM",
+                "feedbackAr": "الـ 16 دي هي الـ Median (الخط اللي جوه الصندوق)، إنما الـ Range = Max − Min."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "22 - 14 = 8",
+                    "spokenAr": "22 ناقص 14 يساوي 8"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "قربتي! ده الفرق بين Q3 و Q1، لكن الـ Range بياخد الطرفين الكبار: Max − Min."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c3.m4a",
+            "durationSec": 22,
+            "speechAr": "تخيلي الشجرة يا سندريلا: الجذع هو العشرات Stem، وكل ورقة هي رقم الآحاد Leaf. مثلاً الساق 3 والورقة 6 تديكي 36، ولو المفتاح فيه علامة عشرية يبقى 3.6.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "الساق (Stem) هي جذع الشجرة (العشرات)، والأوراق (Leaves) هي الأرقام اللي طالعة منها (الآحاد) بالترتيب."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c3",
+            "u3-l1-c3-alt2"
+          ]
+        },
+        "u3-l1-c3-alt2": {
+          "cardId": "u3-l1-c3-alt2",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 51,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "خمس أصابع لمخطط الصندوق"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "مخطط الصندوق زي كف إيدك فيه 5 صوابع بالترتيب: Min — Q1 — Median — Q3 — Max."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-stem-box-plot.svg",
+            "zoomable": true,
+            "altAr": "مخطط الساق والأوراق ومخطط الصندوق بالخمس قيم والمدى"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "من مخطط الصندوق في الرسم ("
+              },
+              {
+                "t": "math",
+                "latex": "12, 14, 16, 22, 24",
+                "spokenAr": "12 و 14 و 16 و 22 و 24"
+              },
+              {
+                "t": "ar",
+                "v": ")، قيمة الـ "
+              },
+              {
+                "t": "en_text",
+                "v": "Range"
+              },
+              {
+                "t": "ar",
+                "v": " كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "24 - 12 = 12",
+                    "spokenAr": "24 ناقص 12 يساوي 12"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "عاش يا سندريلا! المدى Range = أكبر قيمة ناقص أصغر قيمة = 24 − 12 = 12."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "16",
+                    "spokenAr": "16"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "TERM",
+                "feedbackAr": "الـ 16 دي هي الـ Median (الخط اللي جوه الصندوق)، إنما الـ Range = Max − Min."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "22 - 14 = 8",
+                    "spokenAr": "22 ناقص 14 يساوي 8"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "قربتي! ده الفرق بين Q3 و Q1، لكن الـ Range بياخد الطرفين الكبار: Max − Min."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c3.m4a",
+            "durationSec": 22,
+            "speechAr": "افتكري مخطط الصندوق بـ 5 صوابع إيدك بالترتيب من الشمال لليمين: أصغر قيمة Min، الربع الأول Q1، الوسيط Median في النص، الربع التالت Q3، وأكبر قيمة Max.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "مخطط الصندوق زي كف إيدك فيه 5 صوابع بالترتيب: Min — Q1 — Median — Q3 — Max."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c3",
+            "u3-l1-c3-alt1"
+          ]
+        },
+        "u3-l1-c4-alt1": {
+          "cardId": "u3-l1-c4-alt1",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 52,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "عدسة المحقق على المحور الرأسي"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "أول ما تشوفي رسم بياني، عيني على نقطتين في المحور الرأسي: هل بدأ من 0؟ وهل الخطوات متساوية؟"
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-misleading-graph.svg",
+            "zoomable": true,
+            "altAr": "مقارنة بين رسم مضلل لا يبدأ بالصفر ورسم عادل يبدأ بالصفر"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو لقيتي محور رأسي تدريجه "
+              },
+              {
+                "t": "math",
+                "latex": "0, 50, 100, 110, 120",
+                "spokenAr": "0 و 50 و 100 و 110 و 120"
+              },
+              {
+                "t": "ar",
+                "v": "، ليه الرسم ده مضلل؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "ar",
+                    "v": "لأن التدريج غير متساوي (Unequal scale)"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "شاطرة أوي يا سندريلا! قفز 50 وبعدين قفز 10 بس، فده تدريج غير متساوي."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "ar",
+                    "v": "لأنه لا يبدأ من الصفر"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "بصي على أول رقم: هو فعلاً بدأ بـ 0، لكن المسافات بين الأرقام مش قد بعض!"
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "ar",
+                    "v": "مش مضلل، ده رسم عادل 100%"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "لازم القفزات على المحور تكون متساوية، مرة 50 ومرة 10 ده بيخدع العين."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c4.m4a",
+            "durationSec": 22,
+            "speechAr": "خليكي محققة ذكية يا سندريلا: بصي دايماً على المحور الرأسي الأول. لو لقيتيه بادئ من 50 أو 100 مش من 0، أو لقيتي القفزات غير متساوية، قولي فوراً ده رسم مضلل.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "أول ما تشوفي رسم بياني، عيني على نقطتين في المحور الرأسي: هل بدأ من 0؟ وهل الخطوات متساوية؟"
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c4",
+            "u3-l1-c4-alt2"
+          ]
+        },
+        "u3-l1-c4-alt2": {
+          "cardId": "u3-l1-c4-alt2",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 53,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "مثال سريع للخدعة البصرية"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "عمودان قيمتهما 102 و 112: لو بدأنا من 100 يبان التاني قد الأول 6 مرات، مع إن الفرق الحقيقي 10 بس!"
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-misleading-graph.svg",
+            "zoomable": true,
+            "altAr": "مقارنة بين رسم مضلل لا يبدأ بالصفر ورسم عادل يبدأ بالصفر"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو لقيتي محور رأسي تدريجه "
+              },
+              {
+                "t": "math",
+                "latex": "0, 50, 100, 110, 120",
+                "spokenAr": "0 و 50 و 100 و 110 و 120"
+              },
+              {
+                "t": "ar",
+                "v": "، ليه الرسم ده مضلل؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "ar",
+                    "v": "لأن التدريج غير متساوي (Unequal scale)"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "شاطرة أوي يا سندريلا! قفز 50 وبعدين قفز 10 بس، فده تدريج غير متساوي."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "ar",
+                    "v": "لأنه لا يبدأ من الصفر"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "بصي على أول رقم: هو فعلاً بدأ بـ 0، لكن المسافات بين الأرقام مش قد بعض!"
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "ar",
+                    "v": "مش مضلل، ده رسم عادل 100%"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "لازم القفزات على المحور تكون متساوية، مرة 50 ومرة 10 ده بيخدع العين."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l1-c4.m4a",
+            "durationSec": 22,
+            "speechAr": "تخيلي رقمين قريبين زي 102 و 112. لما نقص الرسم ونبدأ من 100، الأول ارتفاعه 2 والتاني ارتفاعه 12 فبيبان قده 6 مرات مع إنهم قريبين أوي!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "عمودان قيمتهما 102 و 112: لو بدأنا من 100 يبان التاني قد الأول 6 مرات، مع إن الفرق الحقيقي 10 بس!"
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l1-c4",
+            "u3-l1-c4-alt1"
+          ]
+        }
+      },
+      "practiceItems": [
+        {
+          "itemId": "u3-l1-p1",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stat_questions_charts",
+          "termKcId": "term.box_plot",
+          "format": "mcq",
+          "difficulty": 0.2,
+          "sourcePage": 53,
+          "prompt": [
+            {
+              "t": "ar",
+              "v": "أي تمثيل بياني أسهل في قراءة الـ "
+            },
+            {
+              "t": "en_text",
+              "v": "First Quartile (Q1), Median, and Third Quartile (Q3)"
+            },
+            {
+              "t": "ar",
+              "v": " مباشرة؟"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Box plot"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Histogram"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "المدرج التكراري بيعرض فترات بس ومش بيحدد Q1 و Q3 مباشرة."
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Bar graph"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "الأعمدة بتعرض تكرار فئات مش الأرباع الخمسة."
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Pie chart"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "القطاعات الدائرية بتعرض نسب مئوية من 100%."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l1-c3",
+            "u3-l1-c3-alt2"
+          ],
+          "spotlightHintAr": "الرسم اللي فيه 5 أرقام ملخصة (Min, Q1, Median, Q3, Max) اسمه Box Plot.",
+          "workedSolutionAr": [
+            {
+              "t": "ar",
+              "v": "مخطط الصندوق (Box Plot) هو اللي بيعرض Q1 والوسيط و Q3 مباشرة."
+            }
+          ],
+          "explanationAr": "مخطط الصندوق Box Plot مصمم مخصوص لعرض القيم الخمس ومنها Q1 و Median و Q3."
+        },
+        {
+          "itemId": "u3-l1-p2",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "termKcId": "term.box_plot",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 51,
+          "generatorId": "gen.stats_range_quartiles",
+          "prompt": [
+            {
+              "t": "ar",
+              "v": "لمجموعة البيانات "
+            },
+            {
+              "t": "math",
+              "latex": "12, 18, 7, 25, 15",
+              "spokenAr": "12 و 18 و 7 و 25 و 15"
+            },
+            {
+              "t": "ar",
+              "v": "، قيمة الـ "
+            },
+            {
+              "t": "en",
+              "v": "Median",
+              "arGloss": "الوسيط",
+              "termKcId": "term.median_mode"
+            },
+            {
+              "t": "ar",
+              "v": " كام؟"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "15",
+                  "spokenAr": "15"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "7",
+                  "spokenAr": "7"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "PROC",
+              "misconceptionAr": "نسيتي ترتبي الأرقام تصاعدياً الأول! بعد الترتيب 7, 12, 15, 18, 25 اللي في النص 15."
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "18",
+                  "spokenAr": "18"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM",
+              "misconceptionAr": "الـ 18 ده المدى Range (25 − 7) مش الوسيط."
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "25",
+                  "spokenAr": "25"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "دي أكبر قيمة Max مش القيمة الوسطى."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l1-c3",
+            "u3-l1-c3-alt1"
+          ],
+          "spotlightHintAr": "رتّبي الأرقام من الصغير للكبير الأول وبعدين خدي اللي في النص.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "7 < 12 < 15 < 18 < 25 \\implies \\text{Median} = 15",
+              "spokenAr": "الوسيط 15"
+            }
+          ],
+          "explanationAr": "بعد الترتيب: 7, 12, 15, 18, 25 إذن الوسيط = 15."
+        },
+        {
+          "itemId": "u3-l1-p3",
+          "lessonId": "u3-l1",
+          "kcId": "u3.l1.stem_box_misleading",
+          "termKcId": "term.stem_and_leaf",
+          "format": "mcq",
+          "difficulty": 0.2,
+          "sourcePage": 50,
+          "prompt": [
+            {
+              "t": "ar",
+              "v": "في "
+            },
+            {
+              "t": "en",
+              "v": "Stem-and-Leaf Plot",
+              "arGloss": "الساق والأوراق",
+              "termKcId": "term.stem_and_leaf"
+            },
+            {
+              "t": "ar",
+              "v": " إذا كان المفتاح "
+            },
+            {
+              "t": "math",
+              "latex": "12|7 \\text{ means } 12.7",
+              "spokenAr": "12 خط 7 يعني 12.7"
+            },
+            {
+              "t": "ar",
+              "v": "، فإن "
+            },
+            {
+              "t": "math",
+              "latex": "14|3",
+              "spokenAr": "14 خط 3"
+            },
+            {
+              "t": "ar",
+              "v": " يمثل العدد كام؟"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "14.3",
+                  "spokenAr": "14.3"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "143",
+                  "spokenAr": "143"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "LANG_READ",
+              "misconceptionAr": "بصي على المفتاح! المفتاح فيه علامة عشرية (12.7) مش 127."
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "1.43",
+                  "spokenAr": "1.43"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC",
+              "misconceptionAr": "الخط الفاصل بين الساق والورقة هو مكان العلامة العشرية: 14.3."
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "17",
+                  "spokenAr": "17"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "مش بنجمع الساق مع الورقة، بنحطهم جنب بعض حسب المفتاح."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l1-c3",
+            "u3-l1-c3-alt1"
+          ],
+          "spotlightHintAr": "اقرئي المفتاح Key الأول: العلامة العشرية مكان الخط الرأسي.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "14|3 \\implies 14.3",
+              "spokenAr": "14.3"
+            }
+          ],
+          "explanationAr": "حسب المفتاح 12|7 = 12.7، إذن 14|3 = 14.3."
+        }
+      ]
+    },
+    {
+      "lessonId": "u3-l2",
+      "officialOrder": 2,
+      "officialTitleVerbatim": "Arithmetic Mean",
+      "textbookPages": [
+        55,
+        59
+      ],
+      "summaryAr": "حساب الوسط الحسابي وإيجاد قيمة مجهولة، وحساب الوسط الحسابي لجدول تكراري، وفهم تأثير القيم المتطرفة (Outliers).",
+      "cards": [
+        {
+          "cardId": "u3-l2-c1",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.arithmetic_mean_raw",
+          "newAtoms": 1,
+          "kind": "worked_step",
+          "sourcePage": 55,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "قانون "
+            },
+            {
+              "t": "en",
+              "v": "Arithmetic Mean",
+              "arGloss": "الوسط الحسابي",
+              "termKcId": "term.arithmetic_mean"
+            },
+            {
+              "t": "ar",
+              "v": " وإيجاد المجهول"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "الوسط الحسابي "
+            },
+            {
+              "t": "math",
+              "latex": "\\bar{x} = \\frac{\\text{Sum}}{n}",
+              "spokenAr": "المجموع على العدد"
+            },
+            {
+              "t": "ar",
+              "v": ". لو عايزة قيمة مجهولة، اضربي الوسط في العدد تجيبي "
+            },
+            {
+              "t": "math",
+              "latex": "\\text{Sum} = \\bar{x} \\times n",
+              "spokenAr": "المجموع يساوي الوسط في العدد"
+            },
+            {
+              "t": "ar",
+              "v": "!"
+            }
+          ],
+          "visual": {
+            "altAr": "خطوات إيجاد قيمة مجهولة x بمعلومية الوسط الحسابي"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو كان الوسط الحسابي لـ "
+              },
+              {
+                "t": "num",
+                "v": "5"
+              },
+              {
+                "t": "ar",
+                "v": " اختبارات هو "
+              },
+              {
+                "t": "num",
+                "v": "75"
+              },
+              {
+                "t": "ar",
+                "v": " درجة، يبقى مجموع درجات الـ "
+              },
+              {
+                "t": "num",
+                "v": "5"
+              },
+              {
+                "t": "ar",
+                "v": " اختبارات كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "375",
+                    "spokenAr": "375"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "عاش يا سندريلا! المجموع = الوسط × العدد = 75 × 5 = 375."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "15",
+                    "spokenAr": "15"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "PROC",
+                "feedbackAr": "قربتي! لما يدينا الوسط وعايز المجموع بنضرب مش بنقسم: 75 × 5."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "80",
+                    "spokenAr": "80"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "خلي بالك: بنضرب الوسط في العدد (75 × 5) مش بنجمعهم."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l2-c1.m4a",
+            "durationSec": 34,
+            "speechAr": "بصي يا سندريلا، Arithmetic Mean الوسط الحسابي هو أسهل قانون في الدنيا: مجموع القيم مقسوم على عددها. والسر بتاع مسائل الامتحان لما يخبي رقم زي: الوسط الحسابي للأرقام 3 و 5 و 9 و 7 و x يساوي 6، هاتي x! متتخضيش أبداً: أول خطوة عدّي القيم كلهم مع x، يبقوا 5 قيم مش 4! تاني خطوة اضربي الوسط في العدد: 6 × 5 = 30، ده المجموع الكلي. تالت خطوة اجمعي الأرقام المعلومة يطلعوا 24، اطرحيهم من 30 تطلع x = 6 في ثانية!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "الوسط الحسابي = المجموع ÷ العدد، ولإيجاد مجهول نضرب الوسط في عدد القيم كلها ثم نطرح المعلوم."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l2-c1-alt1",
+            "u3-l2-c1-alt2"
+          ]
+        },
+        {
+          "cardId": "u3-l2-c2",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "newAtoms": 1,
+          "kind": "worked_step",
+          "sourcePage": 57,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "الوسط الحسابي للجدول التكراري "
+            },
+            {
+              "t": "math",
+              "latex": "\\bar{x} = \\frac{\\sum (f \\cdot x)}{\\sum f}",
+              "spokenAr": "مجموع f في x على مجموع f"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "في الجدول التكراري، اضربي كل قيمة "
+            },
+            {
+              "t": "math",
+              "latex": "x",
+              "spokenAr": "إكس"
+            },
+            {
+              "t": "ar",
+              "v": " في تكرارها "
+            },
+            {
+              "t": "math",
+              "latex": "f",
+              "spokenAr": "إف"
+            },
+            {
+              "t": "ar",
+              "v": "، وبعدين اقسمي "
+            },
+            {
+              "t": "math",
+              "latex": "\\sum (f \\cdot x)",
+              "spokenAr": "مجموع f في x"
+            },
+            {
+              "t": "ar",
+              "v": " على "
+            },
+            {
+              "t": "math",
+              "latex": "\\sum f",
+              "spokenAr": "مجموع التكرارات"
+            },
+            {
+              "t": "ar",
+              "v": "."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-freq-mean-table.svg",
+            "zoomable": true,
+            "altAr": "جدول تكراري لحساب الوسط الحسابي للمصروف اليومي = 21 جنيه"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "في جدول تكراري إذا كان "
+              },
+              {
+                "t": "math",
+                "latex": "\\sum (f \\cdot x) = 48",
+                "spokenAr": "مجموع f في x يساوي 48"
+              },
+              {
+                "t": "ar",
+                "v": " والوسط الحسابي "
+              },
+              {
+                "t": "math",
+                "latex": "\\bar{x} = 6",
+                "spokenAr": "إكس بار يساوي 6"
+              },
+              {
+                "t": "ar",
+                "v": "، فإن "
+              },
+              {
+                "t": "math",
+                "latex": "\\sum f",
+                "spokenAr": "مجموع التكرارات"
+              },
+              {
+                "t": "ar",
+                "v": " يساوي كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "8",
+                    "spokenAr": "8"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "برافو يا سندريلا! 48 ÷ 6 = 8 بالظبط، سؤال كتاب المدرسة جبتيه من أول مرة."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "288",
+                    "spokenAr": "288"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "PROC",
+                "feedbackAr": "قربتي! إحنا عايزين المقام (∑f)، يبقى نقسم البسط 48 على الوسط 6 مش نضرب."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "42",
+                    "spokenAr": "42"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "القانون فيه قسمة وضرب مش طرح: 48 ÷ 6 = 8."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l2-c2.m4a",
+            "durationSec": 36,
+            "speechAr": "لما الأرقام تتكرر في جدول زي مصروف 7 طلاب يا سندريلا، مش هنقعد نكتب 20 + 20 + 20! الجدول التكراري بيختصرها علينا. بنعمل عمود ثالث اسمه f times x، يعني نضرب كل قيمة في تكرارها: 16 × 2 = 32، و 20 × 3 = 60، و 25 × 1 = 25، و 30 × 1 = 30. نجمع العمود الثالث يطلع 147، ونجمع التكرارات ∑f يطلعوا 7. نقسم 147 على 7 يطلع x̄ = 21 LE! فخ مهم: إوعي تقسمي على عدد الصفوف (4)، دايماً بنقسم على مجموع التكرارات ∑f (7)!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "في الجدول التكراري نضرب كل قيمة في تكرارها ونقسم المجموع على مجموع التكرارات ∑f."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l2-c2-alt1",
+            "u3-l2-c2-alt2"
+          ]
+        },
+        {
+          "cardId": "u3-l2-c3",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "newAtoms": 1,
+          "kind": "concept",
+          "sourcePage": 58,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "خطر "
+            },
+            {
+              "t": "en",
+              "v": "Outlier (Extreme Value)",
+              "arGloss": "القيمة المتطرفة",
+              "termKcId": "term.outlier"
+            },
+            {
+              "t": "ar",
+              "v": " على الوسط الحسابي"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "القيمة المتطرفة (الكبيرة أوي أو الصغيرة أوي) بتشد "
+            },
+            {
+              "t": "en",
+              "v": "Arithmetic Mean",
+              "arGloss": "الوسط الحسابي",
+              "termKcId": "term.arithmetic_mean"
+            },
+            {
+              "t": "ar",
+              "v": " ناحيتها وتخلّيه مضلل. ساعتها الـ "
+            },
+            {
+              "t": "en",
+              "v": "Median",
+              "arGloss": "الوسيط",
+              "termKcId": "term.median_mode"
+            },
+            {
+              "t": "ar",
+              "v": " بيكون أدق!"
+            }
+          ],
+          "visual": {
+            "altAr": "مقارنة الوسط الحسابي قبل وبعد حذف القيمة المتطرفة"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو أسعار وجبات مطعم هي "
+              },
+              {
+                "t": "math",
+                "latex": "150, 160, 170, 180",
+                "spokenAr": "150 و 160 و 170 و 180"
+              },
+              {
+                "t": "ar",
+                "v": " ومعاهم إزازة مية بـ "
+              },
+              {
+                "t": "math",
+                "latex": "20",
+                "spokenAr": "20"
+              },
+              {
+                "t": "ar",
+                "v": " جنيه (قيمة متطرفة صغيرة)، لو شِلنا الـ "
+              },
+              {
+                "t": "math",
+                "latex": "20",
+                "spokenAr": "20"
+              },
+              {
+                "t": "ar",
+                "v": " جنيه، الوسط الحسابي هيحصله إيه؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Increases (يزيد)"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "شاطرة أوي يا سندريلا! القيمة الصغيرة كانت شادّة المتوسط لتحت، لما شلناها المتوسط زاد."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Decreases (يقل)"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "فكري فيها: لما تشيلي رقم صغير أوي (20) من وسط أرقام كبيرة (160)، المتوسط يطلع لفوق ويزيد!"
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Remains the same (يفضل ثابت)"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "الوسط الحسابي حساس جداً للقيم المتطرفة، فحذفها بيغيّره فوراً."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l2-c3.m4a",
+            "durationSec": 34,
+            "speechAr": "إمتى الوسط الحسابي يخدعنا يا سندريلا؟ لما يكون فيه Outlier يعني قيمة متطرفة بعيدة أوي عن باقي الأرقام! مثلاً بنت شاطرة جابت في 4 اختبارات 19 و 20 و 18 و 15، وفي اختبار خامس كانت تعبانة وجابت 3. لو حسبنا الوسط الحسابي هيطلع 15 وده بيظلمها! لكن لو شلنا الدرجة المتطرفة الصغيرة 3، الوسط الحسابي هيزيد ويبقى 18. عشان كده في وجود أي قيمة متطرفة، الـ Median الوسيط بيكون أدق وأعدل من الوسط الحسابي!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "حذف قيمة متطرفة صغيرة يرفع الوسط الحسابي، ومع وجود قيم متطرفة يكون الوسيط (Median) هو الأدق."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l2-c3-alt1",
+            "u3-l2-c3-alt2"
+          ]
+        }
+      ],
+      "altCards": {
+        "u3-l2-c1-alt1": {
+          "cardId": "u3-l2-c1-alt1",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.arithmetic_mean_raw",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 55,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "مثلث القوانين السريع"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "فوق: Sum (المجموع). تحت: Mean × n. لو عايزة المجموع اضربي اللي تحت، ولو عايزة الوسط اقسمي اللي فوق على n."
+            }
+          ],
+          "visual": {
+            "altAr": "خطوات إيجاد قيمة مجهولة x بمعلومية الوسط الحسابي"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو كان الوسط الحسابي لـ "
+              },
+              {
+                "t": "num",
+                "v": "5"
+              },
+              {
+                "t": "ar",
+                "v": " اختبارات هو "
+              },
+              {
+                "t": "num",
+                "v": "75"
+              },
+              {
+                "t": "ar",
+                "v": " درجة، يبقى مجموع درجات الـ "
+              },
+              {
+                "t": "num",
+                "v": "5"
+              },
+              {
+                "t": "ar",
+                "v": " اختبارات كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "375",
+                    "spokenAr": "375"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "عاش يا سندريلا! المجموع = الوسط × العدد = 75 × 5 = 375."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "15",
+                    "spokenAr": "15"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "PROC",
+                "feedbackAr": "قربتي! لما يدينا الوسط وعايز المجموع بنضرب مش بنقسم: 75 × 5."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "80",
+                    "spokenAr": "80"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "خلي بالك: بنضرب الوسط في العدد (75 × 5) مش بنجمعهم."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l2-c1.m4a",
+            "durationSec": 22,
+            "speechAr": "ارسمي مثلث صغير في دماغك يا سندريلا: المجموع فوق، والوسط والعدد تحت. عايزة الوسط؟ اقسمي فوق على تحت. عايزة المجموع؟ اضربي الاتنين اللي تحت في بعض!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "فوق: Sum (المجموع). تحت: Mean × n. لو عايزة المجموع اضربي اللي تحت، ولو عايزة الوسط اقسمي اللي فوق على n."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l2-c1",
+            "u3-l2-c1-alt2"
+          ]
+        },
+        "u3-l2-c1-alt2": {
+          "cardId": "u3-l2-c1-alt2",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.arithmetic_mean_raw",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 56,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "فكرة تقسيم الشوكولاتة بالتساوي"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "الوسط الحسابي هو نصيب كل واحدة لو لمّينا كل الشوكولاتة ووزّعناها بالتساوي بينكم!"
+            }
+          ],
+          "visual": {
+            "altAr": "خطوات إيجاد قيمة مجهولة x بمعلومية الوسط الحسابي"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو كان الوسط الحسابي لـ "
+              },
+              {
+                "t": "num",
+                "v": "5"
+              },
+              {
+                "t": "ar",
+                "v": " اختبارات هو "
+              },
+              {
+                "t": "num",
+                "v": "75"
+              },
+              {
+                "t": "ar",
+                "v": " درجة، يبقى مجموع درجات الـ "
+              },
+              {
+                "t": "num",
+                "v": "5"
+              },
+              {
+                "t": "ar",
+                "v": " اختبارات كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "375",
+                    "spokenAr": "375"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "عاش يا سندريلا! المجموع = الوسط × العدد = 75 × 5 = 375."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "15",
+                    "spokenAr": "15"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "PROC",
+                "feedbackAr": "قربتي! لما يدينا الوسط وعايز المجموع بنضرب مش بنقسم: 75 × 5."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "80",
+                    "spokenAr": "80"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "خلي بالك: بنضرب الوسط في العدد (75 × 5) مش بنجمعهم."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l2-c1.m4a",
+            "durationSec": 22,
+            "speechAr": "تخيلي معاكي إنتي وصحباتك شوكولاتة مختلفة، لو حطيتوها كلها في طبق واحد ووزعتوها بالتساوي، نصيب كل واحدة فيكم هو ده بالظبط الوسط الحسابي.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "الوسط الحسابي هو نصيب كل واحدة لو لمّينا كل الشوكولاتة ووزّعناها بالتساوي بينكم!"
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l2-c1",
+            "u3-l2-c1-alt1"
+          ]
+        },
+        "u3-l2-c2-alt1": {
+          "cardId": "u3-l2-c2-alt1",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 57,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "ليه بنضرب f × x؟"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "بدل ما نجمع 20 + 20 + 20 ثلاث مرات، الضرب 20 × 3 بيدينا نفس المجموع أسرع بكتير!"
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-freq-mean-table.svg",
+            "zoomable": true,
+            "altAr": "جدول تكراري لحساب الوسط الحسابي للمصروف اليومي = 21 جنيه"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "في جدول تكراري إذا كان "
+              },
+              {
+                "t": "math",
+                "latex": "\\sum (f \\cdot x) = 48",
+                "spokenAr": "مجموع f في x يساوي 48"
+              },
+              {
+                "t": "ar",
+                "v": " والوسط الحسابي "
+              },
+              {
+                "t": "math",
+                "latex": "\\bar{x} = 6",
+                "spokenAr": "إكس بار يساوي 6"
+              },
+              {
+                "t": "ar",
+                "v": "، فإن "
+              },
+              {
+                "t": "math",
+                "latex": "\\sum f",
+                "spokenAr": "مجموع التكرارات"
+              },
+              {
+                "t": "ar",
+                "v": " يساوي كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "8",
+                    "spokenAr": "8"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "برافو يا سندريلا! 48 ÷ 6 = 8 بالظبط، سؤال كتاب المدرسة جبتيه من أول مرة."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "288",
+                    "spokenAr": "288"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "PROC",
+                "feedbackAr": "قربتي! إحنا عايزين المقام (∑f)، يبقى نقسم البسط 48 على الوسط 6 مش نضرب."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "42",
+                    "spokenAr": "42"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "القانون فيه قسمة وضرب مش طرح: 48 ÷ 6 = 8."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l2-c2.m4a",
+            "durationSec": 22,
+            "speechAr": "الضرب f في x مش حاجة جديدة يا سندريلا، ده بس اختصار للجمع المتكرر. بدل ما نكتب عشرين زائد عشرين زائد عشرين بنكتب عشرين في تلاتة بستين.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "بدل ما نجمع 20 + 20 + 20 ثلاث مرات، الضرب 20 × 3 بيدينا نفس المجموع أسرع بكتير!"
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l2-c2",
+            "u3-l2-c2-alt2"
+          ]
+        },
+        "u3-l2-c2-alt2": {
+          "cardId": "u3-l2-c2-alt2",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 57,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "فخ المقام في الجدول التكراري"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "المقام دايماً هو مجموع التكرارات ∑f، مش عدد خانات الجدول!"
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-freq-mean-table.svg",
+            "zoomable": true,
+            "altAr": "جدول تكراري لحساب الوسط الحسابي للمصروف اليومي = 21 جنيه"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "في جدول تكراري إذا كان "
+              },
+              {
+                "t": "math",
+                "latex": "\\sum (f \\cdot x) = 48",
+                "spokenAr": "مجموع f في x يساوي 48"
+              },
+              {
+                "t": "ar",
+                "v": " والوسط الحسابي "
+              },
+              {
+                "t": "math",
+                "latex": "\\bar{x} = 6",
+                "spokenAr": "إكس بار يساوي 6"
+              },
+              {
+                "t": "ar",
+                "v": "، فإن "
+              },
+              {
+                "t": "math",
+                "latex": "\\sum f",
+                "spokenAr": "مجموع التكرارات"
+              },
+              {
+                "t": "ar",
+                "v": " يساوي كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "8",
+                    "spokenAr": "8"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "برافو يا سندريلا! 48 ÷ 6 = 8 بالظبط، سؤال كتاب المدرسة جبتيه من أول مرة."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "288",
+                    "spokenAr": "288"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "PROC",
+                "feedbackAr": "قربتي! إحنا عايزين المقام (∑f)، يبقى نقسم البسط 48 على الوسط 6 مش نضرب."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "42",
+                    "spokenAr": "42"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "القانون فيه قسمة وضرب مش طرح: 48 ÷ 6 = 8."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l2-c2.m4a",
+            "durationSec": 22,
+            "speechAr": "افتكري دايماً في الجدول التكراري: بنقسم على مجموع صف التكرارات كله اللي هو مجموع f، مش على عدد أعمدة أو صفوف الجدول.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "المقام دايماً هو مجموع التكرارات ∑f، مش عدد خانات الجدول!"
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l2-c2",
+            "u3-l2-c2-alt1"
+          ]
+        },
+        "u3-l2-c3-alt1": {
+          "cardId": "u3-l2-c3-alt1",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 58,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "لعبة شد الحبل"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "القيمة المتطرفة زي شخص عملاق بيشد الحبل: لو كبيرة تشد المتوسط لفوق، ولو صغيرة تشده لتحت."
+            }
+          ],
+          "visual": {
+            "altAr": "مقارنة الوسط الحسابي قبل وبعد حذف القيمة المتطرفة"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو أسعار وجبات مطعم هي "
+              },
+              {
+                "t": "math",
+                "latex": "150, 160, 170, 180",
+                "spokenAr": "150 و 160 و 170 و 180"
+              },
+              {
+                "t": "ar",
+                "v": " ومعاهم إزازة مية بـ "
+              },
+              {
+                "t": "math",
+                "latex": "20",
+                "spokenAr": "20"
+              },
+              {
+                "t": "ar",
+                "v": " جنيه (قيمة متطرفة صغيرة)، لو شِلنا الـ "
+              },
+              {
+                "t": "math",
+                "latex": "20",
+                "spokenAr": "20"
+              },
+              {
+                "t": "ar",
+                "v": " جنيه، الوسط الحسابي هيحصله إيه؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Increases (يزيد)"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "شاطرة أوي يا سندريلا! القيمة الصغيرة كانت شادّة المتوسط لتحت، لما شلناها المتوسط زاد."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Decreases (يقل)"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "فكري فيها: لما تشيلي رقم صغير أوي (20) من وسط أرقام كبيرة (160)، المتوسط يطلع لفوق ويزيد!"
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Remains the same (يفضل ثابت)"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "الوسط الحسابي حساس جداً للقيم المتطرفة، فحذفها بيغيّره فوراً."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l2-c3.m4a",
+            "durationSec": 22,
+            "speechAr": "تخيلي لعبة شد الحبل يا سندريلا: لو دخلت قيمة متطرفة كبيرة أوي هتشد المتوسط لفوق، ولو شلناها المتوسط ينزل. والعكس لو شلنا قيمة متطرفة صغيرة المتوسط يعلى.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "القيمة المتطرفة زي شخص عملاق بيشد الحبل: لو كبيرة تشد المتوسط لفوق، ولو صغيرة تشده لتحت."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l2-c3",
+            "u3-l2-c3-alt2"
+          ]
+        },
+        "u3-l2-c3-alt2": {
+          "cardId": "u3-l2-c3-alt2",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 58,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "إمتى نختار Median وإمتى Mean؟"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "البيانات متقاربة بدون Outlier → اختاري Mean. فيه Outlier واضح → اختاري Median فوراً."
+            }
+          ],
+          "visual": {
+            "altAr": "مقارنة الوسط الحسابي قبل وبعد حذف القيمة المتطرفة"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو أسعار وجبات مطعم هي "
+              },
+              {
+                "t": "math",
+                "latex": "150, 160, 170, 180",
+                "spokenAr": "150 و 160 و 170 و 180"
+              },
+              {
+                "t": "ar",
+                "v": " ومعاهم إزازة مية بـ "
+              },
+              {
+                "t": "math",
+                "latex": "20",
+                "spokenAr": "20"
+              },
+              {
+                "t": "ar",
+                "v": " جنيه (قيمة متطرفة صغيرة)، لو شِلنا الـ "
+              },
+              {
+                "t": "math",
+                "latex": "20",
+                "spokenAr": "20"
+              },
+              {
+                "t": "ar",
+                "v": " جنيه، الوسط الحسابي هيحصله إيه؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Increases (يزيد)"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "شاطرة أوي يا سندريلا! القيمة الصغيرة كانت شادّة المتوسط لتحت، لما شلناها المتوسط زاد."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Decreases (يقل)"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "فكري فيها: لما تشيلي رقم صغير أوي (20) من وسط أرقام كبيرة (160)، المتوسط يطلع لفوق ويزيد!"
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "en_text",
+                    "v": "Remains the same (يفضل ثابت)"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "الوسط الحسابي حساس جداً للقيم المتطرفة، فحذفها بيغيّره فوراً."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l2-c3.m4a",
+            "durationSec": 22,
+            "speechAr": "قاعدة الامتحان في سطرين يا سندريلا: لو الأرقام قريبة من بعضها ومفيش قيمة شاذة فالوسط الحسابي ممتاز، أما لو في قيمة متطرفة Outlier فالوسيط Median هو الاختيار الأدق.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "البيانات متقاربة بدون Outlier → اختاري Mean. فيه Outlier واضح → اختاري Median فوراً."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l2-c3",
+            "u3-l2-c3-alt1"
+          ]
+        }
+      },
+      "practiceItems": [
+        {
+          "itemId": "u3-l2-p1",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.arithmetic_mean_raw",
+          "termKcId": "term.arithmetic_mean",
+          "format": "problem",
+          "difficulty": 0.25,
+          "sourcePage": 56,
+          "generatorId": "gen.stats_mean_missing",
+          "prompt": [
+            {
+              "t": "ar",
+              "v": "إذا كان "
+            },
+            {
+              "t": "en",
+              "v": "Arithmetic Mean",
+              "arGloss": "الوسط الحسابي",
+              "termKcId": "term.arithmetic_mean"
+            },
+            {
+              "t": "ar",
+              "v": " للقيم "
+            },
+            {
+              "t": "math",
+              "latex": "3, 5, 9, 7, x",
+              "spokenAr": "3 و 5 و 9 و 7 و إكس"
+            },
+            {
+              "t": "ar",
+              "v": " يساوي "
+            },
+            {
+              "t": "math",
+              "latex": "6",
+              "spokenAr": "6"
+            },
+            {
+              "t": "ar",
+              "v": "، أوجدي قيمة "
+            },
+            {
+              "t": "math",
+              "latex": "x",
+              "spokenAr": "إكس"
+            },
+            {
+              "t": "ar",
+              "v": "."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "sum",
+              "labelAr": "المجموع الكلي (6 × 5)",
+              "labelEn": "Total Sum =",
+              "expectedExpr": "30",
+              "numericAnswer": 30,
+              "tolerance": 0.01,
+              "hintAr": "اضربي 6 × 5 (عدد القيم كلهم مع x)"
+            },
+            {
+              "stepId": "res",
+              "labelAr": "قيمة x (30 − 24)",
+              "labelEn": "x =",
+              "expectedExpr": "6",
+              "numericAnswer": 6,
+              "tolerance": 0.01,
+              "hintAr": "اطرحي 3+5+9+7 = 24 من 30"
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l2-c1",
+            "u3-l2-c1-alt1"
+          ],
+          "spotlightHintAr": "المجموع الكلي = 6 × 5 = 30، ومجموع القيم المعلومة = 24، إذن x = 30 − 24.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "3+5+9+7+x = 6 \\times 5 = 30 \\implies x = 30 - 24 = 6",
+              "spokenAr": "إكس تساوي 6"
+            }
+          ],
+          "explanationAr": "المجموع الكلي = 6 × 5 = 30، إذن 24 + x = 30 فتكون x = 6."
+        },
+        {
+          "itemId": "u3-l2-p2",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.freq_mean_outliers",
+          "termKcId": "term.arithmetic_mean",
+          "format": "mcq",
+          "difficulty": 0.3,
+          "sourcePage": 59,
+          "prompt": [
+            {
+              "t": "ar",
+              "v": "في جدول تكراري إذا كان "
+            },
+            {
+              "t": "math",
+              "latex": "\\sum (f \\cdot x) = 147",
+              "spokenAr": "مجموع f في x يساوي 147"
+            },
+            {
+              "t": "ar",
+              "v": " و "
+            },
+            {
+              "t": "math",
+              "latex": "\\sum f = 7",
+              "spokenAr": "مجموع التكرارات يساوي 7"
+            },
+            {
+              "t": "ar",
+              "v": "، فإن الوسط الحسابي "
+            },
+            {
+              "t": "math",
+              "latex": "\\bar{x}",
+              "spokenAr": "إكس بار"
+            },
+            {
+              "t": "ar",
+              "v": " يساوي كام؟"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "21",
+                  "spokenAr": "21"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "140",
+                  "spokenAr": "140"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "الوسط الحسابي بالقسمة مش بالطرح: 147 ÷ 7."
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "27",
+                  "spokenAr": "27"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC",
+              "misconceptionAr": "راجعي القسمة: 14 ÷ 7 = 2 و 7 ÷ 7 = 1 إذن 21."
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "154",
+                  "spokenAr": "154"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "نقسم البسط على المقام مش نجمعهم."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l2-c2",
+            "u3-l2-c2-alt1"
+          ],
+          "spotlightHintAr": "اقسمي 147 على 7 بهدوء: 140 ÷ 7 = 20 و 7 ÷ 7 = 1.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\bar{x} = \\frac{147}{7} = 21",
+              "spokenAr": "الوسط يساوي 21"
+            }
+          ],
+          "explanationAr": "الوسط الحسابي = 147 ÷ 7 = 21."
+        },
+        {
+          "itemId": "u3-l2-p3",
+          "lessonId": "u3-l2",
+          "kcId": "u3.l2.arithmetic_mean_raw",
+          "termKcId": "term.median_mode",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 58,
+          "prompt": [
+            {
+              "t": "ar",
+              "v": "إذا كان المنوال ("
+            },
+            {
+              "t": "en",
+              "v": "Mode",
+              "arGloss": "المنوال",
+              "termKcId": "term.median_mode"
+            },
+            {
+              "t": "ar",
+              "v": ") للقيم "
+            },
+            {
+              "t": "math",
+              "latex": "5, 7, x+2, 5, 8",
+              "spokenAr": "5 و 7 و إكس زائد 2 و 5 و 8"
+            },
+            {
+              "t": "ar",
+              "v": " هو "
+            },
+            {
+              "t": "math",
+              "latex": "7",
+              "spokenAr": "7"
+            },
+            {
+              "t": "ar",
+              "v": "، فإن قيمة "
+            },
+            {
+              "t": "math",
+              "latex": "x",
+              "spokenAr": "إكس"
+            },
+            {
+              "t": "ar",
+              "v": " تساوي كام؟"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "5",
+                  "spokenAr": "5"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "7",
+                  "spokenAr": "7"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "PROC",
+              "misconceptionAr": "القيمة كلها (x + 2) هي اللي تساوي 7، مش x لوحدها! يبقى x = 7 − 2 = 5."
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "9",
+                  "spokenAr": "9"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC",
+              "misconceptionAr": "نطرح 2 من 7 مش نجمعها: x + 2 = 7 إذن x = 5."
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "3",
+                  "spokenAr": "3"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "لازم x + 2 تساوي المنوال (7) عشان الـ 7 تتكرر أكتر أو قد الـ 5."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l2-c1",
+            "u3-l2-c1-alt1"
+          ],
+          "spotlightHintAr": "عشان 7 تكون المنوال، لازم x + 2 = 7، حلّي المعادلة البسيطة دي!",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "x + 2 = 7 \\implies x = 7 - 2 = 5",
+              "spokenAr": "إكس تساوي 5"
+            }
+          ],
+          "explanationAr": "عشان 7 هي المنوال يبقى x + 2 = 7، ومنها x = 5."
+        }
+      ]
+    },
+    {
+      "lessonId": "u3-l3",
+      "officialOrder": 3,
+      "officialTitleVerbatim": "Pie Charts",
+      "textbookPages": [
+        60,
+        68
+      ],
+      "summaryAr": "فهم القطاعات الدائرية (100% = 360°)، وحساب الزاوية المركزية لأي قطاع، وحل مسائل النسب والأعداد من الدائرة.",
+      "cards": [
+        {
+          "cardId": "u3-l3-c1",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "newAtoms": 1,
+          "kind": "concept",
+          "sourcePage": 60,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "سر "
+            },
+            {
+              "t": "en",
+              "v": "Pie Chart",
+              "arGloss": "القطاعات الدائرية",
+              "termKcId": "term.pie_chart"
+            },
+            {
+              "t": "ar",
+              "v": ": "
+            },
+            {
+              "t": "math",
+              "latex": "100\\% = 360^{\\circ}",
+              "spokenAr": "مية في المية تساوي 360 درجة"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "القطاعات الدائرية زي البيتزا المقسّمة: مجموع النسب المئوية دايماً "
+            },
+            {
+              "t": "math",
+              "latex": "100\\%",
+              "spokenAr": "مية في المية"
+            },
+            {
+              "t": "ar",
+              "v": "، ومجموع الزوايا المركزية دايماً "
+            },
+            {
+              "t": "math",
+              "latex": "360^{\\circ}",
+              "spokenAr": "360 درجة"
+            },
+            {
+              "t": "ar",
+              "v": "! النص "
+            },
+            {
+              "t": "math",
+              "latex": "50\\% = 180^{\\circ}",
+              "spokenAr": "نص الدائرة 180 درجة"
+            },
+            {
+              "t": "ar",
+              "v": " والربع "
+            },
+            {
+              "t": "math",
+              "latex": "25\\% = 90^{\\circ}",
+              "spokenAr": "ربع الدائرة 90 درجة"
+            },
+            {
+              "t": "ar",
+              "v": "."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-pie-central-angles.svg",
+            "zoomable": true,
+            "altAr": "قطاعات دائرية للمواد الدراسية بزوايا 150 و 120 و 90 درجة"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "في دائرة الرياضات المفضلة: كرة القدم "
+              },
+              {
+                "t": "math",
+                "latex": "35\\%",
+                "spokenAr": "35 في المية"
+              },
+              {
+                "t": "ar",
+                "v": "، اليد "
+              },
+              {
+                "t": "math",
+                "latex": "30\\%",
+                "spokenAr": "30 في المية"
+              },
+              {
+                "t": "ar",
+                "v": "، السلة "
+              },
+              {
+                "t": "math",
+                "latex": "25\\%",
+                "spokenAr": "25 في المية"
+              },
+              {
+                "t": "ar",
+                "v": ". تبقى نسبة الكرة الطائرة ("
+              },
+              {
+                "t": "en_text",
+                "v": "Volleyball"
+              },
+              {
+                "t": "ar",
+                "v": ") كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "10\\%",
+                    "spokenAr": "10 في المية"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "برافو يا سندريلا! 35 + 30 + 25 = 90%، والباقي من 100% هو 10%."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "20\\%",
+                    "spokenAr": "20 في المية"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CALC",
+                "feedbackAr": "اجمعي النسب التلاتة تاني بهدوء: 35 + 30 + 25 = 90%، باقي كام على 100%؟"
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "90\\%",
+                    "spokenAr": "90 في المية"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "INCOMPLETE",
+                "feedbackAr": "ده مجموع التلات رياضات التانيين! لسه لازم نطرحه من 100%."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l3-c1.m4a",
+            "durationSec": 32,
+            "speechAr": "أحلى درس في الوحدة التالتة هو Pie Charts يعني القطاعات الدائرية يا سندريلا، عاملة زي بيتزا مقسّمة شرائح! فيها رقمين سحريين متنسِيهومش أبداً: مجموع كل النسب المئوية في الدائرة يساوي 100%، ومجموع كل الزوايا المركزية عند المركز يساوي 360°. عشان كده نص الدائرة 50% بزاوية 180°، وربع الدائرة 25% بزاوية 90°. ولو خبّى نسبة قطاع واحد، اجمعي باقي النسب واطرحيهم من 100% في ثانية!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "مجموع النسب المئوية في القطاعات الدائرية = 100%، ومجموع الزوايا المركزية = 360°."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l3-c1-alt1",
+            "u3-l3-c1-alt2"
+          ]
+        },
+        {
+          "cardId": "u3-l3-c2",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "newAtoms": 1,
+          "kind": "worked_step",
+          "sourcePage": 61,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "إزاي نحسب الزاوية المركزية لأي قطاع؟"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "اضربي الجزء على الكل (أو النسبة المئوية) في "
+            },
+            {
+              "t": "math",
+              "latex": "360^{\\circ}",
+              "spokenAr": "360 درجة"
+            },
+            {
+              "t": "ar",
+              "v": ": "
+            },
+            {
+              "t": "math",
+              "latex": "\\text{Angle} = \\frac{f}{\\text{Total}} \\times 360^{\\circ}",
+              "spokenAr": "التكرار على الإجمالي في 360 درجة"
+            },
+            {
+              "t": "ar",
+              "v": "."
+            }
+          ],
+          "visual": {
+            "altAr": "خطوات حساب الزوايا المركزية لثلاث مواد دراسية"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو نسبة الكرة الطائرة "
+              },
+              {
+                "t": "math",
+                "latex": "10\\%",
+                "spokenAr": "10 في المية"
+              },
+              {
+                "t": "ar",
+                "v": " في "
+              },
+              {
+                "t": "en",
+                "v": "Pie Chart",
+                "arGloss": "القطاعات الدائرية",
+                "termKcId": "term.pie_chart"
+              },
+              {
+                "t": "ar",
+                "v": "، قياس زاويتها المركزية كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "36^{\\circ}",
+                    "spokenAr": "36 درجة"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "ممتازة يا سندريلا! 10% × 360° = 36° بالظبط."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "10^{\\circ}",
+                    "spokenAr": "10 درجات"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "خلي بالك! 10% نسبة من 100، عشان نحولها لدرجة بنضربها في 360° مش بناخد نفس الرقم."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "18^{\\circ}",
+                    "spokenAr": "18 درجة"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "PROC",
+                "feedbackAr": "مجموع زوايا الدائرة 360° مش 180° — اضربي 10/100 × 360°."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l3-c2.m4a",
+            "durationSec": 34,
+            "speechAr": "تعالي نحسب الزاوية المركزية لقطاع في Pie Chart يا سندريلا بسهولة جداً! القانون واحد ومش بيتغير: الجزء على الكل مضروب في 360°. يعني لو 250 طالب بيحبوا Math من إجمالي 600 طالب، نضرب 250 على 600 في 360° تطلع 150°. ولو مدينا نسبة مئوية زي 10%، نضرب 10 على 100 في 360° تطلع 36°! وأحلى طريقة تتأكدي إن حلك صح 100%: اجمعي كل الزوايا اللي طلعتلك، لازم المجموع يطلع 360° بالظبط!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "الزاوية المركزية = (التكرار ÷ الإجمالي) × 360° أو النسبة المئوية × 360°، والتحقق بجمع الزوايا = 360°."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l3-c2-alt1",
+            "u3-l3-c2-alt2"
+          ]
+        },
+        {
+          "cardId": "u3-l3-c3",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "newAtoms": 1,
+          "kind": "worked_step",
+          "sourcePage": 63,
+          "estLines": 4,
+          "title": [
+            {
+              "t": "ar",
+              "v": "إيجاد العدد من النسبة أو العكس في الدائرة"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "لو عايزة عدد فئة: اضربي نسبتها × الإجمالي. ولو عايزة الإجمالي: اقسمي عدد الفئة ÷ نسبتها! مثال: "
+            },
+            {
+              "t": "math",
+              "latex": "35\\% \\times 200 = 70",
+              "spokenAr": "35 في المية من 200 تساوي 70"
+            },
+            {
+              "t": "ar",
+              "v": " طالب."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/quiz-boxplot-stem.svg",
+            "zoomable": true,
+            "altAr": "تطبيق قراءة نسب القطاعات الدائرية لإجمالي 200 طالب"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو إجمالي السعرات اليومية "
+              },
+              {
+                "t": "num",
+                "v": "2500"
+              },
+              {
+                "t": "ar",
+                "v": " سعر، ونسبة العشاء "
+              },
+              {
+                "t": "math",
+                "latex": "32\\%",
+                "spokenAr": "32 في المية"
+              },
+              {
+                "t": "ar",
+                "v": " في "
+              },
+              {
+                "t": "en_text",
+                "v": "Pie Chart"
+              },
+              {
+                "t": "ar",
+                "v": "، يبقى عدد سعرات العشاء كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "800",
+                    "spokenAr": "800"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "عاش يا سندريلا! 32/100 × 2500 = 32 × 25 = 800 سعر حراري."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "80",
+                    "spokenAr": "80"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CALC",
+                "feedbackAr": "قربتي جداً! صفرين 2500 بيروحوا مع 100، يتبقى 32 × 25 = 800 مش 80."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "1250",
+                    "spokenAr": "1250"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "الـ 1250 دي نص السعرات (50%)، إحنا عايزين 32% بس."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l3-c3.m4a",
+            "durationSec": 32,
+            "speechAr": "ساعات يا سندريلا يدّيكي Pie Chart جاهز بالنسب المئوية ويطلب عدد الطلاب أو السعرات! مثلاً لو إجمالي طلاب المدرسة 200 طالب، وكرة القدم 35%، نضرب 35 على 100 في 200 يطلعوا 70 طالب. ولو العشاء 32% من 2500 سعر، نضرب 32 في 25 يطلعوا 800 سعر! طب لو عكس السؤال وادّانا عدد فئة زي 70 طالب ونسبتها 35% وعايز الإجمالي؟ نقسم 70 على 35% تطلع 200 فوراً!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "عدد الفئة = النسبة × الإجمالي، والإجمالي = عدد الفئة ÷ النسبة."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l3-c3-alt1",
+            "u3-l3-c3-alt2"
+          ]
+        }
+      ],
+      "altCards": {
+        "u3-l3-c1-alt1": {
+          "cardId": "u3-l3-c1-alt1",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 60,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "جدول الزوايا المشهورة للحفظ السريع"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "حفظي 4 زوايا هتسهل عليكي كل الامتحان: "
+            },
+            {
+              "t": "math",
+              "latex": "50\\% = 180^{\\circ},\\; 25\\% = 90^{\\circ},\\; 10\\% = 36^{\\circ},\\; 5\\% = 18^{\\circ}",
+              "spokenAr": "الزوايا المشهورة"
+            },
+            {
+              "t": "ar",
+              "v": "."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-pie-central-angles.svg",
+            "zoomable": true,
+            "altAr": "قطاعات دائرية للمواد الدراسية بزوايا 150 و 120 و 90 درجة"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "في دائرة الرياضات المفضلة: كرة القدم "
+              },
+              {
+                "t": "math",
+                "latex": "35\\%",
+                "spokenAr": "35 في المية"
+              },
+              {
+                "t": "ar",
+                "v": "، اليد "
+              },
+              {
+                "t": "math",
+                "latex": "30\\%",
+                "spokenAr": "30 في المية"
+              },
+              {
+                "t": "ar",
+                "v": "، السلة "
+              },
+              {
+                "t": "math",
+                "latex": "25\\%",
+                "spokenAr": "25 في المية"
+              },
+              {
+                "t": "ar",
+                "v": ". تبقى نسبة الكرة الطائرة ("
+              },
+              {
+                "t": "en_text",
+                "v": "Volleyball"
+              },
+              {
+                "t": "ar",
+                "v": ") كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "10\\%",
+                    "spokenAr": "10 في المية"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "برافو يا سندريلا! 35 + 30 + 25 = 90%، والباقي من 100% هو 10%."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "20\\%",
+                    "spokenAr": "20 في المية"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CALC",
+                "feedbackAr": "اجمعي النسب التلاتة تاني بهدوء: 35 + 30 + 25 = 90%، باقي كام على 100%؟"
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "90\\%",
+                    "spokenAr": "90 في المية"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "INCOMPLETE",
+                "feedbackAr": "ده مجموع التلات رياضات التانيين! لسه لازم نطرحه من 100%."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l3-c1.m4a",
+            "durationSec": 22,
+            "speechAr": "بصي الجدول السريع ده يا سندريلا: 50% يعني 180 درجة، 25% يعني 90 درجة، 10% يعني 36 درجة، و 5% يعني 18 درجة. دول هيحلولك أغلب الاختيارات بعينك!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "حفظي 4 زوايا هتسهل عليكي كل الامتحان: "
+              },
+              {
+                "t": "math",
+                "latex": "50\\% = 180^{\\circ},\\; 25\\% = 90^{\\circ},\\; 10\\% = 36^{\\circ},\\; 5\\% = 18^{\\circ}",
+                "spokenAr": "الزوايا المشهورة"
+              },
+              {
+                "t": "ar",
+                "v": "."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l3-c1",
+            "u3-l3-c1-alt2"
+          ]
+        },
+        "u3-l3-c1-alt2": {
+          "cardId": "u3-l3-c1-alt2",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 60,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "تحقق الساعة"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "الدائرة زي الساعة الكاملة: لفة كاملة = 360°، نص لفة = 180°، ربع لفة = 90°."
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/u3-pie-central-angles.svg",
+            "zoomable": true,
+            "altAr": "قطاعات دائرية للمواد الدراسية بزوايا 150 و 120 و 90 درجة"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "في دائرة الرياضات المفضلة: كرة القدم "
+              },
+              {
+                "t": "math",
+                "latex": "35\\%",
+                "spokenAr": "35 في المية"
+              },
+              {
+                "t": "ar",
+                "v": "، اليد "
+              },
+              {
+                "t": "math",
+                "latex": "30\\%",
+                "spokenAr": "30 في المية"
+              },
+              {
+                "t": "ar",
+                "v": "، السلة "
+              },
+              {
+                "t": "math",
+                "latex": "25\\%",
+                "spokenAr": "25 في المية"
+              },
+              {
+                "t": "ar",
+                "v": ". تبقى نسبة الكرة الطائرة ("
+              },
+              {
+                "t": "en_text",
+                "v": "Volleyball"
+              },
+              {
+                "t": "ar",
+                "v": ") كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "10\\%",
+                    "spokenAr": "10 في المية"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "برافو يا سندريلا! 35 + 30 + 25 = 90%، والباقي من 100% هو 10%."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "20\\%",
+                    "spokenAr": "20 في المية"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CALC",
+                "feedbackAr": "اجمعي النسب التلاتة تاني بهدوء: 35 + 30 + 25 = 90%، باقي كام على 100%؟"
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "90\\%",
+                    "spokenAr": "90 في المية"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "INCOMPLETE",
+                "feedbackAr": "ده مجموع التلات رياضات التانيين! لسه لازم نطرحه من 100%."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l3-c1.m4a",
+            "durationSec": 22,
+            "speechAr": "تخيلي الدائرة زي عقرب الساعة يا سندريلا: لما يلف لفة كاملة بيعمل 360 درجة، نص لفة 180 درجة، وربع لفة 90 درجة.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "الدائرة زي الساعة الكاملة: لفة كاملة = 360°، نص لفة = 180°، ربع لفة = 90°."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l3-c1",
+            "u3-l3-c1-alt1"
+          ]
+        },
+        "u3-l3-c2-alt1": {
+          "cardId": "u3-l3-c2-alt1",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 61,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "خطوتين بس للزاوية المركزية"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "الخطوة ١: اكتبي الكسر (الجزء ÷ الكل). الخطوة ٢: اضربيه في 360° وبسّطي!"
+            }
+          ],
+          "visual": {
+            "altAr": "خطوات حساب الزوايا المركزية لثلاث مواد دراسية"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو نسبة الكرة الطائرة "
+              },
+              {
+                "t": "math",
+                "latex": "10\\%",
+                "spokenAr": "10 في المية"
+              },
+              {
+                "t": "ar",
+                "v": " في "
+              },
+              {
+                "t": "en",
+                "v": "Pie Chart",
+                "arGloss": "القطاعات الدائرية",
+                "termKcId": "term.pie_chart"
+              },
+              {
+                "t": "ar",
+                "v": "، قياس زاويتها المركزية كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "36^{\\circ}",
+                    "spokenAr": "36 درجة"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "ممتازة يا سندريلا! 10% × 360° = 36° بالظبط."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "10^{\\circ}",
+                    "spokenAr": "10 درجات"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "خلي بالك! 10% نسبة من 100، عشان نحولها لدرجة بنضربها في 360° مش بناخد نفس الرقم."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "18^{\\circ}",
+                    "spokenAr": "18 درجة"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "PROC",
+                "feedbackAr": "مجموع زوايا الدائرة 360° مش 180° — اضربي 10/100 × 360°."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l3-c2.m4a",
+            "durationSec": 22,
+            "speechAr": "عشان تجيبي الزاوية المركزية في خطوتين بس يا سندريلا: اكتبي الجزء فوق والكل تحت، واضربي الكسر في 360 درجة واختصري الأصفار.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "الخطوة ١: اكتبي الكسر (الجزء ÷ الكل). الخطوة ٢: اضربيه في 360° وبسّطي!"
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l3-c2",
+            "u3-l3-c2-alt2"
+          ]
+        },
+        "u3-l3-c2-alt2": {
+          "cardId": "u3-l3-c2-alt2",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 62,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "خدعة الـ 1% السريعة"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "كل 1% في الدائرة بيساوي 3.6°! فلو عايزة 20%، اضربي 20 × 3.6 = 72° فوراً."
+            }
+          ],
+          "visual": {
+            "altAr": "خطوات حساب الزوايا المركزية لثلاث مواد دراسية"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو نسبة الكرة الطائرة "
+              },
+              {
+                "t": "math",
+                "latex": "10\\%",
+                "spokenAr": "10 في المية"
+              },
+              {
+                "t": "ar",
+                "v": " في "
+              },
+              {
+                "t": "en",
+                "v": "Pie Chart",
+                "arGloss": "القطاعات الدائرية",
+                "termKcId": "term.pie_chart"
+              },
+              {
+                "t": "ar",
+                "v": "، قياس زاويتها المركزية كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "36^{\\circ}",
+                    "spokenAr": "36 درجة"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "ممتازة يا سندريلا! 10% × 360° = 36° بالظبط."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "10^{\\circ}",
+                    "spokenAr": "10 درجات"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "خلي بالك! 10% نسبة من 100، عشان نحولها لدرجة بنضربها في 360° مش بناخد نفس الرقم."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "18^{\\circ}",
+                    "spokenAr": "18 درجة"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "PROC",
+                "feedbackAr": "مجموع زوايا الدائرة 360° مش 180° — اضربي 10/100 × 360°."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l3-c2.m4a",
+            "durationSec": 22,
+            "speechAr": "حركة ذهنية جميلة يا سندريلا: كل 1% في الدائرة يساوي 3.6 درجة، وكل 10% يساوي 36 درجة! يعني 30% تساوي 3 × 36 = 108 درجة بسرعة الصاروخ.",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "كل 1% في الدائرة بيساوي 3.6°! فلو عايزة 20%، اضربي 20 × 3.6 = 72° فوراً."
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l3-c2",
+            "u3-l3-c2-alt1"
+          ]
+        },
+        "u3-l3-c3-alt1": {
+          "cardId": "u3-l3-c3-alt1",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 63,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "التناسب يحل أي سؤال عكسي"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "اكتبي تناسب بسيط: "
+            },
+            {
+              "t": "math",
+              "latex": "\\frac{\\%}{100} = \\frac{\\text{Part}}{\\text{Total}}",
+              "spokenAr": "النسبة على مية تساوي الجزء على الكل"
+            },
+            {
+              "t": "ar",
+              "v": " واضربي المقص!"
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/quiz-boxplot-stem.svg",
+            "zoomable": true,
+            "altAr": "تطبيق قراءة نسب القطاعات الدائرية لإجمالي 200 طالب"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو إجمالي السعرات اليومية "
+              },
+              {
+                "t": "num",
+                "v": "2500"
+              },
+              {
+                "t": "ar",
+                "v": " سعر، ونسبة العشاء "
+              },
+              {
+                "t": "math",
+                "latex": "32\\%",
+                "spokenAr": "32 في المية"
+              },
+              {
+                "t": "ar",
+                "v": " في "
+              },
+              {
+                "t": "en_text",
+                "v": "Pie Chart"
+              },
+              {
+                "t": "ar",
+                "v": "، يبقى عدد سعرات العشاء كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "800",
+                    "spokenAr": "800"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "عاش يا سندريلا! 32/100 × 2500 = 32 × 25 = 800 سعر حراري."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "80",
+                    "spokenAr": "80"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CALC",
+                "feedbackAr": "قربتي جداً! صفرين 2500 بيروحوا مع 100، يتبقى 32 × 25 = 800 مش 80."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "1250",
+                    "spokenAr": "1250"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "الـ 1250 دي نص السعرات (50%)، إحنا عايزين 32% بس."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l3-c3.m4a",
+            "durationSec": 22,
+            "speechAr": "لو خايفة تتلخبطي أمتى نضرب وأمتى نقسم، اعمليها تناسب من الوحدة الأولى: النسبة على 100 تساوي الجزء على الكل، واضربي المقص وهتطلع معاكي مظبوطة كل مرة!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "اكتبي تناسب بسيط: "
+              },
+              {
+                "t": "math",
+                "latex": "\\frac{\\%}{100} = \\frac{\\text{Part}}{\\text{Total}}",
+                "spokenAr": "النسبة على مية تساوي الجزء على الكل"
+              },
+              {
+                "t": "ar",
+                "v": " واضربي المقص!"
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l3-c3",
+            "u3-l3-c3-alt2"
+          ]
+        },
+        "u3-l3-c3-alt2": {
+          "cardId": "u3-l3-c3-alt2",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "newAtoms": 1,
+          "kind": "alt",
+          "sourcePage": 64,
+          "estLines": 3,
+          "title": [
+            {
+              "t": "ar",
+              "v": "حساب الـ 10% الأول"
+            }
+          ],
+          "body": [
+            {
+              "t": "ar",
+              "v": "من 200 طالب: الـ 10% = 20 طالب، يبقى الـ 30% = 60 طالب والـ 35% = 70 طالب!"
+            }
+          ],
+          "visual": {
+            "imageAsset": "art/quiz-boxplot-stem.svg",
+            "zoomable": true,
+            "altAr": "تطبيق قراءة نسب القطاعات الدائرية لإجمالي 200 طالب"
+          },
+          "microCheck": {
+            "kind": "pick_one",
+            "prompt": [
+              {
+                "t": "ar",
+                "v": "لو إجمالي السعرات اليومية "
+              },
+              {
+                "t": "num",
+                "v": "2500"
+              },
+              {
+                "t": "ar",
+                "v": " سعر، ونسبة العشاء "
+              },
+              {
+                "t": "math",
+                "latex": "32\\%",
+                "spokenAr": "32 في المية"
+              },
+              {
+                "t": "ar",
+                "v": " في "
+              },
+              {
+                "t": "en_text",
+                "v": "Pie Chart"
+              },
+              {
+                "t": "ar",
+                "v": "، يبقى عدد سعرات العشاء كام؟"
+              }
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "800",
+                    "spokenAr": "800"
+                  }
+                ],
+                "isCorrect": true,
+                "feedbackAr": "عاش يا سندريلا! 32/100 × 2500 = 32 × 25 = 800 سعر حراري."
+              },
+              {
+                "id": "b",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "80",
+                    "spokenAr": "80"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CALC",
+                "feedbackAr": "قربتي جداً! صفرين 2500 بيروحوا مع 100، يتبقى 32 × 25 = 800 مش 80."
+              },
+              {
+                "id": "c",
+                "label": [
+                  {
+                    "t": "math",
+                    "latex": "1250",
+                    "spokenAr": "1250"
+                  }
+                ],
+                "isCorrect": false,
+                "errorTag": "CONCEPT",
+                "feedbackAr": "الـ 1250 دي نص السعرات (50%)، إحنا عايزين 32% بس."
+              }
+            ]
+          },
+          "deepAudio": {
+            "src": "audio/u3-l3-c3.m4a",
+            "durationSec": 22,
+            "speechAr": "في الحساب الذهني يا سندريلا: 10% من 200 هي 20، و 5% هي 10، يبقى 35% = ثلاث عشرينات زائد عشرة يعني 70 طالب من غير آلة حاسبة!",
+            "transcript": [
+              {
+                "t": "ar",
+                "v": "من 200 طالب: الـ 10% = 20 طالب، يبقى الـ 30% = 60 طالب والـ 35% = 70 طالب!"
+              }
+            ]
+          },
+          "altCardIds": [
+            "u3-l3-c3",
+            "u3-l3-c3-alt1"
+          ]
+        }
+      },
+      "practiceItems": [
+        {
+          "itemId": "u3-l3-p1",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "termKcId": "term.pie_chart",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 61,
+          "generatorId": "gen.stats_pie_angle",
+          "prompt": [
+            {
+              "t": "ar",
+              "v": "في "
+            },
+            {
+              "t": "en",
+              "v": "Pie Chart",
+              "arGloss": "القطاعات الدائرية",
+              "termKcId": "term.pie_chart"
+            },
+            {
+              "t": "ar",
+              "v": " إذا كان عدد الطلاب المفضلين لمادة "
+            },
+            {
+              "t": "en_text",
+              "v": "Math"
+            },
+            {
+              "t": "ar",
+              "v": " هو "
+            },
+            {
+              "t": "num",
+              "v": "250"
+            },
+            {
+              "t": "ar",
+              "v": " من إجمالي "
+            },
+            {
+              "t": "num",
+              "v": "600"
+            },
+            {
+              "t": "ar",
+              "v": " طالب، فإن قياس الزاوية المركزية للقطاع يساوي كام؟"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "150^{\\circ}",
+                  "spokenAr": "150 درجة"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "120^{\\circ}",
+                  "spokenAr": "120 درجة"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC",
+              "misconceptionAr": "الـ 120° دي زاوية العلوم (200/600)، أما الرياضيات 250/600 × 360° = 150°."
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "90^{\\circ}",
+                  "spokenAr": "90 درجة"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC",
+              "misconceptionAr": "الـ 90° دي ربع الدائرة (150 طالب)، إحنا عندنا 250 طالب."
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "42^{\\circ}",
+                  "spokenAr": "42 درجة"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "دي النسبة المئوية التقريبية، لازم نضرب في 360° مش 100."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l3-c2",
+            "u3-l3-c2-alt1"
+          ],
+          "spotlightHintAr": "اضربي (250 ÷ 600) × 360°: اختصري 360 ÷ 600 = 3/5، ثم 250 × 3/5 = 150°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\frac{250}{600} \\times 360^{\\circ} = 150^{\\circ}",
+              "spokenAr": "150 درجة"
+            }
+          ],
+          "explanationAr": "الزاوية المركزية = (250 ÷ 600) × 360° = 150°."
+        },
+        {
+          "itemId": "u3-l3-p2",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "termKcId": "term.pie_chart",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 65,
+          "prompt": [
+            {
+              "t": "ar",
+              "v": "إذا كانت فصيلة الدم "
+            },
+            {
+              "t": "en_text",
+              "v": "A"
+            },
+            {
+              "t": "ar",
+              "v": " تمثل "
+            },
+            {
+              "t": "math",
+              "latex": "35\\%",
+              "spokenAr": "35 في المية"
+            },
+            {
+              "t": "ar",
+              "v": " من عينة، وكان عددهم "
+            },
+            {
+              "t": "num",
+              "v": "2,800,000"
+            },
+            {
+              "t": "ar",
+              "v": " شخص، فإن إجمالي عدد العينة كام؟"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "8,000,000",
+                  "spokenAr": "8 مليون"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "980,000",
+                  "spokenAr": "980 ألف"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "PROC",
+              "misconceptionAr": "خلي بالك! ده لما تضربي، لكن هنا معانا الجزء وعايزين الإجمالي الكبير يبقى نقسم على 35%."
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "4,000,000",
+                  "spokenAr": "4 مليون"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC",
+              "misconceptionAr": "راجعي القسمة: 280 ÷ 35 = 8، إذن 8,000,000."
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "10,000,000",
+                  "spokenAr": "10 مليون"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC",
+              "misconceptionAr": "35% من 10 مليون = 3.5 مليون مش 2.8 مليون."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l3-c3",
+            "u3-l3-c3-alt1"
+          ],
+          "spotlightHintAr": "بالتناسب: 35/100 = 2,800,000 / Total ⇒ Total = (2,800,000 × 100) ÷ 35.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\text{Total} = \\frac{2,800,000 \\times 100}{35} = 8,000,000",
+              "spokenAr": "8 مليون"
+            }
+          ],
+          "explanationAr": "الإجمالي = 2,800,000 ÷ 0.35 = 8,000,000 شخص."
+        },
+        {
+          "itemId": "u3-l3-p3",
+          "lessonId": "u3-l3",
+          "kcId": "u3.l3.pie_central_angle",
+          "termKcId": "term.pie_chart",
+          "format": "mcq",
+          "difficulty": 0.2,
+          "sourcePage": 62,
+          "prompt": [
+            {
+              "t": "ar",
+              "v": "قطاع دائري قياس زاويته المركزية "
+            },
+            {
+              "t": "math",
+              "latex": "90^{\\circ}",
+              "spokenAr": "90 درجة"
+            },
+            {
+              "t": "ar",
+              "v": " يمثل نسبة مئوية قدرها كام من الدائرة؟"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "25\\%",
+                  "spokenAr": "25 في المية"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "50\\%",
+                  "spokenAr": "50 في المية"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT",
+              "misconceptionAr": "الـ 50% هي نص الدائرة (180°)، أما 90° فهي ربع الدائرة."
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "90\\%",
+                  "spokenAr": "90 في المية"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM",
+              "misconceptionAr": "90° درجة من 360° مش 90 من 100! اقسمي 90 على 360 تطلع ربع (25%)."
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "10\\%",
+                  "spokenAr": "10 في المية"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC",
+              "misconceptionAr": "الـ 10% زاويتها 36°، أما 90° فهي 25%."
+            }
+          ],
+          "interventionCardIds": [
+            "u3-l3-c1",
+            "u3-l3-c1-alt1"
+          ],
+          "spotlightHintAr": "اقسمي 90° على 360° يطلع 1/4، والربع = 25%.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "\\frac{90^{\\circ}}{360^{\\circ}} \\times 100\\% = 25\\%",
+              "spokenAr": "25 في المية"
+            }
+          ],
+          "explanationAr": "90° ÷ 360° = 1/4 = 25%."
+        }
+      ]
+    }
+  ]
+}

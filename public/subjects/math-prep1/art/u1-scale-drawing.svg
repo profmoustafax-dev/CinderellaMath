@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="16" fill="#FAF7F5"/>
+  <text x="20" y="27" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#251F3B">Scale Drawing = Drawing ÷ Real</text>
+  <!-- Formula Banner -->
+  <rect x="20" y="42" width="380" height="44" rx="12" fill="#EDEAFE" stroke="#6C5CE7" stroke-width="1.5"/>
+  <text x="210" y="61" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#6C5CE7">Scale Drawing = Length in Drawing / Real Length</text>
+  <text x="210" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#251F3B">Same units first! (1 km = 100,000 cm · 1 m = 100 cm · 1 cm = 10 mm)</text>
+  <!-- Left: Minimization -->
+  <rect x="20" y="98" width="182" height="106" rx="12" fill="#FFFFFF" stroke="#248F68" stroke-width="1.5"/>
+  <text x="111" y="118" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#248F68">Scale &lt; 1 : Minimization</text>
+  <text x="111" y="135" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#251F3B">Maps &amp; Towers (e.g. 1 : 1,000)</text>
+  <!-- Graphic scale bar -->
+  <rect x="40" y="150" width="35" height="10" fill="#248F68"/>
+  <rect x="75" y="150" width="35" height="10" fill="#FFFFFF" stroke="#248F68"/>
+  <rect x="110" y="150" width="35" height="10" fill="#248F68"/>
+  <rect x="145" y="150" width="35" height="10" fill="#FFFFFF" stroke="#248F68"/>
+  <text x="40" y="176" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#251F3B">0</text>
+  <text x="72" y="176" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#251F3B">25</text>
+  <text x="107" y="176" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#251F3B">50</text>
+  <text x="140" y="176" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#251F3B">75 km</text>
+  <text x="111" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#248F68">1 cm on map = 25 km real</text>
+  <!-- Right: Magnification -->
+  <rect x="218" y="98" width="182" height="106" rx="12" fill="#FFFFFF" stroke="#D95B72" stroke-width="1.5"/>
+  <text x="309" y="118" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#D95B72">Scale &gt; 1 : Magnification</text>
+  <text x="309" y="135" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#251F3B">Tiny Insects (e.g. 40 : 1)</text>
+  <circle cx="268" cy="166" r="5" fill="#251F3B"/>
+  <text x="268" y="188" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#251F3B">3 mm real</text>
+  <text x="305" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#D95B72">→</text>
+  <circle cx="348" cy="164" r="18" fill="#FCE8EC" stroke="#D95B72" stroke-width="2"/>
+  <text x="348" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="#D95B72">12 cm</text>
+  <text x="348" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#D95B72">120 mm ÷ 3 mm = 40:1</text>
+</svg>

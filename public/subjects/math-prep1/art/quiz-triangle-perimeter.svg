@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="16" fill="#FAF7F5"/>
+  <text x="20" y="27" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#251F3B">Algebraic Perimeter of a Triangle</text>
+  <!-- Triangle -->
+  <polygon points="105,176 315,176 175,62" fill="#EDEAFE" stroke="#6C5CE7" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Side labels -->
+  <rect x="96" y="96" width="42" height="24" rx="8" fill="#FFFFFF" stroke="#6C5CE7" stroke-width="1.5"/>
+  <text x="117" y="113" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#6C5CE7">3x</text>
+  <rect x="246" y="96" width="42" height="24" rx="8" fill="#FFFFFF" stroke="#D95B72" stroke-width="1.5"/>
+  <text x="267" y="113" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#D95B72">5x</text>
+  <rect x="189" y="184" width="42" height="24" rx="8" fill="#FFFFFF" stroke="#248F68" stroke-width="1.5"/>
+  <text x="210" y="201" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#248F68">4x</text>
+  <!-- Perimeter note -->
+  <text x="185" y="146" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#251F3B">Perimeter = Sum of sides</text>
+</svg>

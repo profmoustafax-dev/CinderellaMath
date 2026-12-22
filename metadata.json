@@ -1,0 +1,8 @@
+{
+  "name": "Project Cinderella: Prep 1 Math",
+  "description": "Offline-first adaptive mobile learning studio for Egyptian Prep 1 Official Language Schools Mathematics (First Term, 2026-2027).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

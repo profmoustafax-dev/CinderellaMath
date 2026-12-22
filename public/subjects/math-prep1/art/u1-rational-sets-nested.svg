@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="16" fill="#FAF7F5"/>
+  <text x="20" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#251F3B">Number Sets: C ⊂ N ⊂ Z ⊂ Q</text>
+  <!-- Q outer -->
+  <rect x="20" y="40" width="380" height="164" rx="22" fill="#EDEAFE" stroke="#6C5CE7" stroke-width="2.2"/>
+  <text x="34" y="61" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#6C5CE7">Rational Numbers (Q): a/b, b ≠ 0</text>
+  <text x="300" y="61" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#6C5CE7">1/2, −3/4, 0.4, 25%</text>
+  <!-- Z middle -->
+  <rect x="38" y="72" width="302" height="120" rx="18" fill="#DCF4EA" stroke="#248F68" stroke-width="2"/>
+  <text x="52" y="92" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#248F68">Integers (Z): ..., −3, −2, −1</text>
+  <!-- N inner -->
+  <rect x="56" y="102" width="222" height="78" rx="14" fill="#FFF3E0" stroke="#D9822B" stroke-width="2"/>
+  <text x="70" y="121" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#D9822B">Natural Numbers (N): 0, 1, 2, ...</text>
+  <!-- C innermost -->
+  <rect x="76" y="132" width="150" height="38" rx="10" fill="#FCE8EC" stroke="#D95B72" stroke-width="2"/>
+  <text x="151" y="155" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#D95B72">Counting (C): 1, 2, 3...</text>
+  <!-- Right side note -->
+  <text x="350" y="116" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#251F3B">0.2̄ = 2/9</text>
+  <text x="350" y="138" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#251F3B">−0.5</text>
+  <text x="350" y="160" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#251F3B">2¼</text>
+</svg>

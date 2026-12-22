@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "subjectId": "math-prep1",
+  "authority": {
+    "ministry": "Ministry of Education and Technical Education — Egypt (Official Language Schools)",
+    "bookTitle": "MATHEMATICS — First Preparatory - First Term",
+    "editionYear": "2026-2027",
+    "sourceFiles": [
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__00_TOC_Intro_p1-6",
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__01_UnitChunk_p7-28",
+      "Math_EN_Prep1_Term1_2026_2027_StudentBook__02_UnitChunk_p29-50",
+      "Math_EN_Prep1_Term1_2026_2027_Assessments__00_TOC_Intro_p1-6",
+      "Math_EN_Prep1_Term1_2026_2027_Assessments__01_Part_p7-28"
+    ]
+  },
+  "units": [
+    {
+      "unitId": "u1",
+      "officialOrder": 1,
+      "officialTitleVerbatim": "Numbers and Their Operations",
+      "officialTitleAr": "الأعداد والعمليات عليها",
+      "textbookPages": [2, 30],
+      "lessons": [
+        {
+          "lessonId": "u1-l1",
+          "officialOrder": 1,
+          "officialTitleVerbatim": "Proportion",
+          "officialTitleAr": "التناسب",
+          "textbookPages": [2, 6]
+        },
+        {
+          "lessonId": "u1-l2",
+          "officialOrder": 2,
+          "officialTitleVerbatim": "Applications of Ratio and Proportion",
+          "officialTitleAr": "تطبيقات النسبة والتناسب",
+          "textbookPages": [7, 13]
+        },
+        {
+          "lessonId": "u1-l3",
+          "officialOrder": 3,
+          "officialTitleVerbatim": "Sets and Their Operations",
+          "officialTitleAr": "المجموعات والعمليات عليها",
+          "textbookPages": [14, 18]
+        },
+        {
+          "lessonId": "u1-l4",
+          "officialOrder": 4,
+          "officialTitleVerbatim": "Operations on Integers",
+          "officialTitleAr": "العمليات على الأعداد الصحيحة",
+          "textbookPages": [19, 23]
+        },
+        {
+          "lessonId": "u1-l5",
+          "officialOrder": 5,
+          "officialTitleVerbatim": "Operations on Rational Numbers",
+          "officialTitleAr": "العمليات على الأعداد النسبية",
+          "textbookPages": [24, 30]
+        }
+      ]
+    },
+    {
+      "unitId": "u2",
+      "officialOrder": 2,
+      "officialTitleVerbatim": "Algebra",
+      "officialTitleAr": "الجبر",
+      "textbookPages": [32, 44],
+      "lessons": [
+        {
+          "lessonId": "u2-l1",
+          "officialOrder": 1,
+          "officialTitleVerbatim": "Mathematical Expressions and Formulas",
+          "officialTitleAr": "التعبيرات والصيغ الرياضية",
+          "textbookPages": [32, 38]
+        },
+        {
+          "lessonId": "u2-l2",
+          "officialOrder": 2,
+          "officialTitleVerbatim": "Linear Equations",
+          "officialTitleAr": "المعادلات الخطية",
+          "textbookPages": [39, 44]
+        }
+      ]
+    },
+    {
+      "unitId": "u3",
+      "officialOrder": 3,
+      "officialTitleVerbatim": "Statistics",
+      "officialTitleAr": "الإحصاء",
+      "textbookPages": [47, 68],
+      "lessons": [
+        {
+          "lessonId": "u3-l1",
+          "officialOrder": 1,
+          "officialTitleVerbatim": "Organizing Data",
+          "officialTitleAr": "تنظيم البيانات",
+          "textbookPages": [47, 54]
+        },
+        {
+          "lessonId": "u3-l2",
+          "officialOrder": 2,
+          "officialTitleVerbatim": "Arithmetic Mean",
+          "officialTitleAr": "الوسط الحسابي",
+          "textbookPages": [55, 59]
+        },
+        {
+          "lessonId": "u3-l3",
+          "officialOrder": 3,
+          "officialTitleVerbatim": "Pie Charts",
+          "officialTitleAr": "القطاعات الدائرية",
+          "textbookPages": [60, 68]
+        }
+      ]
+    },
+    {
+      "unitId": "u4",
+      "officialOrder": 4,
+      "officialTitleVerbatim": "Geometry & Measurement",
+      "officialTitleAr": "الهندسة والقياس",
+      "textbookPages": [69, 112],
+      "lessons": [
+        {
+          "lessonId": "u4-l1",
+          "officialOrder": 1,
+          "officialTitleVerbatim": "Types of Angles and Relations between Angles",
+          "officialTitleAr": "أنواع الزوايا والعلاقات بين الزوايا",
+          "textbookPages": [69, 76]
+        },
+        {
+          "lessonId": "u4-l2",
+          "officialOrder": 2,
+          "officialTitleVerbatim": "Parallelism",
+          "officialTitleAr": "التوازي",
+          "textbookPages": [77, 83]
+        },
+        {
+          "lessonId": "u4-l3",
+          "officialOrder": 3,
+          "officialTitleVerbatim": "Triangle",
+          "officialTitleAr": "المثلث",
+          "textbookPages": [84, 89]
+        },
+        {
+          "lessonId": "u4-l4",
+          "officialOrder": 4,
+          "officialTitleVerbatim": "Quadrilaterals",
+          "officialTitleAr": "الأشكال الرباعية",
+          "textbookPages": [90, 97]
+        },
+        {
+          "lessonId": "u4-l5",
+          "officialOrder": 5,
+          "officialTitleVerbatim": "Polygons",
+          "officialTitleAr": "المضلعات",
+          "textbookPages": [98, 103]
+        },
+        {
+          "lessonId": "u4-l6",
+          "officialOrder": 6,
+          "officialTitleVerbatim": "Coordinates",
+          "officialTitleAr": "الإحداثيات",
+          "textbookPages": [104, 112]
+        }
+      ]
+    }
+  ]
+}

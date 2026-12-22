@@ -1,0 +1,1247 @@
+{
+  "examId": "math-prep1-exam4",
+  "titleAr": "امتحان الوحدة الرابعة الرسمي — الهندسة والقياس",
+  "titleEn": "Unit 4 Official Assessment — Geometry & Measurement",
+  "totalMarks": 20,
+  "suggestedMinutes": 45,
+  "source": "MOE 2026–2027 Performances & Assessments (Unit 4 Weekly & Monthly Assessments p. 28–49)",
+  "sections": [
+    {
+      "sectionId": "u4-sec1",
+      "titleEn": "First: Choose the correct answer (8 Marks)",
+      "titleAr": "أولاً: اختر الإجابة الصحيحة",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "ex4-q1",
+          "lessonId": "u4-l1",
+          "kcId": "u4.l1.angle_types",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 30,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The angle whose measure is "
+            },
+            {
+              "t": "math",
+              "latex": "34^{\\circ} 60'",
+              "spokenAr": "34 degrees 60 minutes"
+            },
+            {
+              "t": "en_text",
+              "v": " is classified as a(n) ... angle."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Acute"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Right"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Obtuse"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Reflex"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l1-c1",
+            "u4-l1-c1-alt2"
+          ],
+          "spotlightHintAr": "كل 60 دقيقة بتساوي درجة واحدة، يعني 34°60′ = 35° ودي زاوية حادة.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "34^{\\circ}60' = 35^{\\circ} < 90^{\\circ}",
+              "spokenAr": "35 درجة حادة"
+            }
+          ],
+          "explanationAr": "34°60′ = 35° وهي زاوية حادة Acute."
+        },
+        {
+          "itemId": "ex4-q2",
+          "lessonId": "u4-l1",
+          "kcId": "u4.l1.angle_relations",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 30,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "An angle measuring "
+            },
+            {
+              "t": "math",
+              "latex": "20^{\\circ}",
+              "spokenAr": "20 degrees"
+            },
+            {
+              "t": "en_text",
+              "v": " has a complementary angle measuring ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "70^{\\circ}",
+                  "spokenAr": "70 degrees"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "160^{\\circ}",
+                  "spokenAr": "160 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "340^{\\circ}",
+                  "spokenAr": "340 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "120^{\\circ}",
+                  "spokenAr": "120 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l1-c3",
+            "u4-l1-c3-alt1"
+          ],
+          "spotlightHintAr": "Complementary يعني مجموعهم 90°: اطرحي 90 − 20.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "90^{\\circ} - 20^{\\circ} = 70^{\\circ}",
+              "spokenAr": "70 درجة"
+            }
+          ],
+          "explanationAr": "المتممة = 90° − 20° = 70°."
+        },
+        {
+          "itemId": "ex4-q3",
+          "lessonId": "u4-l2",
+          "kcId": "u4.l2.parallel_fzu",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 33,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In the opposite figure, "
+            },
+            {
+              "t": "math",
+              "latex": "\\vec{AB} \\parallel \\vec{DC}",
+              "spokenAr": "AB parallel DC"
+            },
+            {
+              "t": "en_text",
+              "v": " and "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle A) = 50^{\\circ}",
+              "spokenAr": "angle A equals 50"
+            },
+            {
+              "t": "en_text",
+              "v": ". If "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle C) = 2x^{\\circ}",
+              "spokenAr": "angle C equals 2x"
+            },
+            {
+              "t": "en_text",
+              "v": ", then "
+            },
+            {
+              "t": "math",
+              "latex": "x = \\dots",
+              "spokenAr": "x equals"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "25"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "50"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "INCOMPLETE"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "65"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "130"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l2-c2",
+            "u4-l2-c1"
+          ],
+          "spotlightHintAr": "الشكل حرف Z يعني 2x = 50° ومنها x = 25.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "2x = 50 \\Rightarrow x = 25",
+              "spokenAr": "25"
+            }
+          ],
+          "explanationAr": "بالتبادل 2x = 50 إذن x = 25.",
+          "figureAsset": "art/quiz-parallel-angles-u4.svg",
+          "figureAlt": "Parallel rays AB and DC forming Z-angle with 50 degrees and 2x"
+        },
+        {
+          "itemId": "ex4-q4",
+          "lessonId": "u4-l3",
+          "kcId": "u4.l3.triangle_inequality",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 46,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If two sides of a triangle measure 3 cm and 5 cm, the largest integer length for the third side is ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "7 cm"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "8 cm"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "2 cm"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "9 cm"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l3-c3",
+            "u4-l3-c3-alt2"
+          ],
+          "spotlightHintAr": "الضلع الثالث أصغر من المجموع (3 + 5 = 8)، فأكبر عدد صحيح هو 7 سم.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "2 < L < 8 \\Rightarrow \\max = 7\\text{ cm}",
+              "spokenAr": "7 سم"
+            }
+          ],
+          "explanationAr": "أكبر عدد صحيح أصغر من 8 هو 7 سم."
+        },
+        {
+          "itemId": "ex4-q5",
+          "lessonId": "u4-l4",
+          "kcId": "u4.l4.special_parallelograms",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 42,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If ABCD is a parallelogram with "
+            },
+            {
+              "t": "math",
+              "latex": "AC = BD",
+              "spokenAr": "AC equals BD"
+            },
+            {
+              "t": "en_text",
+              "v": " and "
+            },
+            {
+              "t": "math",
+              "latex": "AC \\perp BD",
+              "spokenAr": "AC perpendicular BD"
+            },
+            {
+              "t": "en_text",
+              "v": ", then ABCD is a ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Square"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Rhombus"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "INCOMPLETE"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Rectangle"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "INCOMPLETE"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "en_text",
+                  "v": "Trapezium"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "TERM"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l4-c3",
+            "u4-l4-c3-alt1"
+          ],
+          "spotlightHintAr": "قطراه متساويان ومتعامدان مع بعض ده شرط المربع Square.",
+          "workedSolutionAr": [
+            {
+              "t": "en_text",
+              "v": "Square"
+            }
+          ],
+          "explanationAr": "الجمع بين تساوي القطرين وتعامدهما يعطي المربع Square."
+        },
+        {
+          "itemId": "ex4-q6",
+          "lessonId": "u4-l5",
+          "kcId": "u4.l5.symmetry_axes",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 48,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The number of axes of symmetry of a parallelogram is ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "0"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "2"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "4"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "1"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l5-c3",
+            "u4-l5-c3-alt1"
+          ],
+          "spotlightHintAr": "متوازي الأضلاع العام ملوش ولا محور تماثل (0).",
+          "workedSolutionAr": [
+            {
+              "t": "num",
+              "v": "0"
+            }
+          ],
+          "explanationAr": "عدد محاور تماثل متوازي الأضلاع = صفر."
+        },
+        {
+          "itemId": "ex4-q7",
+          "lessonId": "u4-l5",
+          "kcId": "u4.l5.polygon_angles",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 48,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The measure of each exterior angle of a regular hexagon equals ..."
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "60^{\\circ}",
+                  "spokenAr": "60 degrees"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "120^{\\circ}",
+                  "spokenAr": "120 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "72^{\\circ}",
+                  "spokenAr": "72 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "90^{\\circ}",
+                  "spokenAr": "90 degrees"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l5-c2",
+            "u4-l5-c2-alt1"
+          ],
+          "spotlightHintAr": "الزاوية الخارجة للمضلع المنتظم = 360° ÷ عدد الأضلاع (6).",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "360^{\\circ} \\div 6 = 60^{\\circ}",
+              "spokenAr": "60 درجة"
+            }
+          ],
+          "explanationAr": "360° ÷ 6 = 60°."
+        },
+        {
+          "itemId": "ex4-q8",
+          "lessonId": "u4-l6",
+          "kcId": "u4.l6.coord_quadrants_proj",
+          "format": "mcq",
+          "difficulty": 0.25,
+          "sourcePage": 49,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If the point "
+            },
+            {
+              "t": "math",
+              "latex": "(3, k - 2)",
+              "spokenAr": "3, k minus 2"
+            },
+            {
+              "t": "en_text",
+              "v": " lies on the X-axis, then "
+            },
+            {
+              "t": "math",
+              "latex": "k = \\dots",
+              "spokenAr": "k equals"
+            }
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "2"
+                }
+              ],
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "label": [
+                {
+                  "t": "math",
+                  "latex": "-2",
+                  "spokenAr": "negative 2"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CALC"
+            },
+            {
+              "id": "c",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "0"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            },
+            {
+              "id": "d",
+              "label": [
+                {
+                  "t": "num",
+                  "v": "3"
+                }
+              ],
+              "isCorrect": false,
+              "errorCode": "CONCEPT"
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l6-c1",
+            "u4-l6-c1-alt1"
+          ],
+          "spotlightHintAr": "النقطة على محور X معناها y = 0، يعني k − 2 = 0.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "k - 2 = 0 \\Rightarrow k = 2",
+              "spokenAr": "2"
+            }
+          ],
+          "explanationAr": "بما أن النقطة تقع على محور X فإن y = 0 ومنها k = 2."
+        }
+      ]
+    },
+    {
+      "sectionId": "u4-sec2",
+      "titleEn": "Second: Complete each of the following (6 Marks)",
+      "titleAr": "ثانياً: أكمل ما يلي",
+      "marksPerItem": 1,
+      "items": [
+        {
+          "itemId": "ex4-q9",
+          "lessonId": "u4-l1",
+          "kcId": "u4.l1.angle_types",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 42,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The reflex angle of an angle measuring "
+            },
+            {
+              "t": "math",
+              "latex": "120^{\\circ}",
+              "spokenAr": "120 degrees"
+            },
+            {
+              "t": "en_text",
+              "v": " equals ...°"
+            }
+          ],
+          "acceptedAnswers": [
+            "240",
+            "240°"
+          ],
+          "supportBank": [
+            "240",
+            "60",
+            "120",
+            "300"
+          ],
+          "interventionCardIds": [
+            "u4-l1-c2",
+            "u4-l1-c2-alt1"
+          ],
+          "spotlightHintAr": "المنعكسة = 360° − 120°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "360^{\\circ} - 120^{\\circ} = 240^{\\circ}",
+              "spokenAr": "240 درجة"
+            }
+          ],
+          "explanationAr": "360° − 120° = 240°."
+        },
+        {
+          "itemId": "ex4-q10",
+          "lessonId": "u4-l1",
+          "kcId": "u4.l1.angle_relations",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 45,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "Two vertically opposite angles measure "
+            },
+            {
+              "t": "math",
+              "latex": "(2x)^{\\circ}",
+              "spokenAr": "2x degrees"
+            },
+            {
+              "t": "en_text",
+              "v": " and "
+            },
+            {
+              "t": "math",
+              "latex": "(x + 21)^{\\circ}",
+              "spokenAr": "x+21 degrees"
+            },
+            {
+              "t": "en_text",
+              "v": ". The measure of each angle is ...°"
+            }
+          ],
+          "acceptedAnswers": [
+            "42",
+            "42°"
+          ],
+          "supportBank": [
+            "42",
+            "21",
+            "63",
+            "84"
+          ],
+          "interventionCardIds": [
+            "u4-l1-c4",
+            "u4-l1-c4-alt2"
+          ],
+          "spotlightHintAr": "2x = x + 21 ⇒ x = 21، ثم اضربي 2 × 21 = 42°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "x = 21 \\Rightarrow 2(21) = 42^{\\circ}",
+              "spokenAr": "42 درجة"
+            }
+          ],
+          "explanationAr": "x = 21، إذن قياس الزاوية الواحدة = 42°."
+        },
+        {
+          "itemId": "ex4-q11",
+          "lessonId": "u4-l3",
+          "kcId": "u4.l3.triangle_angles",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 43,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In the opposite figure, "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle B) = 70^{\\circ}",
+              "spokenAr": "angle B equals 70"
+            },
+            {
+              "t": "en_text",
+              "v": " and exterior "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle ACE) = 130^{\\circ}",
+              "spokenAr": "angle ACE equals 130"
+            },
+            {
+              "t": "en_text",
+              "v": ". Then "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle A) = \\dots^{\\circ}",
+              "spokenAr": "angle A"
+            }
+          ],
+          "acceptedAnswers": [
+            "60",
+            "60°"
+          ],
+          "supportBank": [
+            "60",
+            "50",
+            "70",
+            "110"
+          ],
+          "interventionCardIds": [
+            "u4-l3-c2",
+            "u4-l3-c2-alt1"
+          ],
+          "spotlightHintAr": "الزاوية الخارجة (130°) ناقص الداخلة البعيدة (70°).",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "130^{\\circ} - 70^{\\circ} = 60^{\\circ}",
+              "spokenAr": "60 درجة"
+            }
+          ],
+          "explanationAr": "m(∠A) = 130° − 70° = 60°.",
+          "figureAsset": "art/quiz-triangle-ext-u4.svg",
+          "figureAlt": "Triangle ABC with exterior angle ACE = 130 degrees and angle B = 70 degrees"
+        },
+        {
+          "itemId": "ex4-q12",
+          "lessonId": "u4-l4",
+          "kcId": "u4.l4.special_parallelograms",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 42,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "If ABCD is a square, then "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle ABD) = \\dots^{\\circ}",
+              "spokenAr": "angle ABD"
+            }
+          ],
+          "acceptedAnswers": [
+            "45",
+            "45°"
+          ],
+          "supportBank": [
+            "45",
+            "90",
+            "60",
+            "30"
+          ],
+          "interventionCardIds": [
+            "u4-l4-c4",
+            "u4-l4-c4-alt2"
+          ],
+          "spotlightHintAr": "قطر المربع بينصّف زاوية الرأس القائمة 90° لنصّين متساويين.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "90^{\\circ} \\div 2 = 45^{\\circ}",
+              "spokenAr": "45 درجة"
+            }
+          ],
+          "explanationAr": "قطر المربع ينصف الزاوية القائمة إلى 45°."
+        },
+        {
+          "itemId": "ex4-q13",
+          "lessonId": "u4-l5",
+          "kcId": "u4.l5.polygon_angles",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 48,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "A regular polygon has an interior angle of "
+            },
+            {
+              "t": "math",
+              "latex": "144^{\\circ}",
+              "spokenAr": "144 degrees"
+            },
+            {
+              "t": "en_text",
+              "v": ". The number of its sides is ..."
+            }
+          ],
+          "acceptedAnswers": [
+            "10"
+          ],
+          "supportBank": [
+            "10",
+            "8",
+            "9",
+            "12"
+          ],
+          "interventionCardIds": [
+            "u4-l5-c2",
+            "u4-l5-c2-alt1"
+          ],
+          "spotlightHintAr": "الخارجة = 180° − 144° = 36°، ثم 360° ÷ 36° = 10.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "n = \\frac{360^{\\circ}}{36^{\\circ}} = 10",
+              "spokenAr": "10 أضلاع"
+            }
+          ],
+          "explanationAr": "عدد الأضلاع = 360 ÷ (180 − 144) = 10."
+        },
+        {
+          "itemId": "ex4-q14",
+          "lessonId": "u4-l6",
+          "kcId": "u4.l6.midpoint_fourth_vertex",
+          "format": "complete",
+          "difficulty": 0.35,
+          "sourcePage": 49,
+          "keypadMode": "math",
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "The midpoint of "
+            },
+            {
+              "t": "math",
+              "latex": "\\overline{AB}",
+              "spokenAr": "segment AB"
+            },
+            {
+              "t": "en_text",
+              "v": " where "
+            },
+            {
+              "t": "math",
+              "latex": "A(1, 4)",
+              "spokenAr": "1, 4"
+            },
+            {
+              "t": "en_text",
+              "v": " and "
+            },
+            {
+              "t": "math",
+              "latex": "B(5, -2)",
+              "spokenAr": "5, -2"
+            },
+            {
+              "t": "en_text",
+              "v": " is ..."
+            }
+          ],
+          "acceptedAnswers": [
+            "(3,1)",
+            "(3, 1)",
+            "3,1",
+            "3, 1"
+          ],
+          "supportBank": [
+            "(3,1)",
+            "(3,3)",
+            "(6,2)",
+            "(2,1)"
+          ],
+          "interventionCardIds": [
+            "u4-l6-c3",
+            "u4-l6-c3-alt1"
+          ],
+          "spotlightHintAr": "((1+5)/2 , (4+(-2))/2) = (3, 1).",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "(3, 1)",
+              "spokenAr": "(3, 1)"
+            }
+          ],
+          "explanationAr": "إحداثي نقطة المنتصف هو (3, 1)."
+        }
+      ]
+    },
+    {
+      "sectionId": "u4-sec3",
+      "titleEn": "Third: Answer with Proof & Calculation (6 Marks)",
+      "titleAr": "ثالثاً: أجب بالبرهان والخطوات",
+      "marksPerItem": 2,
+      "items": [
+        {
+          "itemId": "ex4-q15",
+          "lessonId": "u4-l2",
+          "kcId": "u4.l2.parallel_proof_beak",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 34,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In the opposite figure, "
+            },
+            {
+              "t": "math",
+              "latex": "\\vec{AB} \\parallel \\vec{EM} \\parallel \\vec{CF}",
+              "spokenAr": "AB parallel EM parallel CF"
+            },
+            {
+              "t": "en_text",
+              "v": ", "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle A) = 45^{\\circ}",
+              "spokenAr": "45"
+            },
+            {
+              "t": "en_text",
+              "v": ", and "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle C) = 100^{\\circ}",
+              "spokenAr": "100"
+            },
+            {
+              "t": "en_text",
+              "v": ". Find "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle AEC)",
+              "spokenAr": "angle AEC"
+            },
+            {
+              "t": "en_text",
+              "v": "."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: قياس ∠AEM بالتبادل (حرف Z)",
+              "labelEn": "Step 1: m(∠AEM) by alternating angles (Z)",
+              "expectedExpr": "45",
+              "numericAnswer": 45,
+              "tolerance": 0.01,
+              "unit": "°",
+              "hintAr": "بالتبادل تساوي 45°."
+            },
+            {
+              "stepId": "step2",
+              "labelAr": "الخطوة 2: قياس ∠CEM بالتداخل (180 − 100)",
+              "labelEn": "Step 2: m(∠CEM) by interior angles (180 − 100)",
+              "expectedExpr": "80",
+              "numericAnswer": 80,
+              "tolerance": 0.01,
+              "unit": "°",
+              "hintAr": "180 − 100 = 80°."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 3: قياس ∠AEC = 45 + 80",
+              "labelEn": "Step 3: Total m(∠AEC) = 45 + 80",
+              "expectedExpr": "125",
+              "numericAnswer": 125,
+              "tolerance": 0.01,
+              "unit": "°",
+              "hintAr": "45 + 80 = 125°."
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l2-c3",
+            "u4-l2-c3-alt1"
+          ],
+          "spotlightHintAr": "اقسمي ∠AEC لجزئين: فوق Z (45°) وتحت U (80°) واجمعيهم.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "45^{\\circ} + 80^{\\circ} = 125^{\\circ}",
+              "spokenAr": "125 درجة"
+            }
+          ],
+          "explanationAr": "m(∠AEC) = 45° + 80° = 125°.",
+          "figureAsset": "art/u4-parallel-beak-proof.svg",
+          "figureAlt": "Three parallel rays AB, EM, CF with angle A = 45 degrees and angle C = 100 degrees"
+        },
+        {
+          "itemId": "ex4-q16",
+          "lessonId": "u4-l4",
+          "kcId": "u4.l4.special_parallelograms",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 41,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "In the opposite rhombus ABCD, "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle BDC) = 31^{\\circ}",
+              "spokenAr": "angle BDC equals 31"
+            },
+            {
+              "t": "en_text",
+              "v": ". Find "
+            },
+            {
+              "t": "math",
+              "latex": "m(\\angle C)",
+              "spokenAr": "angle C"
+            },
+            {
+              "t": "en_text",
+              "v": "."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: قياس ∠ADC كاملة (القطر ينصفها)",
+              "labelEn": "Step 1: Full m(∠ADC) (diagonal bisects vertex)",
+              "expectedExpr": "62",
+              "numericAnswer": 62,
+              "tolerance": 0.01,
+              "unit": "°",
+              "hintAr": "31 × 2 = 62°."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 2: قياس ∠C بالتتالي (180 − 62)",
+              "labelEn": "Step 2: m(∠C) = 180° − 62°",
+              "expectedExpr": "118",
+              "numericAnswer": 118,
+              "tolerance": 0.01,
+              "unit": "°",
+              "hintAr": "180 − 62 = 118°."
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l4-c4",
+            "u4-l4-c4-alt1"
+          ],
+          "spotlightHintAr": "في المعين القطر بينصّف الزاوية، فزاوية D = 62°، وزاوية C = 180 − 62 = 118°.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "m(\\angle C) = 180^{\\circ} - 62^{\\circ} = 118^{\\circ}",
+              "spokenAr": "118 درجة"
+            }
+          ],
+          "explanationAr": "قياس زاوية C = 118°.",
+          "figureAsset": "art/quiz-rhombus-rect-u4.svg",
+          "figureAlt": "Rhombus ABCD with diagonal BD and angle BDC = 31 degrees"
+        },
+        {
+          "itemId": "ex4-q17",
+          "lessonId": "u4-l6",
+          "kcId": "u4.l6.midpoint_fourth_vertex",
+          "format": "problem",
+          "difficulty": 0.55,
+          "sourcePage": 49,
+          "prompt": [
+            {
+              "t": "en_text",
+              "v": "ABCD is a rectangle with "
+            },
+            {
+              "t": "math",
+              "latex": "A(2, -2), B(2, 5), C(-3, 5)",
+              "spokenAr": "A(2,-2), B(2,5), C(-3,5)"
+            },
+            {
+              "t": "en_text",
+              "v": ". Find the x-coordinate and y-coordinate of vertex D."
+            }
+          ],
+          "problemSteps": [
+            {
+              "stepId": "step1",
+              "labelAr": "الخطوة 1: الإحداثي السيني (x) للنقطة D",
+              "labelEn": "Step 1: x-coordinate of D (xA + xC − xB)",
+              "expectedExpr": "-3",
+              "numericAnswer": -3,
+              "tolerance": 0.01,
+              "hintAr": "2 + (-3) − 2 = -3."
+            },
+            {
+              "stepId": "answer",
+              "labelAr": "الخطوة 2: الإحداثي الصادي (y) للنقطة D",
+              "labelEn": "Step 2: y-coordinate of D (yA + yC − yB)",
+              "expectedExpr": "-2",
+              "numericAnswer": -2,
+              "tolerance": 0.01,
+              "hintAr": "-2 + 5 − 5 = -2."
+            }
+          ],
+          "interventionCardIds": [
+            "u4-l6-c3-alt1",
+            "u4-l6-c3"
+          ],
+          "spotlightHintAr": "في المستطيل: D = A + C − B.",
+          "workedSolutionAr": [
+            {
+              "t": "math",
+              "latex": "D = (-3, -2)",
+              "spokenAr": "(-3, -2)"
+            }
+          ],
+          "explanationAr": "إحداثيا الرأس الرابع D هما (−3, −2).",
+          "figureAsset": "art/u4-midpoint-parallelogram.svg",
+          "figureAlt": "Rectangle ABCD on coordinate plane with vertices A, B, C to find D"
+        }
+      ]
+    }
+  ]
+}

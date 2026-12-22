@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-label="Angle Relations: 90°, 180°, VOA & 360°">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8FF"/>
+      <stop offset="100%" stop-color="#F2EFFC"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4B3F99"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D95B72"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#248F68"/>
+    </marker>
+  </defs>
+  <rect width="440" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="438.5" height="238.5" rx="15.5" fill="none" stroke="#DDD6F3" stroke-width="1.5"/>
+  <text x="16" y="24" font-family="system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="800" fill="#2D235C">Angle Relations: 90°, 180°, VOA & 360°</text>
+  
+    <!-- 1. Complementary 90° -->
+    <rect x="14" y="38" width="198" height="90" rx="10" fill="#FFFFFF" stroke="#E2DCF5"/>
+    <text x="113" y="54" text-anchor="middle" font-size="10.5" font-weight="800" fill="#6C5CE7" font-family="system-ui,sans-serif">Complementary = 90°</text>
+    <line x1="42" y1="114" x2="112" y2="114" stroke="#4B3F99" stroke-width="2"/>
+    <line x1="42" y1="114" x2="42" y2="62" stroke="#4B3F99" stroke-width="2"/>
+    <line x1="42" y1="114" x2="96" y2="74" stroke="#248F68" stroke-width="2"/>
+    <rect x="42" y="102" width="12" height="12" fill="none" stroke="#D95B72" stroke-width="1.5"/>
+    <text x="150" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">50° + 40°</text>
+    <text x="150" y="106" text-anchor="middle" font-size="11" font-weight="800" fill="#6C5CE7" font-family="system-ui,sans-serif">= 90° (⊥)</text>
+
+    <!-- 2. Supplementary 180° -->
+    <rect x="226" y="38" width="200" height="90" rx="10" fill="#FFFFFF" stroke="#E2DCF5"/>
+    <text x="326" y="54" text-anchor="middle" font-size="10.5" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">Supplementary = 180°</text>
+    <line x1="244" y1="110" x2="408" y2="110" stroke="#4B3F99" stroke-width="2.5"/>
+    <line x1="326" y1="110" x2="368" y2="68" stroke="#D95B72" stroke-width="2.5"/>
+    <text x="292" y="98" text-anchor="middle" font-size="10.5" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">130°</text>
+    <text x="364" y="102" text-anchor="middle" font-size="10.5" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">50°</text>
+    <text x="326" y="124" text-anchor="middle" font-size="9" fill="#5D557A" font-family="system-ui,sans-serif">Outer rays form straight line</text>
+
+    <!-- 3. Vertically Opposite -->
+    <rect x="14" y="136" width="198" height="90" rx="10" fill="#FFFFFF" stroke="#E2DCF5"/>
+    <text x="113" y="152" text-anchor="middle" font-size="10.5" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">Vertically Opposite (Equal)</text>
+    <line x1="40" y1="210" x2="132" y2="164" stroke="#4B3F99" stroke-width="2.2"/>
+    <line x1="40" y1="164" x2="132" y2="210" stroke="#4B3F99" stroke-width="2.2"/>
+    <text x="58" y="191" text-anchor="middle" font-size="10" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">70°</text>
+    <text x="114" y="191" text-anchor="middle" font-size="10" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">70°</text>
+    <text x="170" y="192" text-anchor="middle" font-size="10" font-weight="800" fill="#2D235C" font-family="system-ui,sans-serif">X-Shape</text>
+
+    <!-- 4. Point Sum 360° -->
+    <rect x="226" y="136" width="200" height="90" rx="10" fill="#FFFFFF" stroke="#E2DCF5"/>
+    <text x="326" y="152" text-anchor="middle" font-size="10.5" font-weight="800" fill="#D9822B" font-family="system-ui,sans-serif">Around a Point = 360°</text>
+    <circle cx="304" cy="188" r="3" fill="#D95B72"/>
+    <line x1="304" y1="188" x2="304" y2="158" stroke="#4B3F99" stroke-width="2"/>
+    <line x1="304" y1="188" x2="262" y2="188" stroke="#4B3F99" stroke-width="2"/>
+    <line x1="304" y1="188" x2="342" y2="208" stroke="#4B3F99" stroke-width="2"/>
+    <line x1="304" y1="188" x2="280" y2="218" stroke="#4B3F99" stroke-width="2"/>
+    <rect x="294" y="178" width="10" height="10" fill="none" stroke="#D95B72" stroke-width="1.5"/>
+    <text x="324" y="178" font-size="9.5" font-weight="800" fill="#6C5CE7" font-family="system-ui,sans-serif">140°</text>
+    <text x="314" y="214" font-size="9.5" font-weight="800" fill="#248F68" font-family="system-ui,sans-serif">100°</text>
+    <text x="266" y="208" font-size="9.5" font-weight="800" fill="#D95B72" font-family="system-ui,sans-serif">x=30°</text>
+    <text x="382" y="192" text-anchor="middle" font-size="10" font-weight="800" fill="#D9822B" font-family="system-ui,sans-serif">Sum=360°</text>
+    
+</svg>

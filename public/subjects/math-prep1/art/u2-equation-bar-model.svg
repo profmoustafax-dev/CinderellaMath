@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="16" fill="#FAF7F5"/>
+  <text x="20" y="27" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#251F3B">Word Problem Bar Model: 4x + 500 = 620</text>
+  <text x="20" y="48" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#5A5373">4 children tickets (x each) + 500 LE adult tickets = 620 LE total</text>
+  <!-- Total bar -->
+  <rect x="24" y="64" width="372" height="34" rx="8" fill="#251F3B"/>
+  <text x="210" y="86" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Total Cost = 620 LE</text>
+  <!-- Parts bar -->
+  <rect x="24" y="106" width="52" height="38" rx="6" fill="#6C5CE7" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="76" y="106" width="52" height="38" rx="6" fill="#6C5CE7" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="128" y="106" width="52" height="38" rx="6" fill="#6C5CE7" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="180" y="106" width="52" height="38" rx="6" fill="#6C5CE7" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="232" y="106" width="164" height="38" rx="6" fill="#D95B72" stroke="#FFFFFF" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    <text x="50" y="130">x</text>
+    <text x="102" y="130">x</text>
+    <text x="154" y="130">x</text>
+    <text x="206" y="130">x</text>
+    <text x="314" y="130">500 LE</text>
+  </g>
+  <!-- Steps -->
+  <rect x="24" y="158" width="178" height="44" rx="10" fill="#EDEAFE"/>
+  <text x="113" y="177" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#6C5CE7">4x = 620 − 500 = 120</text>
+  <text x="113" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#251F3B">Subtract 500 from both sides</text>
+  <rect x="218" y="158" width="178" height="44" rx="10" fill="#DCF4EA"/>
+  <text x="307" y="177" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#248F68">x = 120 ÷ 4 = 30 LE</text>
+  <text x="307" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#251F3B">Check: 4(30) + 500 = 620 ✓</text>
+</svg>

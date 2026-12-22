@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" rx="16" fill="#FAF7F5"/>
+  <text x="20" y="27" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#251F3B">Linear Equation: Balance Scale Rule</text>
+  <!-- Balance beam -->
+  <polygon points="210,130 194,158 226,158" fill="#6C5CE7"/>
+  <rect x="174" y="158" width="72" height="8" rx="4" fill="#251F3B"/>
+  <line x1="76" y1="126" x2="344" y2="126" stroke="#251F3B" stroke-width="4" stroke-linecap="round"/>
+  <!-- Left pan: 2x + 7 -->
+  <rect x="44" y="70" width="128" height="46" rx="12" fill="#EDEAFE" stroke="#6C5CE7" stroke-width="2"/>
+  <text x="108" y="99" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#6C5CE7">2x + 7</text>
+  <line x1="108" y1="116" x2="108" y2="126" stroke="#251F3B" stroke-width="2.5"/>
+  <!-- Right pan: 3 -->
+  <rect x="248" y="70" width="128" height="46" rx="12" fill="#DCF4EA" stroke="#248F68" stroke-width="2"/>
+  <text x="312" y="99" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#248F68">3</text>
+  <line x1="312" y1="116" x2="312" y2="126" stroke="#251F3B" stroke-width="2.5"/>
+  <!-- Center = -->
+  <circle cx="210" cy="93" r="16" fill="#FFFFFF" stroke="#251F3B" stroke-width="2"/>
+  <text x="210" y="99" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#251F3B">=</text>
+  <!-- Step pills below -->
+  <rect x="20" y="174" width="184" height="32" rx="10" fill="#FFFFFF" stroke="#D95B72" stroke-width="1.5"/>
+  <text x="112" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#D95B72">1) Subtract 7:  2x = −4</text>
+  <rect x="216" y="174" width="184" height="32" rx="10" fill="#DCF4EA" stroke="#248F68" stroke-width="1.5"/>
+  <text x="308" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#248F68">2) Divide by 2:  x = −2</text>
+</svg>
