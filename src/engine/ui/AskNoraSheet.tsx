@@ -8,7 +8,7 @@ import {
 } from '../adaptive/aiCoach';
 import { audioArbitrator, type ActiveAudioState } from '../audio/AudioArbitrator';
 import { playTapSfx } from '../audio/sfx';
-import { VoiceInputButton } from './VoiceInputButton';
+import { VoiceInputButton } from '../exam/VoiceInputButton';
 import { SpeedPillBar } from './SpeedPillBar';
 
 interface ChatMessage {
@@ -81,7 +81,7 @@ export const AskNoraSheet: React.FC<{ isExamMode?: boolean }> = ({ isExamMode = 
   } = useEngineStore();
 
   const [input, setInput] = useState('');
-  const [micLang, setMicLang] = useState<'ar-EG' | 'en-US'>('ar-EG');
+  const [micLang, setMicLang] = useState<'ar' | 'en'>('ar');
   const [loading, setLoading] = useState(false);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [speakingMsgId, setSpeakingMsgId] = useState<string | null>(null);
@@ -367,20 +367,20 @@ export const AskNoraSheet: React.FC<{ isExamMode?: boolean }> = ({ isExamMode = 
               dir="ltr"
               onClick={() => {
                 playTapSfx();
-                setMicLang((l) => (l === 'ar-EG' ? 'en-US' : 'ar-EG'));
+                setMicLang((l) => (l === 'ar' ? 'en' : 'ar'));
               }}
               aria-label="Switch voice language"
               title="Voice language (AR / EN)"
               className="min-h-[42px] px-2 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border-hairline)] text-[10px] font-extrabold text-[var(--ink-secondary)] shrink-0 tap-tactile"
             >
-              {micLang === 'ar-EG' ? 'AR' : 'EN'}
+              {micLang === 'ar' ? 'AR' : 'EN'}
             </button>
             <VoiceInputButton
-              lang={micLang}
+              language={micLang}
               compact
               disabled={loading}
+              promptHint="Prep 1 Mathematics in Cairo Egyptian Arabic and English: Proportion, Ratio, Scale Drawing, Rational Numbers, Algebraic Expression, Like Terms, Linear Equation, Mean, Median, Pie Chart, Supplementary, Complementary, Parallel, Polygon."
               onTranscript={(spoken) => setInput((prev) => (prev ? `${prev} ${spoken}` : spoken))}
-              onStatusMessage={(m) => showToast(m)}
             />
             <button
               type="submit"
