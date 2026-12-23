@@ -14,12 +14,15 @@ import type {
 } from '../types';
 import { createDefaultSnapshot, createInitialKcState } from '../adaptive/core';
 import {
+  buildLocalDailyPlan,
   buildLocalExcellencePlan,
   collectCoachTelemetry,
   requestAICoachPlan,
+  requestDailyPlan,
   type AICoachMode,
   type AICoachPlan,
   type AICoachTriggerReason,
+  type DailyStudyPlan,
   type RecentMistakeRecord,
 } from '../adaptive/aiCoach';
 import { workerClient } from '../workers/workerClient';
@@ -48,9 +51,20 @@ interface EngineState {
   offlineUnits: Record<string, boolean>;
   uiGuideOpen: boolean;
   aiCoachOpen: boolean;
+  askNoraOpen: boolean;
+  myPlanOpen: boolean;
   aiCoachPlan: AICoachPlan | null;
   aiCoachLoading: boolean;
   aiCoachHasNewInsight: boolean;
+  dailyPlan: DailyStudyPlan | null;
+  dailyPlanLoading: boolean;
+  dailyPlanHasFreshDot: boolean;
+  activeScreenContext: {
+    lessonId?: string;
+    lessonTitle?: string;
+    cardTitle?: string;
+    audioScript?: string;
+  };
   aiInjectedDrills: PracticeItem[];
   recentMistakes: RecentMistakeRecord[];
   activeToast: ActiveToast | null;
@@ -63,6 +77,15 @@ interface EngineState {
   toggleSfxMute: () => void;
   setUiGuideOpen: (open: boolean) => void;
   setAiCoachOpen: (open: boolean) => void;
+  setAskNoraOpen: (open: boolean) => void;
+  setMyPlanOpen: (open: boolean) => void;
+  setActiveScreenContext: (ctx: {
+    lessonId?: string;
+    lessonTitle?: string;
+    cardTitle?: string;
+    audioScript?: string;
+  }) => void;
+  fetchDailyPlan: (opts?: { force?: boolean; silent?: boolean }) => Promise<DailyStudyPlan>;
   triggerAiCoach: (
     reason: AICoachTriggerReason,
     opts?: { silent?: boolean; force?: boolean; mode?: AICoachMode }
@@ -121,9 +144,15 @@ export const useEngineStore = create<EngineState>((set, get) => ({
   offlineUnits: {},
   uiGuideOpen: false,
   aiCoachOpen: false,
+  askNoraOpen: false,
+  myPlanOpen: false,
   aiCoachPlan: null,
   aiCoachLoading: false,
   aiCoachHasNewInsight: false,
+  dailyPlan: null,
+  dailyPlanLoading: false,
+  dailyPlanHasFreshDot: false,
+  activeScreenContext: {},
   aiInjectedDrills: [],
   recentMistakes: [],
   activeToast: null,
@@ -207,10 +236,9 @@ export const useEngineStore = create<EngineState>((set, get) => ({
         void offlineManager.requestPersistentStorage();
       }
 
-      const initialPlan = buildLocalExcellencePlan(
-        collectCoachTelemetry(snapshot, kcGraph, manifest),
-        'on_demand'
-      );
+      const telemetryNow = collectCoachTelemetry(snapshot, kcGraph, manifest);
+      const initialPlan = buildLocalExcellencePlan(telemetryNow, 'on_demand');
+      const initialDailyPlan = buildLocalDailyPlan(telemetryNow, manifest, snapshot);
 
       set({
         booted: true,
@@ -224,8 +252,14 @@ export const useEngineStore = create<EngineState>((set, get) => ({
         snapshot,
         offlineUnits,
         aiCoachPlan: initialPlan,
+        dailyPlan: initialDailyPlan,
         route: getCurrentHash(),
       });
+
+      // Auto-trigger My Plan ONCE silently on fresh app open
+      window.setTimeout(() => {
+        void get().fetchDailyPlan({ silent: true });
+      }, 900);
 
       (window as unknown as { __CINDERELLA_MARK_BOOT_OK__?: () => void }).__CINDERELLA_MARK_BOOT_OK__?.();
     } catch (err) {
@@ -245,7 +279,15 @@ export const useEngineStore = create<EngineState>((set, get) => ({
         localStorage.setItem(HASH_KEY, clean);
       }
     } catch {}
-    set({ route: clean, uiGuideOpen: false, aiCoachOpen: false, activeTermPopover: null });
+    set({
+      route: clean,
+      uiGuideOpen: false,
+      aiCoachOpen: false,
+      askNoraOpen: false,
+      myPlanOpen: false,
+      activeTermPopover: null,
+      activeScreenContext: clean.startsWith('#/lesson/') ? get().activeScreenContext : {},
+    });
     safeCommitGate.flush('card-boundary');
   },
 
@@ -297,7 +339,12 @@ export const useEngineStore = create<EngineState>((set, get) => ({
 
   setUiGuideOpen: (open) => {
     audioArbitrator.bargeIn();
-    set({ uiGuideOpen: open, aiCoachOpen: open ? false : get().aiCoachOpen });
+    set({
+      uiGuideOpen: open,
+      aiCoachOpen: open ? false : get().aiCoachOpen,
+      askNoraOpen: open ? false : get().askNoraOpen,
+      myPlanOpen: open ? false : get().myPlanOpen,
+    });
   },
 
   setAiCoachOpen: (open) => {
@@ -305,10 +352,71 @@ export const useEngineStore = create<EngineState>((set, get) => ({
     set({
       aiCoachOpen: open,
       uiGuideOpen: open ? false : get().uiGuideOpen,
+      askNoraOpen: open ? false : get().askNoraOpen,
+      myPlanOpen: open ? false : get().myPlanOpen,
       aiCoachHasNewInsight: open ? false : get().aiCoachHasNewInsight,
     });
     if (open) {
       void get().triggerAiCoach('on_demand', { force: false, mode: 'fast_nudge' });
+    }
+  },
+
+  setAskNoraOpen: (open) => {
+    audioArbitrator.bargeIn();
+    set({
+      askNoraOpen: open,
+      myPlanOpen: open ? false : get().myPlanOpen,
+      uiGuideOpen: open ? false : get().uiGuideOpen,
+      aiCoachOpen: open ? false : get().aiCoachOpen,
+    });
+  },
+
+  setMyPlanOpen: (open) => {
+    audioArbitrator.bargeIn();
+    set({
+      myPlanOpen: open,
+      askNoraOpen: open ? false : get().askNoraOpen,
+      uiGuideOpen: open ? false : get().uiGuideOpen,
+      aiCoachOpen: open ? false : get().aiCoachOpen,
+      dailyPlanHasFreshDot: open ? false : get().dailyPlanHasFreshDot,
+    });
+    if (open && !get().dailyPlan) {
+      void get().fetchDailyPlan({ force: false });
+    }
+  },
+
+  setActiveScreenContext: (ctx) => {
+    set({ activeScreenContext: ctx });
+  },
+
+  fetchDailyPlan: async (opts) => {
+    const st = get();
+    const fallback =
+      st.dailyPlan ??
+      buildLocalDailyPlan(
+        collectCoachTelemetry(st.snapshot, st.kcGraph, st.manifest),
+        st.manifest,
+        st.snapshot
+      );
+    if (!opts?.force && st.dailyPlanLoading) return fallback;
+
+    set({ dailyPlanLoading: true, dailyPlan: fallback });
+    try {
+      const fresh = await requestDailyPlan({
+        snapshot: get().snapshot,
+        kcGraph: get().kcGraph,
+        manifest: get().manifest,
+        recentMistakes: get().recentMistakes,
+      });
+      set((s) => ({
+        dailyPlan: fresh,
+        dailyPlanLoading: false,
+        dailyPlanHasFreshDot: !s.myPlanOpen && (Boolean(opts?.silent) || fresh.source === 'gemini-live'),
+      }));
+      return fresh;
+    } catch {
+      set({ dailyPlanLoading: false, dailyPlan: fallback });
+      return fallback;
     }
   },
 

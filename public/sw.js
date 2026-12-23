@@ -1,8 +1,8 @@
-/* Project Cinderella — Audited Relative-Scoped Offline-First Service Worker (v6.4 — Dual-Deploy Safe Audio) */
-const SHELL_CACHE = 'cinderella-shell-v9';
-const PACK_CACHE = 'cinderella-packs-v6';
-const AUDIO_CACHE = 'cinderella-audio-v6';
-const TTS_CACHE = 'cinderella-tts-v4';
+/* Project Cinderella — Audited Relative-Scoped Offline-First Service Worker (v7.0 — v2.1 Uncapped Audio + Whiteboards) */
+const SHELL_CACHE = 'cinderella-shell-v10';
+const PACK_CACHE = 'cinderella-packs-v7';
+const AUDIO_CACHE = 'cinderella-audio-v7';
+const TTS_CACHE = 'cinderella-tts-v5';
 const IS_DEV_HOST =
   self.location.hostname.startsWith('ais-dev-') ||
   self.location.hostname === 'localhost' ||

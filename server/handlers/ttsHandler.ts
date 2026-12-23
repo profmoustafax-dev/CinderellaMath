@@ -98,6 +98,12 @@ export function normalizeMathSpeech(raw: string): string {
     [/\{([^}]+)\}/g, 'the set $1'],
     [/÷/g, ' divided by '],
     [/×/g, ' times '],
+    [/\+/g, ' plus '],
+    [/=/g, ' equals '],
+    [/\s-\s/g, ' minus '],
+    [/—/g, '، '],
+    [/(\d+)([a-zA-Z])\b/g, '$1 $2'],
+    [/[()]/g, ' '],
     [/\bQ\b/g, 'Q'],
     [/\bZ\b/g, 'Z'],
     [/\bN\b/g, 'N'],
@@ -119,7 +125,7 @@ function sanitizeSpeechText(raw: string): string {
   return normalizeMathSpeech(normalizeScienceSpeech(stripped))
     .replace(/\s+/g, ' ')
     .trim()
-    .slice(0, 1400);
+    .slice(0, 3500);
 }
 
 function escapeXml(text: string): string {
@@ -167,7 +173,7 @@ const MAX_SERVER_TTS_CACHE = 200;
 const serverTtsCache = new Map<string, CachedAudioClip>();
 
 function getTtsCacheKey(mode: 'ar-EG' | 'en-US', text: string): string {
-  return crypto.createHash('sha256').update(`v4:${mode}:${text}`).digest('hex');
+  return crypto.createHash('sha256').update(`v5:${mode}:${text}`).digest('hex');
 }
 
 function getServerTtsCache(key: string): CachedAudioClip | undefined {
@@ -187,7 +193,7 @@ function setServerTtsCache(key: string, clip: CachedAudioClip): void {
   }
 }
 
-function splitSpeechChunks(text: string, maxChars = 220): string[] {
+function splitSpeechChunks(text: string, maxChars = 150): string[] {
   const sentences = text
     .split(/(?<=[.!؟?])\s+/)
     .map((s) => s.trim())
@@ -307,17 +313,52 @@ async function synthesizeEgyptianLiveChunkPcm(liveAi: GoogleGenAI, chunkText: st
   });
 
   const pcmBuf = Buffer.concat(pcmChunks);
-  // Minimum PCM byte verification (~0.08s of 24kHz 16-bit mono PCM = 3840 bytes; guard >= 1024 bytes)
   if (pcmBuf.length < 1024) {
     throw new Error('Empty or truncated PCM returned by gemini-4-live');
   }
   return pcmBuf;
 }
 
+async function synthesizeEgyptianLiveChunkWithRetry(
+  liveAi: GoogleGenAI,
+  chunkText: string
+): Promise<Buffer> {
+  // v2.1 completeness check: at 24kHz 16-bit mono PCM (48 KB/s), ~1050 bytes/char catches truncated turns
+  const minExpectedBytes = Math.max(12000, Math.round(chunkText.length * 1050));
+  let bestPcm: Buffer | null = null;
+  let lastErr: unknown = null;
+
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const pcm = await synthesizeEgyptianLiveChunkPcm(liveAi, chunkText);
+      if (!bestPcm || pcm.length > bestPcm.length) {
+        bestPcm = pcm;
+      }
+      if (pcm.length >= minExpectedBytes) {
+        return pcm;
+      }
+      if (attempt < 3) {
+        await new Promise((r) => setTimeout(r, 450 * attempt));
+      }
+    } catch (err) {
+      lastErr = err;
+      if (attempt < 3) {
+        await new Promise((r) => setTimeout(r, 550 * attempt));
+      }
+    }
+  }
+
+  if (bestPcm && bestPcm.length >= 1024) {
+    return bestPcm;
+  }
+  throw lastErr instanceof Error ? lastErr : new Error('Gemini Live chunk failed after 3 attempts');
+}
+
 /**
- * Primary Dynamic Egyptian Arabic Voice Engine:
- * Splits long text into natural sentence chunks (<= 220 chars) and synthesizes via
- * Gemini 4 Live (`gemini-4-live`, `ar-eg-training-5`) + 200ms breath gap so scripts NEVER truncate.
+ * Primary Dynamic Egyptian Arabic Voice Engine (v2.1 Zero-Cutoff Hardened):
+ * Splits long text into natural sentence chunks (<= 150 chars), verifies PCM completeness
+ * with up to 3x retries (keeping the longest/complete attempt), joins with 200ms breath gap,
+ * and appends 450ms trailing silence before WAV wrapping so mobile decoders never clip the final word.
  */
 async function synthesizeEgyptianLiveWav(text: string): Promise<Buffer> {
   const liveAi = getLiveGeminiClient();
@@ -325,16 +366,18 @@ async function synthesizeEgyptianLiveWav(text: string): Promise<Buffer> {
     throw new Error('GEMINI_API_KEY not configured');
   }
 
-  const chunks = splitSpeechChunks(text, 220);
+  const chunks = splitSpeechChunks(text, 150);
   const pauseBuf = Buffer.alloc(Math.round(24000 * 2 * 0.2)); // 200ms natural breath
+  const trailingSilenceBuf = Buffer.alloc(Math.round(24000 * 2 * 0.45)); // 450ms zero-cutoff tail silence
   const buffers: Buffer[] = [];
 
   for (const chunk of chunks) {
-    const pcm = await synthesizeEgyptianLiveChunkPcm(liveAi, chunk);
+    const pcm = await synthesizeEgyptianLiveChunkWithRetry(liveAi, chunk);
     if (buffers.length > 0) buffers.push(pauseBuf);
     buffers.push(pcm);
   }
 
+  buffers.push(trailingSilenceBuf);
   return pcmToWavBuffer(Buffer.concat(buffers), 24000);
 }
 

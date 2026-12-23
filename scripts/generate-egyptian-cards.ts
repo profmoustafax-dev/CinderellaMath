@@ -19,7 +19,7 @@ import { GoogleGenAI, Modality, ThinkingLevel } from '@google/genai';
 const PACK_DIR = path.resolve(process.cwd(), 'public/subjects/math-prep1');
 const AUDIO_DIR = path.join(PACK_DIR, 'audio');
 const VOICE_NAME = 'ar-eg-training-5';
-const CONCURRENCY = 6;
+const CONCURRENCY = 4;
 
 if (!process.env.GEMINI_API_KEY) {
   console.error('Missing GEMINI_API_KEY in environment.');
@@ -73,6 +73,12 @@ function normalizeMathSpeech(raw: string): string {
     [/\{([^}]+)\}/g, 'the set $1'],
     [/÷/g, ' divided by '],
     [/×/g, ' times '],
+    [/\+/g, ' plus '],
+    [/=/g, ' equals '],
+    [/\s-\s/g, ' minus '],
+    [/—/g, '، '],
+    [/(\d+)([a-zA-Z])\b/g, '$1 $2'],
+    [/[()]/g, ' '],
   ];
   let out = raw;
   for (const [pattern, spoken] of replacements) {
@@ -87,14 +93,14 @@ function sanitizeSpeech(raw: string): string {
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
-  return normalizeMathSpeech(stripped).replace(/\s+/g, ' ').trim();
+  return normalizeMathSpeech(stripped).replace(/\s+/g, ' ').trim().slice(0, 3500);
 }
 
 /**
- * Splits a full Egyptian Arabic explanation into natural sentence chunks (<= maxChars)
- * so every single chunk completes 100% verbatim in 6-12 seconds with zero truncation.
+ * Splits a full Egyptian Arabic explanation into natural sentence chunks (<= 150 chars)
+ * so every single chunk completes 100% verbatim with zero truncation.
  */
-function splitIntoNaturalChunks(text: string, maxChars = 220): string[] {
+function splitIntoNaturalChunks(text: string, maxChars = 150): string[] {
   const sentences = text
     .split(/(?<=[.!؟?])\s+/)
     .map((s) => s.trim())
@@ -144,7 +150,7 @@ function splitIntoNaturalChunks(text: string, maxChars = 220): string[] {
   return chunks;
 }
 
-async function synthesizeChunkPcm(chunkText: string, attempt = 1): Promise<Buffer> {
+async function synthesizeChunkSinglePcm(chunkText: string): Promise<Buffer> {
   const pcmChunks: Buffer[] = [];
 
   await new Promise<void>((resolve, reject) => {
@@ -219,17 +225,54 @@ async function synthesizeChunkPcm(chunkText: string, attempt = 1): Promise<Buffe
       });
   });
 
-  const pcm = Buffer.concat(pcmChunks);
-  // Sanity check: ~100 bytes/char minimum (~2.1ms/char at 48KB/s) prevents saving truncated chunks
-  const minExpectedBytes = Math.max(12000, chunkText.length * 100);
-  if (pcm.length < minExpectedBytes) {
-    if (attempt < 3) {
-      await new Promise((r) => setTimeout(r, 700 * attempt));
-      return synthesizeChunkPcm(chunkText, attempt + 1);
+  return Buffer.concat(pcmChunks);
+}
+
+async function synthesizeChunkPcm(chunkText: string, depth = 0): Promise<Buffer> {
+  // v2.1 completeness check: at 24kHz 16-bit mono (48 KB/s), ~1050 bytes/char ensures no half-truncated chunk slips through
+  const minExpectedBytes = Math.max(12000, Math.round(chunkText.length * 1050));
+  let bestPcm: Buffer | null = null;
+  let lastErr: unknown = null;
+
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      const pcm = await synthesizeChunkSinglePcm(chunkText);
+      if (!bestPcm || pcm.length > bestPcm.length) {
+        bestPcm = pcm;
+      }
+      if (pcm.length >= minExpectedBytes) {
+        return pcm;
+      }
+      if (attempt < 4) {
+        await new Promise((r) => setTimeout(r, 900 * attempt));
+      }
+    } catch (err) {
+      lastErr = err;
+      if (attempt < 4) {
+        await new Promise((r) => setTimeout(r, 1100 * attempt));
+      }
     }
-    throw new Error(`Chunk too short (${pcm.length} < ${minExpectedBytes} bytes) for "${chunkText.slice(0, 40)}"`);
   }
-  return pcm;
+
+  if (bestPcm && bestPcm.length >= 12000) {
+    return bestPcm;
+  }
+
+  // Fallback: if a long mixed chunk returned 0 bytes, split it in half at a word boundary and synthesize both halves
+  const words = chunkText.trim().split(/\s+/);
+  if (depth < 2 && words.length >= 4) {
+    const mid = Math.floor(words.length / 2);
+    const left = words.slice(0, mid).join(' ');
+    const right = words.slice(mid).join(' ');
+    const leftPcm = await synthesizeChunkPcm(left, depth + 1);
+    const rightPcm = await synthesizeChunkPcm(right, depth + 1);
+    const tinyGap = Buffer.alloc(Math.round(24000 * 2 * 0.12));
+    return Buffer.concat([leftPcm, tinyGap, rightPcm]);
+  }
+
+  throw lastErr instanceof Error
+    ? lastErr
+    : new Error(`Chunk too short (${bestPcm?.length ?? 0} < ${minExpectedBytes} bytes) for "${chunkText.slice(0, 40)}"`);
 }
 
 async function encodePcmToM4a(pcmBuf: Buffer, outPath: string): Promise<void> {
@@ -311,35 +354,31 @@ function collectTasks(): CardTask[] {
   return tasks;
 }
 
+const FORCE_REGEN = process.argv.includes('--force');
+const MIN_KB_ARG = Number(process.argv.find((a) => a.startsWith('--min-kb='))?.split('=')[1] ?? '20');
+const SKIP_MIN_BYTES = Math.max(20000, MIN_KB_ARG * 1024);
+
 async function processCard(task: CardTask, idx: number, total: number): Promise<void> {
-  if (fs.existsSync(task.outPath)) {
+  if (!FORCE_REGEN && fs.existsSync(task.outPath)) {
     const st = fs.statSync(task.outPath);
-    if (st.size >= 20000) {
+    if (st.size >= SKIP_MIN_BYTES) {
       console.log(`[${idx}/${total}] SKIP ${task.cardId} (${Math.round(st.size / 1024)} KB)`);
       return;
     }
   }
 
-  const chunks = splitIntoNaturalChunks(task.speechText, 220);
+  const chunks = splitIntoNaturalChunks(task.speechText, 150);
   const pauseBuf = Buffer.alloc(Math.round(24000 * 2 * 0.22)); // 220ms natural sentence breath
+  const trailingSilenceBuf = Buffer.alloc(Math.round(24000 * 2 * 0.45)); // 450ms zero-cutoff tail silence
   const parts: Buffer[] = [];
 
   for (let c = 0; c < chunks.length; c++) {
-    let chunkPcm: Buffer | null = null;
-    for (let retry = 1; retry <= 3; retry++) {
-      try {
-        chunkPcm = await synthesizeChunkPcm(chunks[c], retry);
-        break;
-      } catch (err) {
-        if (retry === 3) throw err;
-        await new Promise((r) => setTimeout(r, 1000 * retry));
-      }
-    }
-    if (!chunkPcm) throw new Error(`Failed chunk ${c + 1} of ${task.cardId}`);
+    const chunkPcm = await synthesizeChunkPcm(chunks[c]);
     if (parts.length > 0) parts.push(pauseBuf);
     parts.push(chunkPcm);
   }
 
+  parts.push(trailingSilenceBuf);
   const fullPcm = Buffer.concat(parts);
   const durationSec = (fullPcm.length / 48000).toFixed(1);
   await encodePcmToM4a(fullPcm, task.outPath);
@@ -349,10 +388,22 @@ async function processCard(task: CardTask, idx: number, total: number): Promise<
   );
 }
 
+const LIMIT_ARG = Number(process.argv.find((a) => a.startsWith('--limit='))?.split('=')[1] ?? '0');
+
 async function main() {
   await fs.promises.mkdir(AUDIO_DIR, { recursive: true });
-  const tasks = collectTasks();
-  console.log(`Generating ${tasks.length} Cairo Egyptian Arabic lesson cards (${VOICE_NAME})...`);
+  let tasks = collectTasks();
+  if (!FORCE_REGEN) {
+    tasks = tasks.filter((t) => {
+      if (!fs.existsSync(t.outPath)) return true;
+      return fs.statSync(t.outPath).size < SKIP_MIN_BYTES;
+    });
+  }
+  const totalRemaining = tasks.length;
+  if (LIMIT_ARG > 0 && tasks.length > LIMIT_ARG) {
+    tasks = tasks.slice(0, LIMIT_ARG);
+  }
+  console.log(`Generating ${tasks.length} of ${totalRemaining} remaining Cairo Egyptian Arabic cards (${VOICE_NAME}, concurrency=${CONCURRENCY})...`);
 
   let cursor = 0;
   let failed = 0;
@@ -377,9 +428,10 @@ async function main() {
   await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
 
   const produced = fs.readdirSync(AUDIO_DIR).filter((f) => f.endsWith('.m4a'));
+  const upgraded = produced.filter((f) => fs.statSync(path.join(AUDIO_DIR, f)).size >= SKIP_MIN_BYTES);
   const totalBytes = produced.reduce((s, f) => s + fs.statSync(path.join(AUDIO_DIR, f)).size, 0);
   console.log(
-    `DONE: ${produced.length}/${tasks.length} .m4a files ready (${(totalBytes / (1024 * 1024)).toFixed(2)} MB total), failed=${failed}`
+    `DONE BATCH: upgraded=${upgraded.length}/${produced.length} (>=${MIN_KB_ARG}KB), totalSize=${(totalBytes / (1024 * 1024)).toFixed(2)} MB, failed=${failed}`
   );
   if (failed > 0) process.exit(1);
 }

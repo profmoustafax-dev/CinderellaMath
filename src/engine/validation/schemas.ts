@@ -122,7 +122,7 @@ export const AtomicCardSchema = z.object({
   }),
   deepAudio: z.object({
     src: z.string().min(1),
-    durationSec: z.number().min(15).max(60),
+    durationSec: z.number().min(15).max(240),
     speechAr: z.string().min(40),
     transcript: z.array(RichSpanSchema).min(1),
   }),

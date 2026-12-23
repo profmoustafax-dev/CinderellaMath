@@ -1,18 +1,30 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowRight, HelpCircle, Loader2, Moon, Sparkles, Sun, Volume2, VolumeX, X } from 'lucide-react';
+import {
+  ArrowRight,
+  CalendarCheck2,
+  Loader2,
+  MessageCircleHeart,
+  Moon,
+  Sun,
+  Volume2,
+  VolumeX,
+  X,
+} from 'lucide-react';
 import { useEngineStore } from '../store/useEngineStore';
 import { audioArbitrator, type ActiveAudioState } from '../audio/AudioArbitrator';
 import { playTapSfx } from '../audio/sfx';
 import { UIGuideOverlay } from './UIGuideOverlay';
 import { AICoachSheet } from './AICoachSheet';
+import { AskNoraSheet } from './AskNoraSheet';
+import { MyPlanSheet } from './MyPlanSheet';
 import { useDeadEndGuard, ZoneErrorBoundary } from '../watchdog/Watchdog';
 import { safeCommitGate } from '../adaptive/SafeCommitGate';
 
 /**
- * Fluid Auto-Fit Responsive Shell (Portrait Mobile First + Native 2-Finger Pinch-to-Zoom)
- * - Sticky top header (Back/Title + permanently anchored AI Coach ✨ + Mute + Theme + Guide ?)
- * - Flexible auto-fitting main stage (zero clipped buttons, zero rigid fixed overflow locks)
- * - Sticky bottom action & navigation bar (>= 48px touch targets)
+ * Fluid Auto-Fit Responsive Shell (v2.1 — Portrait 360px-390px Safe + Native Pinch-to-Zoom)
+ * - Sticky top bar permanently pins TWO compact AI Assistants: `Ask Nora` + `My Plan`
+ *   (in Official Exam mode, `Ask Nora` remains pinned in strict UI-Guide-Only mode!)
+ * - Zero horizontal overflow on 360px-390px mobile portrait screens
  */
 
 interface ShellProps {
@@ -44,9 +56,10 @@ export const Shell: React.FC<ShellProps> = ({
     toggleCoachMute,
     uiGuideOpen,
     setUiGuideOpen,
-    setAiCoachOpen,
-    aiCoachHasNewInsight,
-    aiCoachLoading,
+    setAskNoraOpen,
+    setMyPlanOpen,
+    dailyPlanLoading,
+    dailyPlanHasFreshDot,
     activeToast,
     dismissToast,
     activeTermPopover,
@@ -64,18 +77,17 @@ export const Shell: React.FC<ShellProps> = ({
     isTranscriptFallback: false,
     playbackMode: null,
     progress: 0,
+    playbackRate: audioArbitrator.getPlaybackRate(),
   });
 
   useEffect(() => {
     return audioArbitrator.subscribe(setAudioState);
   }, []);
 
-  // Scroll smoothly to top when changing views/cards
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
   }, [stageKey]);
 
-  // Passive first-gesture audio unlock without interfering with child taps or pinch-to-zoom
   useEffect(() => {
     const unlockOnce = () => {
       audioArbitrator.unlock();
@@ -87,9 +99,9 @@ export const Shell: React.FC<ShellProps> = ({
 
   return (
     <div className="cinderella-shell w-full max-w-[100vw] overflow-x-clip min-h-[100dvh] flex flex-col">
-      {/* ZONE 1: Sticky Top Header Bar */}
-      <header className="sticky top-0 z-30 w-full max-w-full min-w-0 flex items-center justify-between gap-1.5 px-2.5 sm:px-5 py-2 min-h-[52px] border-b border-[var(--border-hairline)] bg-[var(--bg-surface)]/95 backdrop-blur-sm">
-        <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
+      {/* ZONE 1: Compact Sticky Top Header Bar (Fits 360px-390px with ZERO horizontal overflow) */}
+      <header className="sticky top-0 z-30 w-full max-w-full min-w-0 flex items-center justify-between gap-1 px-2 sm:px-5 py-1.5 min-h-[50px] border-b border-[var(--border-hairline)] bg-[var(--bg-surface)]/95 backdrop-blur-sm">
+        <div className="flex items-center gap-1 sm:gap-2 min-w-0 flex-1">
           {showBack && (
             <button
               type="button"
@@ -100,45 +112,64 @@ export const Shell: React.FC<ShellProps> = ({
               }}
               aria-label="Back"
               data-guide="ارجعي للشاشة اللي قبلها"
-              className="min-w-[38px] min-h-[38px] sm:min-w-[44px] sm:min-h-[44px] rounded-xl flex items-center justify-center text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] tap-tactile shrink-0"
+              className="min-w-[34px] min-h-[36px] sm:min-w-[42px] sm:min-h-[42px] rounded-xl flex items-center justify-center text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)] tap-tactile shrink-0"
             >
-              <ArrowRight className="w-5 h-5" />
+              <ArrowRight className="w-4.5 h-4.5 sm:w-5 sm:h-5" />
             </button>
           )}
           <div className="min-w-0">
-            <h1 dir="ltr" className="text-xs sm:text-base font-extrabold text-[var(--ink-primary)] truncate leading-tight text-start">
+            <h1 dir="ltr" className="text-[11.5px] sm:text-base font-extrabold text-[var(--ink-primary)] truncate leading-tight text-start">
               {title}
             </h1>
             {subtitle && (
-              <p dir="ltr" className="text-[10.5px] text-[var(--ink-secondary)] truncate leading-tight mt-0.5 text-start">
+              <p dir="ltr" className="text-[10px] text-[var(--ink-secondary)] truncate leading-tight mt-0.5 text-start">
                 {subtitle}
               </p>
             )}
           </div>
         </div>
 
+        {/* Permanently Pinned Top-Bar AI Assistants: Ask Nora + My Plan + Quick Controls */}
         <div className="flex items-center gap-1 shrink-0" dir="ltr">
+          <button
+            type="button"
+            onClick={() => {
+              playTapSfx();
+              setAskNoraOpen(true);
+            }}
+            aria-label="Ask Nora"
+            data-guide={
+              isExamMode
+                ? 'اسألي نورا عن زراير وكيبورد الامتحان بس (UI Guide Only)'
+                : 'اسألي نورا بالصوت أو الكتابة عن أي خطوة أو فخ امتحان'
+            }
+            className="min-h-[34px] sm:min-h-[38px] px-2 sm:px-2.5 rounded-xl bg-gradient-to-r from-[var(--brand-rose)] to-[#E67387] text-white text-[10.5px] sm:text-xs font-extrabold flex items-center gap-1 shadow-xs whitespace-nowrap shrink-0 tap-tactile"
+          >
+            <MessageCircleHeart className="w-3.5 h-3.5 shrink-0" />
+            <span>Ask Nora</span>
+          </button>
+
           {!isExamMode && (
             <button
               type="button"
               onClick={() => {
                 playTapSfx();
-                setAiCoachOpen(true);
+                setMyPlanOpen(true);
               }}
-              aria-label="AI Coach"
-              data-guide="افتحي AI Coach عشان يشخص أضعف نقطة عندك ويجهّز لك أسئلة تدريب مخصوصة"
-              className="relative min-h-[36px] sm:min-h-[40px] px-2.5 rounded-xl bg-gradient-to-r from-[var(--brand-primary)] to-[#8B7BFF] text-white text-[11px] sm:text-xs font-extrabold flex items-center gap-1 shadow-xs tap-tactile"
+              aria-label="My Plan"
+              data-guide="افتحي خطتك اليومية من نورا — ٣ مهام سريعة للامتياز"
+              className="relative min-h-[34px] sm:min-h-[38px] px-2 sm:px-2.5 rounded-xl bg-gradient-to-r from-[var(--brand-primary)] to-[#8B7BFF] text-white text-[10.5px] sm:text-xs font-extrabold flex items-center gap-1 shadow-xs whitespace-nowrap shrink-0 tap-tactile"
             >
-              {aiCoachLoading ? (
+              {dailyPlanLoading ? (
                 <Loader2 className="w-3.5 h-3.5 shrink-0 animate-spin" />
               ) : (
-                <Sparkles className="w-3.5 h-3.5 shrink-0" />
+                <CalendarCheck2 className="w-3.5 h-3.5 shrink-0" />
               )}
-              <span>AI Coach ✨</span>
-              {aiCoachHasNewInsight && (
+              <span>My Plan</span>
+              {dailyPlanHasFreshDot && (
                 <span
                   aria-hidden="true"
-                  className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-[#F2A74B] ring-2 ring-[var(--bg-surface)]"
+                  className="absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-[#F59E0B] ring-2 ring-[var(--bg-surface)]"
                 />
               )}
             </button>
@@ -153,12 +184,12 @@ export const Shell: React.FC<ShellProps> = ({
               }}
               aria-label={snapshot.preferences.coachMuted ? 'Unmute Nora' : 'Mute Nora'}
               data-guide="اكتمي أو شغّلي صوت نورا في أي وقت"
-              className="min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] rounded-xl flex items-center justify-center text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] tap-tactile"
+              className="min-w-[32px] min-h-[34px] sm:min-w-[38px] sm:min-h-[38px] rounded-xl flex items-center justify-center text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] tap-tactile shrink-0"
             >
               {snapshot.preferences.coachMuted ? (
-                <VolumeX className="w-4.5 h-4.5 text-[var(--state-retry)]" />
+                <VolumeX className="w-4 h-4 text-[var(--state-retry)]" />
               ) : (
-                <Volume2 className="w-4.5 h-4.5" />
+                <Volume2 className="w-4 h-4" />
               )}
             </button>
           )}
@@ -171,33 +202,18 @@ export const Shell: React.FC<ShellProps> = ({
             }}
             aria-label={snapshot.preferences.theme === 'dark' ? 'Light Mode' : 'Dark Mode'}
             data-guide="بدّلي بين الوضع النهاري والوضع الليلي المريح للعين"
-            className="min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] rounded-xl flex items-center justify-center text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] tap-tactile"
+            className="min-w-[32px] min-h-[34px] sm:min-w-[38px] sm:min-h-[38px] rounded-xl flex items-center justify-center text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] tap-tactile shrink-0"
           >
             {snapshot.preferences.theme === 'dark' ? (
-              <Sun className="w-4.5 h-4.5 text-[#F2A74B]" />
+              <Sun className="w-4 h-4 text-[#F2A74B]" />
             ) : (
-              <Moon className="w-4.5 h-4.5" />
+              <Moon className="w-4 h-4" />
             )}
-          </button>
-
-          {/* Permanent On-Demand UI Guide Button */}
-          <button
-            type="button"
-            onClick={() => {
-              playTapSfx();
-              setUiGuideOpen(true);
-            }}
-            aria-label="Guide"
-            data-guide="دوسي هنا في أي وقت عشان أشرحلك أزرار الشاشة دي"
-            className="min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] px-2 rounded-xl flex items-center justify-center gap-0.5 bg-[var(--brand-primary-soft)] text-[var(--brand-primary)] font-extrabold text-xs leading-none border border-[var(--brand-primary)]/25 tap-tactile"
-          >
-            <HelpCircle className="w-4 h-4 shrink-0" />
-            <span className="hidden sm:inline">Guide</span>
           </button>
         </div>
       </header>
 
-      {/* ZONE 2: Flexible Auto-Fitting Central Stage (Zero Clipped Content, Full Native Pinch-to-Zoom) */}
+      {/* ZONE 2: Flexible Auto-Fitting Central Stage */}
       <main className="stage-scroll-area relative flex-1 w-full max-w-full min-w-0 px-3 sm:px-5 py-2.5 sm:py-3 flex flex-col items-center justify-start">
         <div className={`stage-fit-content w-full max-w-2xl min-w-0 py-0.5 ${centerContent ? 'my-auto' : ''}`}>
           <ZoneErrorBoundary zone="Stage" fallbackLabelAr="حصل عطل بسيط في العرض — كل مذاكرتك محفوظة بأمان.">
@@ -332,7 +348,9 @@ export const Shell: React.FC<ShellProps> = ({
         isExamMode={isExamMode}
       />
 
-      {/* Persistent Real-Time Adaptive AI Excellence Coach Sheet */}
+      {/* Pinned Top-Bar AI Assistants */}
+      <AskNoraSheet isExamMode={isExamMode} />
+      {!isExamMode && <MyPlanSheet />}
       {!isExamMode && <AICoachSheet />}
     </div>
   );

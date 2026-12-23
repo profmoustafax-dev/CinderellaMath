@@ -7,7 +7,7 @@ import {
   FileText,
   Headphones,
   Loader2,
-  RefreshCw,
+  Palette,
   Volume2,
   X,
 } from 'lucide-react';
@@ -15,15 +15,20 @@ import { Shell } from './Shell';
 import { useEngineStore } from '../store/useEngineStore';
 import { RichText } from '../bidi/RichText';
 import { VisualAnchor } from '../visuals/VisualAnchor';
+import { MathWhiteboardCard, getMathWhiteboardMeta } from '../visuals/MathWhiteboards';
+import { SpeedPillBar } from './SpeedPillBar';
 import { audioArbitrator, type ActiveAudioState } from '../audio/AudioArbitrator';
 import { sfxEngine, playTapSfx } from '../audio/sfx';
 import { ZoneErrorBoundary } from '../watchdog/Watchdog';
 import type { AtomicCard } from '../types';
 
 /**
- * Atomic Lesson Stage — Clean English UI Controls + Warm Cairo Egyptian Arabic Explanations
- * - Working Previous & always-responsive Next Card buttons (never dead/unresponsive on mobile)
- * - Gentle 1st-tap nudge to micro-check, clean 2nd-tap progression if learner wants to skip ahead
+ * Atomic Lesson Stage (v2.1)
+ * - Keeps ALL 43 existing SVGs in VisualAnchor 100% untouched as the primary lesson visual!
+ * - Upgrades `Another Way` to reveal a Color-Coded Annotated Exam Whiteboard (zoomable + Listen to Whiteboard)
+ *   alongside the 2 pre-authored offline alternate explanations (Way 1 & Way 2).
+ * - Adds brisk 1.15x default Speed Pill Bar (1.0x | 1.15x | 1.25x | 1.5x) inside audio controls.
+ * - Syncs active lesson context into store so pinned `Ask Nora` is always 100% context-aware.
  */
 
 interface LessonStageProps {
@@ -39,19 +44,23 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
     triggerAiCoach,
     navigate,
     openTermPopover,
-    showToast,
+    setActiveScreenContext,
   } = useEngineStore();
 
   const unit = units[unitId];
   const lesson = unit?.lessons.find((l) => l.lessonId === lessonId);
   const [cardIdx, setCardIdx] = useState(0);
   const [altStep, setAltStep] = useState<0 | 1 | 2>(0);
+  const [anotherWayOpen, setAnotherWayOpen] = useState(false);
+  const [anotherWayTab, setAnotherWayTab] = useState<'whiteboard' | 'alt1' | 'alt2'>('whiteboard');
+  const [whiteboardAudioActive, setWhiteboardAudioActive] = useState(false);
   const [selectedChoice, setSelectedChoice] = useState<string | null>(null);
   const [sliderVal, setSliderVal] = useState<number>(0);
   const [checkPassed, setCheckPassed] = useState(false);
   const [checkFeedback, setCheckFeedback] = useState<string | null>(null);
   const [showTranscript, setShowTranscript] = useState(false);
   const microCheckRef = useRef<HTMLDivElement>(null);
+
   const [audioState, setAudioState] = useState<ActiveAudioState>({
     channel: null,
     captionAr: null,
@@ -61,13 +70,22 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
     isTranscriptFallback: false,
     playbackMode: null,
     progress: 0,
+    playbackRate: audioArbitrator.getPlaybackRate(),
   });
 
   useEffect(() => audioArbitrator.subscribe(setAudioState), []);
 
   useEffect(() => {
+    if (!audioState.isPlaying && !audioState.isLoading && !audioState.readyToTapPlay) {
+      setWhiteboardAudioActive(false);
+    }
+  }, [audioState.isPlaying, audioState.isLoading, audioState.readyToTapPlay]);
+
+  useEffect(() => {
     setCardIdx(0);
     setAltStep(0);
+    setAnotherWayOpen(false);
+    setAnotherWayTab('whiteboard');
   }, [lessonId]);
 
   const baseCard: AtomicCard | undefined = lesson?.cards[cardIdx];
@@ -78,17 +96,33 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
     return lesson.altCards[altId] ?? baseCard;
   })();
 
+  const altCard1 = baseCard && lesson ? lesson.altCards[baseCard.altCardIds[0]] : undefined;
+  const altCard2 = baseCard && lesson ? lesson.altCards[baseCard.altCardIds[1]] : undefined;
+
   useEffect(() => {
     setSelectedChoice(null);
     setCheckPassed(false);
     setCheckFeedback(null);
     setShowTranscript(false);
+    setWhiteboardAudioActive(false);
     setSliderVal(activeCard?.microCheck.min ?? 0);
     audioArbitrator.notifyCardEntered();
     audioArbitrator.stopAll();
   }, [activeCard?.cardId]);
 
-  if (!lesson || !activeCard) {
+  // Sync active lesson & card context to store so Ask Nora knows exactly what Cinderella is studying
+  useEffect(() => {
+    if (!lesson || !baseCard) return;
+    const titlePlain = baseCard.title.map((s) => ('v' in s ? s.v : 'latex' in s ? s.latex : '')).join(' ');
+    setActiveScreenContext({
+      lessonId: lesson.lessonId,
+      lessonTitle: lesson.officialTitleVerbatim,
+      cardTitle: titlePlain.trim(),
+      audioScript: baseCard.deepAudio.speechAr,
+    });
+  }, [lesson, baseCard, setActiveScreenContext]);
+
+  if (!lesson || !activeCard || !baseCard) {
     return (
       <Shell
         title="Lesson Unavailable"
@@ -110,9 +144,13 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
     );
   }
 
-  const isDeepPlaying = audioState.channel === 'deep' && audioState.isPlaying;
-  const isDeepLoading = audioState.channel === 'deep' && audioState.isLoading;
-  const isDeepReadyToTap = audioState.channel === 'deep' && audioState.readyToTapPlay;
+  const isDeepPlaying = audioState.channel === 'deep' && audioState.isPlaying && !whiteboardAudioActive;
+  const isDeepLoading = audioState.channel === 'deep' && audioState.isLoading && !whiteboardAudioActive;
+  const isDeepReadyToTap = audioState.channel === 'deep' && audioState.readyToTapPlay && !whiteboardAudioActive;
+
+  const isWbPlaying = audioState.channel === 'deep' && audioState.isPlaying && whiteboardAudioActive;
+  const isWbLoading = audioState.channel === 'deep' && audioState.isLoading && whiteboardAudioActive;
+  const isWbReadyToTap = audioState.channel === 'deep' && audioState.readyToTapPlay && whiteboardAudioActive;
 
   const handlePlayDeepAudio = () => {
     sfxEngine.unlock();
@@ -126,6 +164,7 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
       audioArbitrator.stopAll();
       return;
     }
+    setWhiteboardAudioActive(false);
     setShowTranscript(true);
     void audioArbitrator.playDeepExplanation({
       src: activeCard.deepAudio.src ? `${packBasePath}/${activeCard.deepAudio.src}` : undefined,
@@ -136,15 +175,36 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
     });
   };
 
-  const handleCycleAlt = () => {
+  const handlePlayWhiteboardAudio = () => {
+    sfxEngine.unlock();
+    audioArbitrator.unlock();
     playTapSfx();
-    const next = ((altStep + 1) % 3) as 0 | 1 | 2;
-    setAltStep(next);
-    showToast(
-      next === 0
-        ? 'رجعنا للشرح الأساسي.'
-        : `جربنا طريقة شرح تانية رقم ${next} — أوفلاين بالكامل!`
-    );
+    if (isWbReadyToTap) {
+      void audioArbitrator.resumePendingPlayback();
+      return;
+    }
+    if (isWbPlaying || isWbLoading) {
+      audioArbitrator.stopAll();
+      setWhiteboardAudioActive(false);
+      return;
+    }
+    const wbMeta = getMathWhiteboardMeta(lesson.lessonId);
+    setWhiteboardAudioActive(true);
+    void audioArbitrator.playDeepExplanation({
+      durationSec: 90,
+      captionAr: `شرح السبورة الملونة — ${wbMeta.titleEn}`,
+      speechAr: wbMeta.walkthroughScriptAr,
+      transcript: [{ t: 'ar', v: wbMeta.walkthroughScriptAr }],
+    });
+  };
+
+  const handleToggleAnotherWay = () => {
+    playTapSfx();
+    setAnotherWayOpen((prev) => {
+      const next = !prev;
+      if (next) setAnotherWayTab('whiteboard');
+      return next;
+    });
   };
 
   const handleChoiceTap = (choiceId: string) => {
@@ -183,15 +243,17 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
     playTapSfx();
     if (cardIdx > 0) {
       setAltStep(0);
+      setAnotherWayOpen(false);
       setCardIdx((i) => Math.max(0, i - 1));
     }
   };
 
   const handleNext = () => {
     playTapSfx();
-    markCardCompleted(baseCard!.cardId, lesson.lessonId, lesson.cards.length);
+    markCardCompleted(baseCard.cardId, lesson.lessonId, lesson.cards.length);
     if (cardIdx + 1 < lesson.cards.length) {
       setAltStep(0);
+      setAnotherWayOpen(false);
       setCardIdx((i) => i + 1);
     } else {
       sfxEngine.playMastery();
@@ -230,18 +292,22 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
 
           <button
             type="button"
-            onClick={handleCycleAlt}
-            data-guide="يعرضلك شرح تاني بنفس الفكرة ومثال مختلف 100% أوفلاين"
-            className="min-h-[48px] px-3 rounded-2xl bg-[var(--bg-subtle)] text-[var(--ink-primary)] font-bold text-xs flex items-center justify-center gap-1.5 border border-[var(--border-hairline)] tap-tactile shrink-0"
+            onClick={handleToggleAnotherWay}
+            data-guide="افتحي السبورة الملونة للدرس (Exam Whiteboard) + طريقتين شرح أوفلاين"
+            className={`min-h-[48px] px-3 rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5 border tap-tactile shrink-0 ${
+              anotherWayOpen
+                ? 'bg-[var(--brand-primary-soft)] text-[var(--brand-primary)] border-[var(--brand-primary)]/40'
+                : 'bg-[var(--bg-subtle)] text-[var(--ink-primary)] border-[var(--border-hairline)]'
+            }`}
           >
-            <RefreshCw className="w-3.5 h-3.5 text-[var(--brand-primary)] shrink-0" />
+            <Palette className="w-3.5 h-3.5 text-[var(--brand-primary)] shrink-0" />
             <span>Another Way</span>
           </button>
 
           <button
             type="button"
             onClick={handleNext}
-            data-guide="روحي للكارت اللي بعده — أو جاوبي التأكيد السريع الأول"
+            data-guide="روحي للكارت اللي بعده على طول"
             className={`flex-1 min-h-[48px] px-3 rounded-2xl font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5 tap-tactile ${
               checkPassed
                 ? 'bg-[var(--brand-primary)] text-white shadow-sm'
@@ -263,7 +329,7 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
           />
         </div>
 
-        {/* Atomic Card Main Surface */}
+        {/* Atomic Card Main Surface (ALL 43 existing SVGs untouched!) */}
         <div className="surface-card p-[var(--card-pad,0.78rem)] space-y-2">
           <div className="flex items-start justify-between gap-2">
             <h2 className="text-[15px] sm:text-lg font-extrabold text-[var(--ink-primary)] text-balance leading-snug min-w-0">
@@ -307,6 +373,107 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
             <RichText spans={activeCard.body} onTermTap={openTermPopover} />
           </p>
         </div>
+
+        {/* Upgraded `Another Way` Panel: Color-Coded Exam Whiteboard + Offline Alternate Analogies */}
+        {anotherWayOpen && (
+          <div className="surface-card p-3 space-y-2.5 border-2 border-[var(--brand-primary)]/35">
+            <div className="flex items-center justify-between gap-2" dir="ltr">
+              <div className="inline-flex items-center rounded-xl bg-[var(--bg-subtle)] p-0.5 border border-[var(--border-hairline)]">
+                <button
+                  type="button"
+                  onClick={() => {
+                    playTapSfx();
+                    setAnotherWayTab('whiteboard');
+                  }}
+                  className={`min-h-[32px] px-2.5 rounded-lg text-[11px] font-extrabold tap-tactile ${
+                    anotherWayTab === 'whiteboard'
+                      ? 'bg-[var(--brand-primary)] text-white shadow-xs'
+                      : 'text-[var(--ink-secondary)]'
+                  }`}
+                >
+                  Color Whiteboard
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    playTapSfx();
+                    setAnotherWayTab('alt1');
+                  }}
+                  className={`min-h-[32px] px-2.5 rounded-lg text-[11px] font-extrabold tap-tactile ${
+                    anotherWayTab === 'alt1'
+                      ? 'bg-[var(--brand-primary)] text-white shadow-xs'
+                      : 'text-[var(--ink-secondary)]'
+                  }`}
+                >
+                  Way 1
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    playTapSfx();
+                    setAnotherWayTab('alt2');
+                  }}
+                  className={`min-h-[32px] px-2.5 rounded-lg text-[11px] font-extrabold tap-tactile ${
+                    anotherWayTab === 'alt2'
+                      ? 'bg-[var(--brand-primary)] text-white shadow-xs'
+                      : 'text-[var(--ink-secondary)]'
+                  }`}
+                >
+                  Way 2
+                </button>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  playTapSfx();
+                  setAnotherWayOpen(false);
+                }}
+                aria-label="Close Another Way"
+                className="min-w-[34px] min-h-[34px] rounded-xl bg-[var(--bg-subtle)] text-[var(--ink-secondary)] flex items-center justify-center tap-tactile"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            {anotherWayTab === 'whiteboard' && (
+              <div className="space-y-2">
+                <MathWhiteboardCard
+                  lessonId={lesson.lessonId}
+                  isListening={isWbPlaying}
+                  isLoadingAudio={isWbLoading}
+                  isTapToPlay={isWbReadyToTap}
+                  onListenWalkthrough={handlePlayWhiteboardAudio}
+                />
+                <div className="flex items-center justify-between gap-2 px-1">
+                  <span className="text-[10.5px] font-bold text-[var(--ink-secondary)]">سرعة صوت السبورة:</span>
+                  <SpeedPillBar currentRate={audioState.playbackRate} compact />
+                </div>
+              </div>
+            )}
+
+            {anotherWayTab === 'alt1' && altCard1 && (
+              <div className="rounded-2xl bg-[var(--bg-subtle)]/75 p-3 space-y-1.5">
+                <h3 className="text-xs sm:text-sm font-extrabold text-[var(--brand-primary)]">
+                  <RichText spans={altCard1.title} onTermTap={openTermPopover} />
+                </h3>
+                <p className="text-xs sm:text-sm text-[var(--ink-primary)] leading-relaxed">
+                  <RichText spans={altCard1.body} onTermTap={openTermPopover} />
+                </p>
+              </div>
+            )}
+
+            {anotherWayTab === 'alt2' && altCard2 && (
+              <div className="rounded-2xl bg-[var(--bg-subtle)]/75 p-3 space-y-1.5">
+                <h3 className="text-xs sm:text-sm font-extrabold text-[var(--brand-rose)]">
+                  <RichText spans={altCard2.title} onTermTap={openTermPopover} />
+                </h3>
+                <p className="text-xs sm:text-sm text-[var(--ink-primary)] leading-relaxed">
+                  <RichText spans={altCard2.body} onTermTap={openTermPopover} />
+                </p>
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Mandatory Retrieval Micro-Check */}
         <div
@@ -395,7 +562,7 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
         </div>
       </div>
 
-      {/* Deep Audio + Synchronized Rich Transcript Bottom Sheet */}
+      {/* Deep Audio + Speed Pill Bar + Synchronized Rich Transcript Bottom Sheet */}
       {showTranscript && (
         <div
           className="fixed inset-0 z-40 bg-black/45 flex items-end justify-center p-3"
@@ -462,6 +629,12 @@ export const LessonStage: React.FC<LessonStageProps> = ({ unitId, lessonId }) =>
                   <X className="w-4 h-4" />
                 </button>
               </div>
+            </div>
+
+            {/* Brisk 1.15x Default Speed Pill Bar */}
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-[11px] font-bold text-[var(--ink-secondary)]">سرعة الشرح:</span>
+              <SpeedPillBar currentRate={audioState.playbackRate} />
             </div>
 
             <div className="h-1.5 w-full rounded-full bg-[var(--bg-subtle)] overflow-hidden">

@@ -16,6 +16,9 @@ import { apiHeaders, apiUrl, assetUrl } from '../../lib/apiConfig';
 
 export type AudioChannel = 'deep' | 'guide' | 'coach';
 export type AudioPlaybackMode = 'static-m4a' | 'live-tts' | 'transcript' | null;
+export type PlaybackSpeed = 1 | 1.15 | 1.25 | 1.5;
+export const PLAYBACK_SPEEDS: PlaybackSpeed[] = [1, 1.15, 1.25, 1.5];
+const PLAYBACK_RATE_STORAGE_KEY = 'cinderella_playback_rate_v1';
 
 export interface ActiveAudioState {
   channel: AudioChannel | null;
@@ -27,14 +30,15 @@ export interface ActiveAudioState {
   isTranscriptFallback: boolean;
   playbackMode: AudioPlaybackMode;
   progress: number; // 0..1
+  playbackRate: PlaybackSpeed;
 }
 
 type AudioListener = (state: ActiveAudioState) => void;
 
-const STATIC_AUDIO_CACHE_NAME = 'cinderella-audio-v4';
-const TTS_CACHE_NAME = 'cinderella-tts-v3';
-const STATIC_FETCH_TIMEOUT_MS = 8000;
-const LIVE_TTS_TIMEOUT_MS = 20000;
+const STATIC_AUDIO_CACHE_NAME = 'cinderella-audio-v7';
+const TTS_CACHE_NAME = 'cinderella-tts-v5';
+const STATIC_FETCH_TIMEOUT_MS = 10000;
+const LIVE_TTS_TIMEOUT_MS = 45000;
 const PLAYBACK_WATCHDOG_MS = 6000;
 
 // Tiny valid 24kHz 16-bit mono silent WAV (~20ms) for unmuted iOS WebKit gesture unlock
@@ -55,9 +59,9 @@ function hashTextKey(input: string): string {
 function getCacheUrl(text: string, mode: 'ar-EG' | 'en-US'): string {
   const key = hashTextKey(`${mode}:${text.trim()}`);
   try {
-    return new URL(`./__tts_cache_v3__/${key}.audio`, window.location.href).href;
+    return new URL(`./__tts_cache_v5__/${key}.audio`, window.location.href).href;
   } catch {
-    return `/__tts_cache_v3__/${key}.audio`;
+    return `/__tts_cache_v5__/${key}.audio`;
   }
 }
 
@@ -84,6 +88,7 @@ class AudioArbitrator {
     isTranscriptFallback: false,
     playbackMode: null,
     progress: 0,
+    playbackRate: 1.15,
   };
   private listeners = new Set<AudioListener>();
   private phraseBank: CoachPhraseBank | null = null;
@@ -113,7 +118,50 @@ class AudioArbitrator {
   } | null = null;
 
   constructor() {
+    this.state.playbackRate = this.readSavedPlaybackRate();
     this.bindFirstGestureUnlocker();
+  }
+
+  private readSavedPlaybackRate(): PlaybackSpeed {
+    try {
+      const raw = typeof window !== 'undefined' ? window.localStorage.getItem(PLAYBACK_RATE_STORAGE_KEY) : null;
+      const n = raw ? Number(raw) : NaN;
+      if (n === 1 || n === 1.15 || n === 1.25 || n === 1.5) return n;
+    } catch {}
+    return 1.15;
+  }
+
+  private applyPlaybackRate(el: HTMLAudioElement): void {
+    const rate = this.state.playbackRate;
+    try {
+      el.defaultPlaybackRate = rate;
+      el.playbackRate = rate;
+      const p = el as HTMLAudioElement & {
+        preservesPitch?: boolean;
+        mozPreservesPitch?: boolean;
+        webkitPreservesPitch?: boolean;
+      };
+      p.preservesPitch = true;
+      p.mozPreservesPitch = true;
+      p.webkitPreservesPitch = true;
+    } catch {}
+  }
+
+  public getPlaybackRate(): PlaybackSpeed {
+    return this.state.playbackRate;
+  }
+
+  public setPlaybackRate(rate: PlaybackSpeed): void {
+    this.state = { ...this.state, playbackRate: rate };
+    try {
+      if (typeof window !== 'undefined') {
+        window.localStorage.setItem(PLAYBACK_RATE_STORAGE_KEY, String(rate));
+      }
+    } catch {}
+    if (this.audioEl) {
+      this.applyPlaybackRate(this.audioEl);
+    }
+    this.emit();
   }
 
   private bindFirstGestureUnlocker(): void {
@@ -270,6 +318,7 @@ class AudioArbitrator {
     safeCommitGate.releaseLock('DEEP_AUDIO_ACTIVE');
 
     this.state = {
+      ...this.state,
       channel: null,
       captionAr: null,
       transcriptSpans: undefined,
@@ -292,9 +341,11 @@ class AudioArbitrator {
     const token = this.playToken;
     el.muted = false;
     el.volume = 1;
+    this.applyPlaybackRate(el);
     try {
       await el.play();
       if (this.playToken !== token) return;
+      this.applyPlaybackRate(el);
       this.gestureUnlocked = true;
       this.state = {
         ...this.state,
@@ -343,6 +394,10 @@ class AudioArbitrator {
     el.muted = false;
     el.volume = 1;
     el.src = url;
+    this.applyPlaybackRate(el);
+    el.onloadedmetadata = () => {
+      if (this.playToken === token) this.applyPlaybackRate(el);
+    };
     el.load();
 
     this.pendingFallbackInfo = { token, channel, captionAr, transcript, durationSec };
@@ -352,6 +407,7 @@ class AudioArbitrator {
 
     const markPlaying = () => {
       if (this.playToken !== token) return;
+      this.applyPlaybackRate(el);
       confirmedPlaying = true;
       this.clearReadinessWatchdog();
       this.state = {
@@ -393,6 +449,7 @@ class AudioArbitrator {
     try {
       await el.play();
       if (this.playToken !== token) return false;
+      this.applyPlaybackRate(el);
       this.gestureUnlocked = true;
       markPlaying();
       return true;
@@ -402,6 +459,7 @@ class AudioArbitrator {
       if (isAutoplayBlockedError(err)) {
         // Expose clean "▶ Tap to Play" state instead of stuck "Loading..." or silent drop
         this.state = {
+          ...this.state,
           channel,
           captionAr,
           transcriptSpans: transcript,
@@ -588,6 +646,7 @@ class AudioArbitrator {
     const speechText = (params.speechAr || params.captionAr || '').trim();
 
     this.state = {
+      ...this.state,
       channel: 'deep',
       captionAr: params.captionAr,
       transcriptSpans: params.transcript,
@@ -643,6 +702,7 @@ class AudioArbitrator {
     if (this.playToken !== token) return;
     this.clearReadinessWatchdog();
     this.state = {
+      ...this.state,
       channel,
       captionAr,
       transcriptSpans: transcript,
@@ -679,6 +739,7 @@ class AudioArbitrator {
     sfxEngine.setVoiceDucking(true);
 
     this.state = {
+      ...this.state,
       channel: 'guide',
       captionAr: textAr,
       isLoading: true,
@@ -699,7 +760,7 @@ class AudioArbitrator {
         token,
         channel: 'guide',
         captionAr: textAr,
-        durationSec: 12,
+        durationSec: 20,
         playbackMode: 'live-tts',
         onErrorFallback: () => this.scheduleCaptionClear(3200),
       });
@@ -707,6 +768,7 @@ class AudioArbitrator {
     }
 
     this.state = {
+      ...this.state,
       channel: 'guide',
       captionAr: textAr,
       isLoading: false,
@@ -720,8 +782,8 @@ class AudioArbitrator {
     this.scheduleCaptionClear(3800);
   }
 
-  public async speakTextAr(textAr: string): Promise<void> {
-    if (this.examMode) return;
+  public async speakTextAr(textAr: string, opts?: { allowInExam?: boolean }): Promise<void> {
+    if (this.examMode && !opts?.allowInExam) return;
     await this.playGuideLine(textAr);
   }
 
@@ -780,6 +842,7 @@ class AudioArbitrator {
     }
 
     this.state = {
+      ...this.state,
       channel: 'coach',
       captionAr: chosen.textAr,
       isLoading: false,
@@ -801,6 +864,7 @@ class AudioArbitrator {
     const token = this.playToken;
 
     this.state = {
+      ...this.state,
       channel: 'guide',
       captionAr: `نطق المصطلح: ${termEn}`,
       isLoading: true,

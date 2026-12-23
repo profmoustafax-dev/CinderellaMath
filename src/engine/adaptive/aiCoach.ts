@@ -475,3 +475,343 @@ export async function requestAICoachPlan(params: {
 
   return localPlan;
 }
+
+/* ============================================================================
+ * v2.1 PINNED TOP-BAR AI ASSISTANTS: Ask Nora (ask_tutor) & My Plan (daily_plan)
+ * ============================================================================ */
+
+export interface AskNoraReply {
+  source: 'gemini-live' | 'local-fallback';
+  replyAr: string;
+  speakableScriptAr: string;
+  englishTerms: Array<{ termEn: string; meaningAr: string }>;
+  isExamRefusal: boolean;
+}
+
+export interface DailyPlanMission {
+  titleEn: string;
+  titleAr: string;
+  reasonAr: string;
+  route: string;
+  kind: 'weak_review' | 'new_lesson' | 'exam_prep';
+  durationMin: number;
+}
+
+export interface DailyStudyPlan {
+  source: 'gemini-live' | 'local-adaptive';
+  generatedAt: number;
+  headlineAr: string;
+  summaryAr: string;
+  speakableSummaryAr: string;
+  missions: DailyPlanMission[];
+}
+
+export function buildLocalAskNoraReply(params: {
+  question: string;
+  isOfficialExam: boolean;
+  activeLessonTitle?: string;
+}): AskNoraReply {
+  const q = params.question.toLowerCase();
+
+  if (params.isOfficialExam) {
+    const isUiQuestion =
+      q.includes('زراير') ||
+      q.includes('زرار') ||
+      q.includes('كيبورد') ||
+      q.includes('submit') ||
+      q.includes('zoom') ||
+      q.includes('button') ||
+      q.includes('تنقل') ||
+      q.includes('next') ||
+      q.includes('ازاي اكتب') ||
+      q.includes('إزاي أكتب');
+
+    if (isUiQuestion) {
+      const txt =
+        'في شاشة الامتحان الرسمي يا سندريلا: زرار Next و Previous تحت بيقلّبوا بين الأسئلة، زرار Zoom فوق يمين أي رسم بيكبّره على الشاشة كلها، ولو في سؤال كتابة بتلاقي Math Keypad فيها الكسور والرموز الجاهزة. ولما تخلّصي كل الأسئلة دوسي Submit Exam عشان تشوفي درجتك وتصلّحي أي سؤال فاتك!';
+      return {
+        source: 'local-fallback',
+        replyAr: txt,
+        speakableScriptAr: txt,
+        englishTerms: [
+          { termEn: 'Submit Exam', meaningAr: 'تسليم الامتحان وحساب الدرجة' },
+          { termEn: 'Zoom', meaningAr: 'تكبير الرسم الهندسي أو الجدول' },
+        ],
+        isExamRefusal: false,
+      };
+    }
+
+    const refusal =
+      'إحنا دلوقتي جوه الامتحان الرسمي يا سندريلا (Official Exam Mode — UI Guide Only)، فمقدرش أقولك قوانين أو تلميحات للحل عشان دي فرصتك تختبري مستواكي الحقيقي! خلّصي الامتحان ودوسي Submit Exam وبعدها هقعد معاكي نشرح كل سؤال فاتك خطوة بخطوة.';
+    return {
+      source: 'local-fallback',
+      replyAr: refusal,
+      speakableScriptAr: refusal,
+      englishTerms: [{ termEn: 'Official Exam Mode', meaningAr: 'وضع الامتحان الرسمي بدون تلميحات' }],
+      isExamRefusal: true,
+    };
+  }
+
+  if (q.includes('زراير') || q.includes('زرار') || q.includes('قدامي')) {
+    const uiTxt =
+      'بصي يا سندريلا، الزراير اللي قدامك بسيطة جداً: زرار Listen بيسمّعك شرحي المفصّل بالعامية المصرية وتقدري تتحكمي في السرعة (1.15× سريعة ومريحة)، زرار Another Way بيفتحلك السبورة الملونة — Exam Whiteboard — بالألوان الأربعة + طريقتين شرح تانيين أوفلاين، وزرار Next Card بينقلك للكارت اللي بعده على طول!';
+    return {
+      source: 'local-fallback',
+      replyAr: uiTxt,
+      speakableScriptAr: uiTxt,
+      englishTerms: [
+        { termEn: 'Listen', meaningAr: 'سماع شرح نورا الصوتي' },
+        { termEn: 'Another Way', meaningAr: 'السبورة الملونة وطرق شرح تانية' },
+        { termEn: 'Next Card', meaningAr: 'الانتقال للكارت التالي' },
+      ],
+      isExamRefusal: false,
+    };
+  }
+
+  const lessonLabel = params.activeLessonTitle || 'الدرس ده';
+  const fallback =
+    `بصي يا سندريلا في ${lessonLabel}: افتحي زرار Another Way تحت عشان تشوفي السبورة الملونة (Exam Whiteboard) اللي مقسّمة الفكرة لـ ٤ ألوان: الأزرق للخطوات (Move)، الأخضر للقاعدة الثابتة (Rule)، الكهرماني للتنبيهات (Watch)، والأحمر لفخاخ الامتحان (Exam Trap)! ودوسي Listen to Whiteboard عشان أمشي معاكي على كل صندوق خطوة بخطوة.`;
+  return {
+    source: 'local-fallback',
+    replyAr: fallback,
+    speakableScriptAr: fallback,
+    englishTerms: [
+      { termEn: 'Exam Whiteboard', meaningAr: 'السبورة الملونة للدرس' },
+      { termEn: 'Exam Trap', meaningAr: 'فخ الامتحان اللي لازم نحذر منه' },
+    ],
+    isExamRefusal: false,
+  };
+}
+
+export async function askNoraTutor(params: {
+  subjectId: string;
+  question: string;
+  currentRoute: string;
+  activeLessonId?: string;
+  activeLessonTitle?: string;
+  activeCardTitle?: string;
+  activeAudioScript?: string;
+  visibleControls?: string[];
+  isOfficialExam: boolean;
+  telemetry: AICoachTelemetry;
+}): Promise<AskNoraReply> {
+  const localFallback = buildLocalAskNoraReply({
+    question: params.question,
+    isOfficialExam: params.isOfficialExam,
+    activeLessonTitle: params.activeLessonTitle,
+  });
+
+  if (!navigator.onLine) return localFallback;
+
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), 20000);
+
+  try {
+    const res = await fetch(apiUrl('/api/coach'), {
+      method: 'POST',
+      headers: apiHeaders(),
+      signal: controller.signal,
+      body: JSON.stringify({
+        requestKind: 'ask_tutor',
+        subjectId: params.subjectId,
+        question: params.question,
+        currentRoute: params.currentRoute,
+        activeLessonId: params.activeLessonId,
+        activeLessonTitle: params.activeLessonTitle,
+        activeCardTitle: params.activeCardTitle,
+        activeAudioScript: params.activeAudioScript,
+        visibleControls: params.visibleControls ?? [],
+        isOfficialExam: params.isOfficialExam,
+        telemetry: params.telemetry,
+      }),
+    });
+    window.clearTimeout(timer);
+    if (!res.ok) return localFallback;
+
+    const data = (await res.json()) as Partial<AskNoraReply & { fallback?: boolean }>;
+    if (data.fallback || !data.replyAr) return localFallback;
+
+    return {
+      source: 'gemini-live',
+      replyAr: data.replyAr,
+      speakableScriptAr: data.speakableScriptAr || data.replyAr,
+      englishTerms: Array.isArray(data.englishTerms) ? data.englishTerms.slice(0, 6) : [],
+      isExamRefusal: Boolean(data.isExamRefusal),
+    };
+  } catch {
+    window.clearTimeout(timer);
+    return localFallback;
+  }
+}
+
+export function buildLocalDailyPlan(
+  telemetry: AICoachTelemetry,
+  manifest: SubjectPackManifest | null,
+  snapshot: LearnerSnapshot
+): DailyStudyPlan {
+  const allLessons =
+    manifest?.units.flatMap((u) =>
+      u.lessons.map((l) => ({
+        unitId: u.unitId,
+        lessonId: l.lessonId,
+        titleEn: l.officialTitleVerbatim,
+      }))
+    ) ?? [];
+
+  const nextUnstudied =
+    allLessons.find((l) => !snapshot.completedLessonIds.includes(l.lessonId)) ?? allLessons[0];
+
+  const missions: DailyPlanMission[] = [];
+
+  // Mission 1: Weakest area or exam mistakes
+  if (telemetry.pendingExamMistakes > 0) {
+    missions.push({
+      titleEn: `Fix ${telemetry.pendingExamMistakes} Exam Mistakes`,
+      titleAr: `صلّحي ${telemetry.pendingExamMistakes} أسئلة من آخر امتحان`,
+      reasonAr: 'دي أسرع حاجة هترفع درجتك فوق ٩٠٪ فوراً.',
+      route: '#/practice/exam-remediation',
+      kind: 'weak_review',
+      durationMin: 6,
+    });
+  } else if (telemetry.weakestKc && telemetry.weakestKc.lessonId) {
+    const owner = allLessons.find((l) => l.lessonId === telemetry.weakestKc?.lessonId);
+    missions.push({
+      titleEn: `Review ${telemetry.weakestKc.titleEn}`,
+      titleAr: `تثبيت نقطة ${telemetry.weakestKc.titleAr}`,
+      reasonAr: 'مراجعة سريعة بالسبورة الملونة وتدريب مركّز على أضعف نقطة.',
+      route: owner ? `#/practice/${owner.lessonId}` : '#/practice/sprint',
+      kind: 'weak_review',
+      durationMin: 6,
+    });
+  } else if (!telemetry.diagnosticCompleted) {
+    missions.push({
+      titleEn: 'Start My Map',
+      titleAr: 'ارسمي خريطة مستواكي في ٥ دقايق',
+      reasonAr: 'عشان أعرف الدروس اللي شاطرة فيها واللي محتاجة تظبيط.',
+      route: '#/diagnostic',
+      kind: 'weak_review',
+      durationMin: 5,
+    });
+  }
+
+  // Mission 2: Next unstudied lesson
+  if (nextUnstudied) {
+    missions.push({
+      titleEn: `Study: ${nextUnstudied.titleEn}`,
+      titleAr: `كمّلي درس ${nextUnstudied.titleEn}`,
+      reasonAr: 'افتحي الشرح واسمعي صوت نورا + السبورة الملونة في Another Way.',
+      route: `#/lesson/${nextUnstudied.unitId}/${nextUnstudied.lessonId}`,
+      kind: 'new_lesson',
+      durationMin: 8,
+    });
+  }
+
+  // Mission 3: Official Exam or Quick Practice Sprint
+  const examId =
+    telemetry.completedLessons >= 12
+      ? 'math-prep1-final-a'
+      : telemetry.completedLessons >= 7
+        ? 'math-prep1-exam3'
+        : telemetry.completedLessons >= 5
+          ? 'math-prep1-exam2'
+          : 'math-prep1-exam1';
+
+  missions.push({
+    titleEn: examId.includes('final') ? 'Take Term 1 Final Model A' : 'Take Official Unit Exam',
+    titleAr: examId.includes('final') ? 'جرّبي الامتحان النهائي الشامل Model A' : 'اختبري نفسك في امتحان وحدة رسمي',
+    reasonAr: 'محاكاة حقيقية بالإنجليزي عشان تتعودي على شكل ورقة الامتحان.',
+    route: `#/exam/math-prep1/${examId}`,
+    kind: 'exam_prep',
+    durationMin: 10,
+  });
+
+  const summaryAr =
+    `أهلاً يا سندريلا! إنتي خلّصتي ${telemetry.completedLessons} من ${telemetry.totalLessons} درس ونسبة الإتقان — Mastery — دلوقتي ${telemetry.masteryPct}٪. ` +
+    `جهّزتلك ٣ مهام خفيفة النهاردة تجمع بين مراجعة النقط الضعيفة ودرس جديد وتحدّي امتحان رسمي عشان نعدّي الـ ٩٠٪ مرتاحين!`;
+
+  return {
+    source: 'local-adaptive',
+    generatedAt: Date.now(),
+    headlineAr: 'خطتك الذكية للنهاردة — ٣ خطوات للتفوق!',
+    summaryAr,
+    speakableSummaryAr: summaryAr,
+    missions: missions.slice(0, 3),
+  };
+}
+
+export async function requestDailyPlan(params: {
+  snapshot: LearnerSnapshot;
+  kcGraph: Record<string, KcNodeDef>;
+  manifest: SubjectPackManifest | null;
+  recentMistakes: RecentMistakeRecord[];
+}): Promise<DailyStudyPlan> {
+  const telemetry = collectCoachTelemetry(params.snapshot, params.kcGraph, params.manifest);
+  const localPlan = buildLocalDailyPlan(telemetry, params.manifest, params.snapshot);
+
+  if (!navigator.onLine) return localPlan;
+
+  const availableLessons =
+    params.manifest?.units.flatMap((u) =>
+      u.lessons.map((l) => ({
+        unitId: u.unitId,
+        lessonId: l.lessonId,
+        titleEn: l.officialTitleVerbatim,
+      }))
+    ) ?? [];
+
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), 18000);
+
+  try {
+    const res = await fetch(apiUrl('/api/coach'), {
+      method: 'POST',
+      headers: apiHeaders(),
+      signal: controller.signal,
+      body: JSON.stringify({
+        requestKind: 'daily_plan',
+        subjectId: params.manifest?.subjectId ?? 'math-prep1',
+        telemetry,
+        completedLessonIds: params.snapshot.completedLessonIds,
+        recentMistakes: params.recentMistakes.slice(-6),
+        availableLessons,
+      }),
+    });
+    window.clearTimeout(timer);
+    if (!res.ok) return localPlan;
+
+    const data = (await res.json()) as Partial<DailyStudyPlan & { fallback?: boolean }>;
+    if (data.fallback || !data.headlineAr || !Array.isArray(data.missions) || data.missions.length === 0) {
+      return localPlan;
+    }
+
+    const safeMissions = data.missions.slice(0, 3).map((m) => {
+      let route = typeof m.route === 'string' && m.route.startsWith('#/') ? m.route : '#/practice/sprint';
+      const shortMatch = route.match(/^#\/lesson\/([^/]+)$/);
+      if (shortMatch) {
+        const hit = availableLessons.find((l) => l.lessonId === shortMatch[1]);
+        if (hit) route = `#/lesson/${hit.unitId}/${hit.lessonId}`;
+      }
+      return {
+        titleEn: m.titleEn,
+        titleAr: m.titleAr,
+        reasonAr: m.reasonAr,
+        route,
+        kind: m.kind,
+        durationMin: m.durationMin || 6,
+      };
+    });
+
+    return {
+      source: 'gemini-live',
+      generatedAt: Date.now(),
+      headlineAr: data.headlineAr,
+      summaryAr: data.summaryAr || localPlan.summaryAr,
+      speakableSummaryAr: data.speakableSummaryAr || data.summaryAr || localPlan.speakableSummaryAr,
+      missions: safeMissions,
+    };
+  } catch {
+    window.clearTimeout(timer);
+    return localPlan;
+  }
+}
+

@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, Loader2, RefreshCw, Sparkles, Volume2, X, Zap
 import { useEngineStore } from '../store/useEngineStore';
 import { audioArbitrator, type ActiveAudioState } from '../audio/AudioArbitrator';
 import { playTapSfx } from '../audio/sfx';
+import { SpeedPillBar } from './SpeedPillBar';
 
 export const AICoachSheet: React.FC = () => {
   const {
@@ -24,6 +25,7 @@ export const AICoachSheet: React.FC = () => {
     isTranscriptFallback: false,
     playbackMode: null,
     progress: 0,
+    playbackRate: audioArbitrator.getPlaybackRate(),
   });
 
   useEffect(() => audioArbitrator.subscribe(setAudioState), []);
@@ -166,6 +168,10 @@ export const AICoachSheet: React.FC = () => {
             <p className="text-xs sm:text-sm text-[var(--ink-primary)]/90 leading-relaxed">
               {aiCoachPlan.adviceAr}
             </p>
+            <div className="flex items-center justify-between gap-2 pt-1">
+              <span className="text-[10.5px] font-bold text-[var(--ink-secondary)]">السرعة:</span>
+              <SpeedPillBar currentRate={audioState.playbackRate} compact />
+            </div>
           </div>
 
           {/* Real Autonomous Adaptation: Tailored AI Drills Injected into Practice Queue */}
